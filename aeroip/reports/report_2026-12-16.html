@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero Insight 일일 뉴스 브리핑 — 2026-12-16</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f6f8fa; color: #24292f;
+  display: flex; align-items: flex-start;
+}
+
+/* ── 사이드바 ── */
+.sidebar {
+  position: sticky; top: 0;
+  width: 320px; min-width: 320px; flex-shrink: 0;
+  height: 100vh;
+  background: #161b22; color: #c9d1d9;
+  overflow-y: auto; padding: 20px 0;
+  border-right: 1px solid #30363d;
+}
+.sidebar .logo {
+  padding: 0 16px 14px;
+  font-size: 14px; font-weight: 700; color: #58a6ff;
+  border-bottom: 1px solid #30363d; margin-bottom: 8px;
+}
+.sidebar .logo span {
+  color: #8b949e; font-weight: 400;
+  font-size: 11px; display: block; margin-top: 3px;
+}
+.sidebar details { margin: 2px 0; }
+.sidebar summary {
+  padding: 8px 16px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: #c9d1d9;
+  list-style: none; display: flex; align-items: center; gap: 8px;
+  user-select: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary:hover { background: #21262d; }
+.sidebar summary .arrow {
+  font-size: 9px; display: inline-block;
+  transition: transform 0.15s;
+}
+.sidebar details[open] summary .arrow { transform: rotate(90deg); }
+.sidebar summary .cnt {
+  margin-left: auto; background: #21262d;
+  font-size: 10px; padding: 1px 7px;
+  border-radius: 10px; color: #8b949e;
+}
+/* 카테고리 중첩 details */
+.sidebar details details summary {
+  padding: 6px 16px 6px 32px;
+  font-size: 11px; font-weight: 500; color: #8b949e;
+}
+.sidebar details details summary:hover { background: #21262d; color: #c9d1d9; }
+.sidebar ol { list-style: none; padding: 0; margin: 0 0 4px; }
+.sidebar ol li a {
+  display: block; padding: 5px 16px 5px 44px;
+  font-size: 12px; color: #8b949e; text-decoration: none;
+  line-height: 1.4; border-left: 2px solid transparent;
+}
+.sidebar ol li a:hover {
+  color: #58a6ff; background: #21262d;
+  border-left-color: #58a6ff;
+}
+
+/* ── 본문 ── */
+.content {
+  flex: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 52px;
+  min-height: 100vh;
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.disclaimer {
+  font-size: 13px; color: #7d6608;
+  background: #fff8c5; border-left: 3px solid #d4a72c;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 24px;
+}
+table { border-collapse: collapse; font-size: 13px; margin-bottom: 28px; }
+th {
+  background: #f0f6fc; padding: 8px 14px;
+  text-align: left; border: 1px solid #d0d7de; font-weight: 600;
+}
+td { padding: 8px 14px; border: 1px solid #d0d7de; }
+hr { border: none; border-top: 1px solid #d0d7de; margin: 28px 0; }
+h2 {
+  font-size: 18px; font-weight: 700;
+  margin-bottom: 16px; padding-bottom: 8px;
+  border-bottom: 2px solid #0969da; color: #0969da;
+}
+.card {
+  background: #fff; border: 1px solid #d0d7de;
+  border-radius: 6px; padding: 16px 20px;
+  margin-bottom: 14px; scroll-margin-top: 20px;
+}
+.card h3 { font-size: 15px; margin-bottom: 6px; font-weight: 600; }
+.card h3 a { color: #0969da; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card .meta { font-size: 12px; color: #656d76; margin-bottom: 8px; }
+.card p { font-size: 14px; line-height: 1.65; color: #444c56; }
+.card .abstract {
+  font-size: 13px; color: #444c56; line-height: 1.6;
+  background: #f6f8fa; border-left: 3px solid #0969da;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+.empty { color: #656d76; font-size: 14px; padding: 12px 0; }
+.footer { margin-top: 36px; font-size: 12px; color: #656d76; }
+.method-note {
+  font-size: 13px; color: #0550ae;
+  background: #ddf4ff; border-left: 3px solid #54aeff;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 16px;
+}
+
+.cat-heading {
+  font-size: 15px; font-weight: 700; margin: 20px 0 10px;
+  color: #0969da; display: flex; align-items: center; gap: 6px;
+}
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="logo">
+    <a href="#top" style="color:inherit;text-decoration:none;">Aero Insight 일일 뉴스 브리핑</a>
+    <span>2026-12-16</span>
+  </div>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>국내 뉴스<span class="cnt">60</span></summary>
+    <details open><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">20</span></summary><ol><li><a href="#news-1">北, 서해상으로 근거리 탄도미사일 발사…6일 만에 도발</a></li>
+<li><a href="#news-2">북한, 서해상으로 탄도미사일 등 수 발 발사…엿새 만에 또 도발</a></li>
+<li><a href="#news-4">합참 &quot;北 서해로 탄도미사일 발사&quot;...G20 한미회담 발표 직후</a></li>
+<li><a href="#news-5">北 또 &#x27;무력 도발&#x27;에…與 &quot;즉각 중단해야&quot; 野 &quot;李대통령 속수무책&quot;</a></li>
+<li><a href="#news-6">[일지] 북한 올해 22번째 탄도미사일 도발…한미 정상회담 겨냥</a></li>
+<li><a href="#news-7">북한, 서해로 탄도미사일 발사…G20 한미회담 발표직후</a></li>
+<li><a href="#news-8">[그래픽] 올해 북한미사일 발사 일지</a></li>
+<li><a href="#news-12">&quot;성적에 얽매이지 말자&quot;…서울대 공대, 창업인재 투자 본격화</a></li>
+<li><a href="#news-13">픽셀 생존 크래프팅 &#x27;루인스 투 포트리스&#x27; 정식 출시 전환</a></li>
+<li><a href="#news-21">해수부·해진공, 선화주 상생협력 확대… 현대제철 등 2곳 인증</a></li>
+<li><a href="#news-22">“우주 시험시설 문턱 낮추고 충청권 후속 위성 ‘한빛샛’ 추진하자”</a></li>
+<li><a href="#news-23">[기획]대전 첫 위성 ‘대전샛-1호’ 발사 69일째 순항…교신·지구관측...</a></li>
+<li><a href="#news-24">우주 궤도서 증명한 ‘대전 기술’… 대전샛 참여 5개사 387억 투자·해외...</a></li>
+<li><a href="#news-25">北, 한미 국방장관 회담 당일 서해로 탄도미사일 발사</a></li>
+<li><a href="#news-26">한미 정상회담 일정 발표 직후 북한, 서해상으로 근거리 탄도미사일(CRB...</a></li>
+<li><a href="#news-27">北, 엿새 만에 또 탄도미사일 발사…이번엔 서해로 &#x27;수 발&#x27; 발사</a></li>
+<li><a href="#news-28">北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후</a></li>
+<li><a href="#news-29">북한, 엿새 만에 탄도미사일 발사… 올해 21번째</a></li>
+<li><a href="#news-30">합참 &amp;quot;북한, 서해상으로 미상 발사체 발사&amp;quot;…탄도미사일이면 엿새 만</a></li>
+<li><a href="#news-31">北, 서해상으로 미상 발사체 발사…탄도미사일이면 엿새 만</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">20</span></summary><ol><li><a href="#news-0">발사대와 요격부대·병력이 하나의 팀 &#x27;빈틈없는 기동 방공망&#x27; [르포]</a></li>
+<li><a href="#news-3">백신 100일 개발·우주 발사비 10분의 1…국가전략기술 청사진(종합)</a></li>
+<li><a href="#news-9">통합 대한항공, 항공운송사업운항증명 승인… 17일 공식 출범</a></li>
+<li><a href="#news-10">[K방산 무인체계]③ LIG D&amp;amp;A, 입찰제한 직격탄…&#x27;대드론&#x27; 비상</a></li>
+<li><a href="#news-14">인천공항 착륙한 ‘벤츠의 유혹’</a></li>
+<li><a href="#news-15">[영상] 기수 돌리지 않고 후방 표적 공격…튀르키예 유도탄 시험 성공</a></li>
+<li><a href="#news-32">네이버 AI 에이전트 &#x27;버드&#x27; 출시…쇼핑부터 예약·일정 관리까지 대화로</a></li>
+<li><a href="#news-33">美 기술로 출발한 국산 전차… 40년 만에 수출 강국으로</a></li>
+<li><a href="#news-39">[국민투자상품 ETF의 추락] 83% 오른 K 반도체·55% 빠진 美 드론…ETF 수...</a></li>
+<li><a href="#news-40">웨이버스, 상장 후 첫 현금배당…주당 100원씩 총 9.3억원</a></li>
+<li><a href="#news-41">인천시의회, “2027년 정책연구 청사진 마련”…생활밀착형 현안부터 미...</a></li>
+<li><a href="#news-42">창녕군, 2026년 경남도 지방하천정비 평가 &#x27;최우수기관&#x27; 선정</a></li>
+<li><a href="#news-43">포토-함안군, 겨울철 대형산불 대비 합동 진화훈련 실시</a></li>
+<li><a href="#news-44">“대만 지도자 지지 안해”…희토류 거래 위한 ‘中 환심 사기’ 해석</a></li>
+<li><a href="#news-45">2026 드론인의 밤·드론 공로상 시상식 개최</a></li>
+<li><a href="#news-46">미 F-16V 6대 다음 주 타이완 도착...총 11대로 증가</a></li>
+<li><a href="#news-47">전작권·자주국방에 12조 육박…첨단전력 중심 군 구조 대전환 [2027 국방...</a></li>
+<li><a href="#news-48">美 F-16V 전투기 3차분 6대, 내주 대만 도착…총 11대로 늘어</a></li>
+<li><a href="#news-54">백종헌 의원 前 보좌관 뇌물 재판…&#x27;대가 관계 없다&#x27; 무죄 주장</a></li>
+<li><a href="#news-55">1월 유류 할증료 내린다… 뉴욕 왕복 24만1800원↓</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">20</span></summary><ol><li><a href="#news-11">한미 정상회담 발표 직후 날아오른 北 미사일…6일 만에 또 발사</a></li>
+<li><a href="#news-16">현대로템 &#x27;K2&#x27;, 글로벌 방산시장 확대 공략…수출 다변화·수익성 시험대</a></li>
+<li><a href="#news-17">이 대통령 &quot;한·페루 방산협력 진전 노력…잠수함 공동개발 협력&quot;</a></li>
+<li><a href="#news-18">탄소산업진흥원, ‘환경·신뢰성’까지 국제공인시험 인정 확대</a></li>
+<li><a href="#news-19">北, 엿새 만에 탄도미사일 등 여러발 발사…이례적 서해상으로(상보)</a></li>
+<li><a href="#news-20">北, 이번엔 서해상으로 근거리 탄도미사일 도발…엿새 만에 미사일 무력...</a></li>
+<li><a href="#news-34">HD건설기계, 북미서 발전용 엔진 3800억 수주…AI 데이터센터 전력 수요...</a></li>
+<li><a href="#news-35">여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성</a></li>
+<li><a href="#news-36">북한, 서해 방향으로 미확인 발사체 발사…합참, 탄도미사일 여부 분석</a></li>
+<li><a href="#news-37">&amp;quot;韓 ETF 시장에 향후 10년 주도할 투자테마 선보일 것&amp;quot;</a></li>
+<li><a href="#news-38">북한, 엿새 만에 서해로 발사체…탄도미사일 여부 분석 중</a></li>
+<li><a href="#news-49">경남중기청 &#x27;2026년 명문장수기업&#x27; 선정 현판식 개최</a></li>
+<li><a href="#news-50">2026 사천에어쇼 24만3000명 방문 &#x27;성과&#x27;</a></li>
+<li><a href="#news-51">李대통령 &amp;quot;페루는 중요한 미래 파트너…잠수함 공동 개발·핵심광물 협...</a></li>
+<li><a href="#news-52">비링커, 제조업에 팹리스 모델을 입히다…프리 시리즈A 투자 유치</a></li>
+<li><a href="#news-53">&#x27;대화 거부&#x27; 요지부동 北…협상장 끌어낼 한미 정상 메시지에 주목</a></li>
+<li><a href="#news-56">李대통령 &amp;quot;페루, 태평양 건너 중요 파트너…육해공 분야 진전 위해 노력...</a></li>
+<li><a href="#news-57">미국, 리비아에 8조원 규모 군용기 판매 추진…의회 우려 확산</a></li>
+<li><a href="#news-58">국립창원대 연구인력혁신센터, 중소기업 지원 유공 &#x27;중기부 장관상&#x27; 등...</a></li>
+<li><a href="#news-59">李 &amp;quot;中, 한반도 평화 위해 건설적 역할해야&amp;quot; [G20 정상회의 폐막]</a></li></ol></details>
+  </details>
+  
+</nav>
+
+<main class="content" id="top">
+  <h1>Aero Insight 일일 뉴스 브리핑 — 2026-12-16</h1>
+  <div class="disclaimer">본 보고서는 AI가 자동으로 수집·요약한 내용입니다. 원문을 반드시 확인하세요.</div>
+  
+  <table>
+    <tr><th>수집 출처</th><th>조건</th><th>수집 건수</th></tr>
+    <tr><td>네이버 뉴스 API</td><td>키워드: 항공우주, 방위산업, 우주항공청, 방산 / 최근 1일</td><td>60건</td></tr>
+    <tr><td>Google News RSS</td><td>미국 항공우주·방산 특허 관련 뉴스 / 최근 1일</td><td>0건</td></tr>
+  </table>
+  
+  <h2>국내 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (20건)</h3>
+<div class="card" id="news-1"><h3><a href="https://view.asiae.co.kr/article/2026121618284305583" target="_blank" rel="noopener">北, 서해상으로 근거리 탄도미사일 발사…6일 만에 도발</a></h3><p>북한이 평안북도 정주군 일대에서 서해상으로 근거리 탄도미사일을 포함한 다수의 발사체를 발사하며 6일 만에 무력 도발을 감행했다. 합동참모본부는 북한의 추가 동향을 예의주시하며 대비태세를 유지하고 있다. [출처: view.asiae.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-2"><h3><a href="https://www.etoday.co.kr/news/view/2661871" target="_blank" rel="noopener">북한, 서해상으로 탄도미사일 등 수 발 발사…엿새 만에 또 도발</a></h3><p>북한이 평안북도 정주 일대에서 서해상으로 근거리 탄도미사일 수 발을 발사하며 올해 들어 21번째 도발을 감행했다. 이번 발사는 지난 도발 이후 엿새 만에 이루어진 것으로 군 당국이 즉각 감시 및 경계태세를 강화했다. [출처: etoday.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-4"><h3><a href="https://www.kgnews.co.kr/kgnews/article.html?no=924168" target="_blank" rel="noopener">합참 &quot;北 서해로 탄도미사일 발사&quot;...G20 한미회담 발표 직후</a></h3><p>북한이 G20 한미회담 개최 발표 직후 평안북도 일대에서 서해상으로 탄도미사일 등 발사체 여러 발을 발사했다. 합동참모본부는 관련 사실을 신속히 파악하고 한미 간 공조를 바탕으로 대비 태세를 유지하고 있다. [출처: kgnews.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-5"><h3><a href="https://www.news1.kr/politics/assembly/6389405" target="_blank" rel="noopener">北 또 &#x27;무력 도발&#x27;에…與 &quot;즉각 중단해야&quot; 野 &quot;李대통령 속수무책&quot;</a></h3><p>한미정상회담을 사흘 앞두고 북한이 서해상으로 탄도미사일 추정 발사체를 발사하자 여야가 상반된 논평을 내놓았다. 여당은 북한의 도발을 즉각 중단하라고 촉구한 반면 야당은 현 정부의 안보 대응을 비판했다. [출처: 뉴스1, 2026-12-16]</p></div>
+<div class="card" id="news-6"><h3><a href="https://www.news1.kr/diplomacy/defense-diplomacy/6389392" target="_blank" rel="noopener">[일지] 북한 올해 22번째 탄도미사일 도발…한미 정상회담 겨냥</a></h3><p>북한이 한미 정상회담을 겨냥하여 올해 22번째 탄도미사일 관련 무력 도발을 단행했다. 군 당국은 연이은 북한의 미사일 발사 일지를 분석하며 안보 태세를 점검하고 있다. [출처: 뉴스1, 2026-12-16]</p></div>
+<div class="card" id="news-7"><h3><a href="https://www.slist.kr/news/articleView.html?idxno=790312" target="_blank" rel="noopener">북한, 서해로 탄도미사일 발사…G20 한미회담 발표직후</a></h3><p>북한이 G20 한미회담 발표 직후 평안북도 정주군 일대에서 서해상으로 근거리 탄도미사일(CRBM)을 발사했다. 합동참모본부는 이번 발사체를 포착하고 관련 동향을 예의주시하며 대비태세를 갖추고 있다고 밝혔다. [출처: slist.kr, 2026-12-16]</p></div>
+<div class="card" id="news-8"><h3><a href="https://www.news1.kr/photos/8267314" target="_blank" rel="noopener">[그래픽] 올해 북한미사일 발사 일지</a></h3><p>한미 정상회담을 사흘 앞둔 시점에 북한이 근거리탄도미사일(CRBM)을 발사하는 무력 도발을 감행했다. 합동참모본부가 포착한 이번 발사 상황을 포함하여 올해 북한의 미사일 도발 일지가 그래픽으로 정리됐다. [출처: 뉴스1, 2026-12-16]</p></div>
+<div class="card" id="news-12"><h3><a href="https://www.yna.co.kr/view/AKR20261216173600004?input=1195m" target="_blank" rel="noopener">&quot;성적에 얽매이지 말자&quot;…서울대 공대, 창업인재 투자 본격화</a></h3><p>서울대 항공우주공학과 학생들이 미국 소방 구조국과 업무협약을 맺고 인명구조용 드론을 개발하는 등 실전 중심의 연구 성과를 내고 있다. 대학 측은 성적 중심의 교육에서 벗어나 창업과 실무 역량을 갖춘 혁신 인재 양성에 본격적으로 투자하고 있다. [출처: 연합뉴스, 2026-12-16]</p></div>
+<div class="card" id="news-13"><h3><a href="https://www.gamemeca.com/mv.php?inflow=naver_s&amp;gid=1785706" target="_blank" rel="noopener">픽셀 생존 크래프팅 &#x27;루인스 투 포트리스&#x27; 정식 출시 전환</a></h3><p>생존 크래프팅 게임 &#x27;루인스 투 포트리스&#x27;가 정식 출시로 전환되며 C4와 로켓 등 다양한 화기를 활용한 전술적 침투 요소를 선보였다. 건축물의 지지대를 폭파해 건물을 무너뜨리는 등의 물리 기반 파괴 작전이 게임 내 주요 특징이다. [출처: gamemeca.com, 2026-12-16]</p></div>
+<div class="card" id="news-21"><h3><a href="https://www.kmib.co.kr/article/20261216502211" target="_blank" rel="noopener">해수부·해진공, 선화주 상생협력 확대… 현대제철 등 2곳 인증</a></h3><p>해양수산부와 한국해양진흥공사가 선사와 화주 간의 상생협력을 촉진하기 위해 현대제철 등 2개 기업을 우수 인증기업으로 선정했습니다. 행사에서는 우수 인증기업인 우주해운항공이 상생 사례를 공유하고, 희망 기업들을 위한 상담 부스가 운영되었습니다. [출처: 국민일보, 2026-12-16]</p></div>
+<div class="card" id="news-22"><h3><a href="https://www.joongdo.co.kr/web/view.php?key=20261216010005865" target="_blank" rel="noopener">“우주 시험시설 문턱 낮추고 충청권 후속 위성 ‘한빛샛’ 추진하자”</a></h3><p>발사 시 발생하는 극심한 진동과 우주방사선 등을 견디는 우주 부품 및 위성 테스트의 진입 장벽을 낮춰야 한다는 제언이 나왔습니다. 아울러 &#x27;대전샛-1호&#x27;의 성공적인 성과를 이어받아 세종·충남 등 충청권 후속 위성인 &#x27;한빛샛&#x27; 프로젝트를 추진해야 한다는 의견이 제시되었습니다. [출처: joongdo.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-23"><h3><a href="https://www.joongdo.co.kr/web/view.php?key=20261216010005566" target="_blank" rel="noopener">[기획]대전 첫 위성 ‘대전샛-1호’ 발사 69일째 순항…교신·지구관측...</a></h3><p>대전 지역의 중소·벤처기업 5개사가 협력해 독자 설계 및 제작한 초소형 인공위성 &#x27;대전샛-1호&#x27;가 우주 공간에서 정상 가동 69일째를 맞이했습니다. 현재 지상국과의 안정적인 양방향 교신을 이어가며 지구 관측 임무를 원활히 수행하고 있습니다. [출처: joongdo.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-24"><h3><a href="https://www.joongdo.co.kr/web/view.php?key=20261216010005831" target="_blank" rel="noopener">우주 궤도서 증명한 ‘대전 기술’… 대전샛 참여 5개사 387억 투자·해외...</a></h3><p>대전을 기반으로 한 민간 우주기업들이 참여한 초소형 인공위성 &#x27;대전샛-1호&#x27;가 궤도 안착에 성공하며 기술력을 입증했습니다. 이 성과에 힘입어 참여 기업들은 387억 원 규모의 투자를 유치하고 해외 시장 진출을 모색하고 있습니다. [출처: joongdo.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-25"><h3><a href="http://www.yonhapnewstv.co.kr/news/MYH20261216185549tSw" target="_blank" rel="noopener">北, 한미 국방장관 회담 당일 서해로 탄도미사일 발사</a></h3><p>북한이 평안북도 정주 일대에서 서해상으로 근거리 탄도미사일을 포함한 발사체 여러 발을 발사했습니다. 이번 무력 도발은 한미 국방장관 회담이 열린 당일에 감행되어 한미 정보당국의 정밀 분석이 이루어졌습니다. [출처: yonhapnewstv.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-26"><h3><a href="https://www.ngonews.kr/news/articleView.html?idxno=246264" target="_blank" rel="noopener">한미 정상회담 일정 발표 직후 북한, 서해상으로 근거리 탄도미사일(CRB...</a></h3><p>한미 정상회담 일정 발표 직후 북한이 평안북도 정주군 일대에서 서해상으로 근거리 탄도미사일(CRBM) 등 다수의 발사체를 쏘아 올렸습니다. 합동참모본부는 우리 군이 초기부터 이를 포착하여 한미 정보당국과 함께 공조 대응하고 있다고 밝혔습니다. [출처: ngonews.kr, 2026-12-16]</p></div>
+<div class="card" id="news-27"><h3><a href="https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690233.html" target="_blank" rel="noopener">北, 엿새 만에 또 탄도미사일 발사…이번엔 서해로 &#x27;수 발&#x27; 발사</a></h3><p>북한이 지난 10일 동해상 도발 이후 엿새 만에 다시 서해상으로 탄도미사일 무력 시위를 벌였습니다. 합동참모본부에 따르면 북한은 평안북도 정주군 일대에서 근거리 탄도미사일을 포함한 여러 발의 발사체를 발사했습니다. [출처: TV조선, 2026-12-16]</p></div>
+<div class="card" id="news-28"><h3><a href="https://news.bbsi.co.kr/news/articleView.html?idxno=4125361" target="_blank" rel="noopener">北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후</a></h3><p>G20 계기 미중 정상의 한반도 논의 및 한미회담 일정 발표 직후 북한이 서해상으로 근거리 탄도미사일(CRBM)을 발사했습니다. 합동참모본부는 북한 평안북도 정주군 일대에서 발사된 여러 발의 발사체 궤적을 실시간으로 추적 및 감시했습니다. [출처: news.bbsi.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-29"><h3><a href="https://www.newscj.com/news/articleView.html?idxno=3458145" target="_blank" rel="noopener">북한, 엿새 만에 탄도미사일 발사… 올해 21번째</a></h3><p>북한이 올해 들어 21번째 무력 도발로 평안북도 정주군 일대에서 서해상을 향해 근거리 탄도미사일 등 발사체 여러 발을 발사했습니다. 이는 지난 10일 단거리 탄도미사일 발사 이후 불과 엿새 만에 재개된 미사일 도발입니다. [출처: newscj.com, 2026-12-16]</p></div>
+<div class="card" id="news-30"><h3><a href="https://www.gokorea.kr/news/articleView.html?idxno=889515" target="_blank" rel="noopener">합참 &amp;quot;북한, 서해상으로 미상 발사체 발사&amp;quot;…탄도미사일이면 엿새 만</a></h3><p>북한이 서해상으로 미상의 발사체를 발사하여 합동참모본부가 정확한 제원과 사거리를 분석 중이다. 이번 발사체가 탄도미사일인지 여부는 아직 확인되지 않았으나 군 당국은 감시 태세를 유지하고 있다. [출처: gokorea.kr, 2026-12-16]</p></div>
+<div class="card" id="news-31"><h3><a href="https://www.dailian.co.kr/news/view/1728288/?sc=Naver" target="_blank" rel="noopener">北, 서해상으로 미상 발사체 발사…탄도미사일이면 엿새 만</a></h3><p>합동참모본부는 북한이 서해상으로 미상 발사체를 발사했다고 발표하며 추가 발사에 대비해 감시 및 경계 태세를 강화하고 있다. 군은 탄도미사일과 순항미사일 등 다양한 가능성을 열어두고 비행 정보를 분석하고 있다. [출처: dailian.co.kr, 2026-12-16]</p></div>
+<h3 class="cat-heading">✈ 항공 (20건)</h3>
+<div class="card" id="news-0"><h3><a href="https://www.fnnews.com/news/202612161811498858" target="_blank" rel="noopener">발사대와 요격부대·병력이 하나의 팀 &#x27;빈틈없는 기동 방공망&#x27; [르포]</a></h3><p>다비드 슬링 등 다양한 방어체계가 협력하여 미사일과 드론 등의 표적을 요격하는 빈틈없는 기동 방공망의 실태를 조명했다. 각 체계가 유기적으로 연동되어 높은 요격 성공률을 목표로 합동 작전을 수행하고 있음을 보여준다. [출처: 파이낸셜뉴스, 2026-12-16]</p></div>
+<div class="card" id="news-3"><h3><a href="https://www.news1.kr/it-science/general-science/6388815" target="_blank" rel="noopener">백신 100일 개발·우주 발사비 10분의 1…국가전략기술 청사진(종합)</a></h3><p>정부가 우주항공·해양 분야에서 재사용 발사체와 위성 시스템, 첨단 항공기 엔진 등 6대 중점기술의 개발 방향을 제시했다. 특히 재사용 발사체를 활용해 우주 발사 비용을 10분의 1 수준으로 절감하겠다는 국가전략기술 청사진을 밝혔다. [출처: 뉴스1, 2026-12-16]</p></div>
+<div class="card" id="news-9"><h3><a href="https://www.dt.co.kr/article/12101051?ref=naver" target="_blank" rel="noopener">통합 대한항공, 항공운송사업운항증명 승인… 17일 공식 출범</a></h3><p>대한항공이 국토교통부로부터 안전 운항 체계 검증을 거쳐 통합 항공사 항공운송사업운항증명(AOC)을 최종 승인받았다. 이에 따라 통합 대한항공은 오는 17일 공식 출범하며 본격적인 통합 항공 서비스 운영에 돌입한다. [출처: 디지털타임스, 2026-12-16]</p></div>
+<div class="card" id="news-10"><h3><a href="https://www.bloter.net/news/articleView.html?idxno=681534" target="_blank" rel="noopener">[K방산 무인체계]③ LIG D&amp;amp;A, 입찰제한 직격탄…&#x27;대드론&#x27; 비상</a></h3><p>LIG D&amp;A가 입찰 제한 처분의 직격탄을 맞으면서 적의 소형무인기를 전자파 교란(재밍)으로 추락시키는 대드론(Anti-Drone) 체계 사업 추진에 비상이 걸렸다. 국가계약법이 적용되는 관련 사업이 방산업체 지정 취소 검토 대상에도 오르며 무인체계 전력화 차질이 우려된다. [출처: 블로터, 2026-12-16]</p></div>
+<div class="card" id="news-14"><h3><a href="https://www.seoul.co.kr/news/economy/car/2026/12/16/20261216500336?wlog_tag3=naver" target="_blank" rel="noopener">인천공항 착륙한 ‘벤츠의 유혹’</a></h3><p>글로벌 자동차 브랜드 벤츠가 인천국제공항에 전용 라운지를 오픈하며 공항 라운지 시장에 진출했다. 이는 기존 항공사와 카드사 중심이던 공항 서비스 영역을 자동차 구매 실적과 연계해 확장한 이례적인 사례다. [출처: 서울신문, 2026-12-16]</p></div>
+<div class="card" id="news-15"><h3><a href="https://www.yna.co.kr/view/AKR20261216146000704?input=1195m" target="_blank" rel="noopener">[영상] 기수 돌리지 않고 후방 표적 공격…튀르키예 유도탄 시험 성공</a></h3><p>튀르키예 방산기업들이 기체를 선회하지 않고도 후방 표적을 타격할 수 있는 유도무기 시험발사에 성공했다. 이 유도탄은 전투기와 무인기(드론)에서 각각 운용되어 전술적 타격 능력을 대폭 향상시킬 것으로 기대된다. [출처: 연합뉴스, 2026-12-16]</p></div>
+<div class="card" id="news-32"><h3><a href="https://www.jnilbo.com/news/articleView.html?idxno=90000094339" target="_blank" rel="noopener">네이버 AI 에이전트 &#x27;버드&#x27; 출시…쇼핑부터 예약·일정 관리까지 대화로</a></h3><p>네이버가 대화만으로 쇼핑, 예약, 일정 관리를 수행할 수 있는 AI 에이전트 &#x27;버드&#x27;를 출시했다. 이 서비스는 학교 알림장에서 준비물을 추출해 장바구니에 담거나 항공권 가격 변화를 알려주는 등 다양한 편의 기능을 제공한다. [출처: jnilbo.com, 2026-12-16]</p></div>
+<div class="card" id="news-33"><h3><a href="https://www.dt.co.kr/article/12101045?ref=naver" target="_blank" rel="noopener">美 기술로 출발한 국산 전차… 40년 만에 수출 강국으로</a></h3><p>미국의 기술 지원으로 시작된 한국의 전차 개발 역사가 40년 만에 세계적인 수출 강국 반열에 올랐다. 현재 전 세계적으로 전차의 드론 방어 체계 개발이 화두인 가운데, 국내 방산 업계도 이를 신속히 도입해야 한다는 목소리가 나온다. [출처: 디지털타임스, 2026-12-16]</p></div>
+<div class="card" id="news-39"><h3><a href="https://www.ajunews.com/view/20261216145158437" target="_blank" rel="noopener">[국민투자상품 ETF의 추락] 83% 오른 K 반도체·55% 빠진 美 드론…ETF 수...</a></h3><p>미국 드론과 도심항공교통(UAM) 관련 기업에 투자하는 상장지수펀드(ETF)가 큰 폭으로 하락하며 부진한 성적을 기록했다. 이와 대조적으로 국내 반도체 관련 ETF는 높은 상승세를 기록하며 상품별로 희비가 엇갈렸다. [출처: 아주경제, 2026-12-16]</p></div>
+<div class="card" id="news-40"><h3><a href="https://www.hankyung.com/article/2026121642046" target="_blank" rel="noopener">웨이버스, 상장 후 첫 현금배당…주당 100원씩 총 9.3억원</a></h3><p>공간 인공지능(GeoAI)과 디지털트윈 및 도심항공교통(UAM) 통합관제 분야를 주력으로 하는 웨이버스가 상장 후 첫 현금배당을 실시합니다. 최근 공간정보와 AI를 결합한 신사업 분야에서 지속적인 수주 성과를 거두며 주주환원에 나섰습니다. [출처: 한국경제, 2026-12-16]</p></div>
+<div class="card" id="news-41"><h3><a href="https://sports.donga.com/region/article/all/20261216/135210996/1" target="_blank" rel="noopener">인천시의회, “2027년 정책연구 청사진 마련”…생활밀착형 현안부터 미...</a></h3><p>인천시의회가 공항과 항만 등 지역 인프라를 미래산업과 연계하기 위한 2027년 정책연구 청사진을 마련했습니다. 특히 해상풍력, 도심항공교통(UAM), 항공정비산업(MRO) 등의 육성 방안을 연구하여 기업 투자 유치와 일자리 창출을 도모할 계획입니다. [출처: 동아일보, 2026-12-16]</p></div>
+<div class="card" id="news-42"><h3><a href="http://www.gndomin.com/news/articleView.html?idxno=501384" target="_blank" rel="noopener">창녕군, 2026년 경남도 지방하천정비 평가 &#x27;최우수기관&#x27; 선정</a></h3><p>창녕군이 드론 등 스마트 장비를 활용해 하천 점검과 재해조사의 효율성을 높인 점을 인정받아 지방하천정비 평가에서 최우수기관으로 선정되었습니다. 무인 항공 장비를 통해 재난·재해 예방 업무의 정확도를 대폭 끌어올렸습니다. [출처: gndomin.com, 2026-12-16]</p></div>
+<div class="card" id="news-43"><h3><a href="http://www.gndomin.com/news/articleView.html?idxno=501309" target="_blank" rel="noopener">포토-함안군, 겨울철 대형산불 대비 합동 진화훈련 실시</a></h3><p>경남 함안군이 겨울철 대형산불에 대비하여 관계기관과 함께 합동 진화훈련을 실시했습니다. 특히 드론을 투입해 산불 현장의 잔불과 미세한 불씨를 정밀하게 확인하는 입체적 대응 훈련을 진행했습니다. [출처: gndomin.com, 2026-12-16]</p></div>
+<div class="card" id="news-44"><h3><a href="https://www.sedaily.com/article/20127622?ref=naver" target="_blank" rel="noopener">“대만 지도자 지지 안해”…희토류 거래 위한 ‘中 환심 사기’ 해석</a></h3><p>대만에 대한 미국의 F-16 신형 전투기 및 MQ-9B 무인기(드론) 등 주요 대외군사판매(FMS) 물량 인도가 큰 폭으로 지연되고 있습니다. 이는 미·중 간 외교적 전략과 희토류 공급망 거래 등의 복합적인 정세가 작용한 것으로 분석됩니다. [출처: 서울경제, 2026-12-16]</p></div>
+<div class="card" id="news-45"><h3><a href="https://monthly.chosun.com/news/articleView.html?idxno=72295" target="_blank" rel="noopener">2026 드론인의 밤·드론 공로상 시상식 개최</a></h3><p>국방부와 산업통상부 등이 후원한 &#x27;2026 드론인의 밤·드론 공로상 시상식&#x27;이 전쟁기념관에서 개최되었습니다. 국내 무인기 산업의 발전과 기술 경쟁력 강화를 도모하는 산·학·연·군 관계자들의 교류의 장이 마련되었습니다. [출처: 조선일보, 2026-12-16]</p></div>
+<div class="card" id="news-46"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612161602377000" target="_blank" rel="noopener">미 F-16V 6대 다음 주 타이완 도착...총 11대로 증가</a></h3><p>미국으로부터 도입하는 F-16V 전투기 추가 물량이 대만에 도착하며 전력이 점차 강화되고 있습니다. 이와 함께 대만 국방부는 군용기 위협에 대응하기 위해 대규모 무인기(드론) 및 무인수상정 도입 사업을 적극 추진하고 있습니다. [출처: YTN, 2026-12-16]</p></div>
+<div class="card" id="news-47"><h3><a href="https://www.kukinews.com/article/view/kuk202612160166?mtm_campaign=naver" target="_blank" rel="noopener">전작권·자주국방에 12조 육박…첨단전력 중심 군 구조 대전환 [2027 국방...</a></h3><p>정부가 전시작전통제권 전환과 자주국방 역량 강화를 위해 12조 원에 달하는 예산을 투입해 첨단전력 중심의 군 구조 개편에 나섭니다. 특히 무인기 침투, 사이버 공격, GPS 전파교란 등 복합적인 안보 위협에 대응하기 위한 범정부 통합방위체계가 구축됩니다. [출처: kukinews.com, 2026-12-16]</p></div>
+<div class="card" id="news-48"><h3><a href="https://www.yna.co.kr/view/AKR20261216125900009?input=1195m" target="_blank" rel="noopener">美 F-16V 전투기 3차분 6대, 내주 대만 도착…총 11대로 늘어</a></h3><p>미국산 F-16V 전투기 3차 도입분이 대만에 도착하면서 방위 태세가 보강되고 있습니다. 아울러 대만은 군사력 현대화의 일환으로 약 1조 3천억 원 규모의 드론(무인기) 대량 구매 사업을 진행하고 있습니다. [출처: 연합뉴스, 2026-12-16]</p></div>
+<div class="card" id="news-54"><h3><a href="https://www.edaily.co.kr/News/Read?newsId=04637926645679176&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">백종헌 의원 前 보좌관 뇌물 재판…&#x27;대가 관계 없다&#x27; 무죄 주장</a></h3><p>국회의원 전 보좌관 박모 씨가 연루된 뇌물 수수 혐의 재판에서 피고인 측이 대가 관계를 전면 부인하며 무죄를 주장했습니다. 항공권 수수 등에 대해선 편의상 결제 후 정산을 마쳤다고 해명했습니다. [출처: 이데일리, 2026-12-16]</p></div>
+<div class="card" id="news-55"><h3><a href="https://www.dt.co.kr/article/12101052?ref=naver" target="_blank" rel="noopener">1월 유류 할증료 내린다… 뉴욕 왕복 24만1800원↓</a></h3><p>국제유가 하락세의 영향으로 내년 1월 국제선 항공권에 부과되는 유류 할증료가 큰 폭으로 인하됩니다. 이에 따라 미주 등 장거리 노선을 이용하는 승객들의 운임 부담이 줄어들 전망입니다. [출처: 디지털타임스, 2026-12-16]</p></div>
+<h3 class="cat-heading">🛡 방산 (20건)</h3>
+<div class="card" id="news-11"><h3><a href="https://www.kyeonggi.com/article/20261216580599" target="_blank" rel="noopener">한미 정상회담 발표 직후 날아오른 北 미사일…6일 만에 또 발사</a></h3><p>북한이 한미 정상회담 발표 직후 평안북도 정주군 일대에서 서해상으로 근거리 탄도미사일을 포함한 수 발의 발사체를 발사했다. 우리 군은 합동참모본부를 중심으로 추가 발사에 대비해 감시를 강화하고 경계 태세를 유지하고 있다. [출처: kyeonggi.com, 2026-12-16]</p></div>
+<div class="card" id="news-16"><h3><a href="https://www.polinews.co.kr/news/articleView.html?idxno=750917" target="_blank" rel="noopener">현대로템 &#x27;K2&#x27;, 글로벌 방산시장 확대 공략…수출 다변화·수익성 시험대</a></h3><p>현대로템의 K2 주력전차가 사우디아라비아와 UAE 등 중동 시장을 겨냥하며 수출 다변화에 나섰다. 중동 지역은 군 현대화 수요가 높지만 기존 글로벌 방산기업들과의 경쟁이 치열하고 까다로운 산업협력 조건을 충족해야 하는 시험대에 올랐다. [출처: polinews.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-17"><h3><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008896347&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener">이 대통령 &quot;한·페루 방산협력 진전 노력…잠수함 공동개발 협력&quot;</a></h3><p>이재명 대통령은 페루 언론과의 인터뷰에서 지상, 해상, 항공 분야 전반에서 방위산업 협력을 강화하고 있다고 밝혔다. 특히 양국 간 잠수함 공동개발 등 미래 지향적인 방산 파트너십을 진전시키기 위해 지속적으로 노력하고 있음을 강조했다. [출처: news.sbs.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-18"><h3><a href="https://www.joongang.co.kr/article/25488195" target="_blank" rel="noopener">탄소산업진흥원, ‘환경·신뢰성’까지 국제공인시험 인정 확대</a></h3><p>한국탄소산업진흥원이 우주, 방산, 로봇 등 극한 환경에 쓰이는 소재의 시험 범위를 환경 및 신뢰성 분야까지 확대했다. 급격한 온도 변화 등 가혹한 조건에서 사용되는 탄소복합재와 핵심 부품의 국제 공인 인증을 지원하여 국내 방산·우주 부품의 신뢰성을 높이게 된다. [출처: 중앙일보, 2026-12-16]</p></div>
+<div class="card" id="news-19"><h3><a href="https://www.edaily.co.kr/News/Read?newsId=04575606645679176&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">北, 엿새 만에 탄도미사일 등 여러발 발사…이례적 서해상으로(상보)</a></h3><p>북한이 불과 엿새 만에 다시 평안북도 정주 일대에서 서해상을 향해 탄도미사일 등 여러 발의 발사체를 발사했다. 군 당국은 이번 발사가 신형 무기체계의 성능을 검증하기 위한 목적일 가능성을 열어두고 관련 동향을 면밀히 분석 중이다. [출처: 이데일리, 2026-12-16]</p></div>
+<div class="card" id="news-20"><h3><a href="https://www.mk.co.kr/article/12235774" target="_blank" rel="noopener">北, 이번엔 서해상으로 근거리 탄도미사일 도발…엿새 만에 미사일 무력...</a></h3><p>북한이 평안북도 정주 일대에서 서해상으로 근거리 탄도미사일(CRBM) 등 발사체 여러 발을 발사하며 엿새 만에 무력 시위를 재개했습니다. 이번 미사일은 전방 부대와 포병 진지 등 가까운 표적을 겨냥한 전술 무기체계로 분석됩니다. [출처: 매일경제, 2026-12-16]</p></div>
+<div class="card" id="news-34"><h3><a href="http://www.econonews.co.kr/news/articleView.html?idxno=448742" target="_blank" rel="noopener">HD건설기계, 북미서 발전용 엔진 3800억 수주…AI 데이터센터 전력 수요...</a></h3><p>HD건설기계가 북미 지역에서 AI 데이터센터의 급증하는 전력 수요에 대응하기 위해 3800억 원 규모의 발전용 엔진을 수주했다. 이 회사는 전차용 방산 엔진과 초대형 발전용 엔진을 함께 생산할 수 있는 설비를 갖추고 관련 파워솔루션 사업을 확장하고 있다. [출처: econonews.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-35"><h3><a href="https://www.klnews.co.kr/news/articleView.html?idxno=324090" target="_blank" rel="noopener">여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성</a></h3><p>여수광양항만공사가 채용 과정의 공정성을 높이기 위해 AI 전문 감독인력인 &#x27;인스펙터&#x27;를 시험장에 도입했다. 기존의 사람 감독관 외에 AI 감독관을 추가하여 시험장 내 부정행위를 예방하고 감시 체계를 강화했다. [출처: klnews.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-36"><h3><a href="https://www.jemin.com/news/articleView.html?idxno=852270" target="_blank" rel="noopener">북한, 서해 방향으로 미확인 발사체 발사…합참, 탄도미사일 여부 분석</a></h3><p>군 당국이 북한의 서해 방향 미확인 발사체 발사를 포착하고 탄도미사일 및 순항미사일 등 다양한 무기체계 가능성을 두고 정밀 분석에 착수했다. 구체적인 비행 정보는 아직 공개되지 않은 상태다. [출처: jemin.com, 2026-12-16]</p></div>
+<div class="card" id="news-37"><h3><a href="https://www.mk.co.kr/article/12235865" target="_blank" rel="noopener">&amp;quot;韓 ETF 시장에 향후 10년 주도할 투자테마 선보일 것&amp;quot;</a></h3><p>글로벌 지수사업자인 인덱스의 최고경영자가 방한하여 향후 한국의 상장지수펀드(ETF) 시장을 주도할 맞춤형 투자 테마를 선보이겠다고 밝혔다. 자산운용사의 요구에 맞춘 독자적인 지수 설계와 자체 테마 분류 체계를 적극 활용할 예정이다. [출처: 매일경제, 2026-12-16]</p></div>
+<div class="card" id="news-38"><h3><a href="https://www.gukjenews.com/news/articleView.html?idxno=3784204" target="_blank" rel="noopener">북한, 엿새 만에 서해로 발사체…탄도미사일 여부 분석 중</a></h3><p>북한이 불과 엿새 만에 다시 서해상으로 발사체를 쏘아 올리며 군 당국이 경계 태세를 높이고 있다. 이번 발사는 근거리 탄도미사일이나 순항미사일 등의 무기 성능을 시험하기 위한 목적으로 추정된다. [출처: gukjenews.com, 2026-12-16]</p></div>
+<div class="card" id="news-49"><h3><a href="http://www.gndomin.com/news/articleView.html?idxno=501413" target="_blank" rel="noopener">경남중기청 &#x27;2026년 명문장수기업&#x27; 선정 현판식 개최</a></h3><p>정밀 금속표면처리와 항공·방산 부품 가공 전문기업인 삼우금속공업이 &#x27;명문장수기업&#x27;으로 선정되었습니다. 고도의 도장 및 도금 기술을 바탕으로 대형 상업용 항공기와 방위산업에 필수적인 핵심 부품을 안정적으로 공급해 온 공로를 인정받았습니다. [출처: gndomin.com, 2026-12-16]</p></div>
+<div class="card" id="news-50"><h3><a href="http://www.gndomin.com/news/articleView.html?idxno=501317" target="_blank" rel="noopener">2026 사천에어쇼 24만3000명 방문 &#x27;성과&#x27;</a></h3><p>2026 사천에어쇼에 24만 명이 넘는 관람객이 방문하여 성공적인 성과를 거두었습니다. 행사장에서는 다수의 계약과 MOU가 체결되며 우주항공방위산업전으로서의 위상을 높였습니다. [출처: gndomin.com, 2026-12-16]</p></div>
+<div class="card" id="news-51"><h3><a href="https://view.asiae.co.kr/article/2026121618090855701" target="_blank" rel="noopener">李대통령 &amp;quot;페루는 중요한 미래 파트너…잠수함 공동 개발·핵심광물 협...</a></h3><p>이재명 대통령은 페루 방문을 앞두고 방산 및 인프라 등 다방면에서의 협력 확대 의지를 밝혔습니다. 특히 잠수함 공동 개발과 핵심광물 공급망 구축을 통해 양국 관계를 강화할 계획입니다. [출처: view.asiae.co.kr, 2026-12-16]</p></div>
+<div class="card" id="news-52"><h3><a href="https://www.venturesquare.net/1137757/" target="_blank" rel="noopener">비링커, 제조업에 팹리스 모델을 입히다…프리 시리즈A 투자 유치</a></h3><p>제조업 분야 팹리스(공장 없는 반도체 설계 전문) 모델을 지향하는 비링커가 프리 시리즈A 투자를 유치하며 성장을 이어가고 있습니다. 최근에는 미국 방산 기업과의 사업 협력을 논의하는 등 글로벌 시장으로 영역을 넓히고 있습니다. [출처: venturesquare.net, 2026-12-16]</p></div>
+<div class="card" id="news-53"><h3><a href="https://www.news1.kr/diplomacy/defense-diplomacy/6389307" target="_blank" rel="noopener">&#x27;대화 거부&#x27; 요지부동 北…협상장 끌어낼 한미 정상 메시지에 주목</a></h3><p>북한이 대화를 거부하는 가운데, 한미 정상회담에서 나올 대북 메시지에 이목이 집중되고 있습니다. 양국은 북한의 핵실험 및 미사일 시험발사 중지를 유도하기 위한 외교적 전략을 조율 중입니다. [출처: 뉴스1, 2026-12-16]</p></div>
+<div class="card" id="news-56"><h3><a href="https://www.mt.co.kr/politics/2026/12/16/2026121617001751583" target="_blank" rel="noopener">李대통령 &amp;quot;페루, 태평양 건너 중요 파트너…육해공 분야 진전 위해 노력...</a></h3><p>이재명 대통령은 페루 언론과의 인터뷰에서 전차와 장갑차, 잠수함 등 육해공 전반에 걸친 방산 협력 강화 의지를 표명했습니다. 공동 개발과 기술 협력을 통해 페루의 국방력 강화를 지원할 방침입니다. [출처: 머니투데이, 2026-12-16]</p></div>
+<div class="card" id="news-57"><h3><a href="https://www.newsis.com/view/NISX20261216_0003911880" target="_blank" rel="noopener">미국, 리비아에 8조원 규모 군용기 판매 추진…의회 우려 확산</a></h3><p>미국 정부가 리비아에 8조 원 규모의 대형 군용기 판매를 추진하면서 미 의회 내에서 우려의 목소리가 커지고 있습니다. 명확한 정치적 통합 전제 조건 없이 대규모 방위산업 수출을 진행하는 것이 부적절하다는 지적이 나오고 있습니다. [출처: 뉴시스, 2026-12-16]</p></div>
+<div class="card" id="news-58"><h3><a href="http://www.gndomin.com/news/articleView.html?idxno=501252" target="_blank" rel="noopener">국립창원대 연구인력혁신센터, 중소기업 지원 유공 &#x27;중기부 장관상&#x27; 등...</a></h3><p>국립창원대 연구인력혁신센터가 방산강소기업 육성 및 국방벤처 지원 사업 등에서 뛰어난 성과를 인정받아 중소벤처기업부 장관상을 수상했습니다. 센터는 하이브리드 방탄 패널 개발 등 국방 R&amp;D 분야에서 중소기업을 적극 지원하고 있습니다. [출처: gndomin.com, 2026-12-16]</p></div>
+<div class="card" id="news-59"><h3><a href="https://www.fnnews.com/news/202612161829008807" target="_blank" rel="noopener">李 &amp;quot;中, 한반도 평화 위해 건설적 역할해야&amp;quot; [G20 정상회의 폐막]</a></h3><p>G20 정상회의 계기 열린 양국 간 회담에서 이재명 대통령은 캐나다 총리와 인공지능(AI) 및 방산 분야 협력 확대를 논의했습니다. 또한 한국 방산기업의 캐나다 진출 여건을 개선하기 위해 긴밀히 협력하기로 했습니다. [출처: 파이낸셜뉴스, 2026-12-16]</p></div>
+  
+
+  <hr>
+  <div class="footer">생성 시각: 2026-12-16 10:02 KST</div>
+</main>
+
+</body>
+</html>
