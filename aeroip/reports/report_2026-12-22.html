@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero Insight 일일 뉴스 브리핑 — 2026-12-22</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f6f8fa; color: #24292f;
+  display: flex; align-items: flex-start;
+}
+
+/* ── 사이드바 ── */
+.sidebar {
+  position: sticky; top: 0;
+  width: 320px; min-width: 320px; flex-shrink: 0;
+  height: 100vh;
+  background: #161b22; color: #c9d1d9;
+  overflow-y: auto; padding: 20px 0;
+  border-right: 1px solid #30363d;
+}
+.sidebar .logo {
+  padding: 0 16px 14px;
+  font-size: 14px; font-weight: 700; color: #58a6ff;
+  border-bottom: 1px solid #30363d; margin-bottom: 8px;
+}
+.sidebar .logo span {
+  color: #8b949e; font-weight: 400;
+  font-size: 11px; display: block; margin-top: 3px;
+}
+.sidebar details { margin: 2px 0; }
+.sidebar summary {
+  padding: 8px 16px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: #c9d1d9;
+  list-style: none; display: flex; align-items: center; gap: 8px;
+  user-select: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary:hover { background: #21262d; }
+.sidebar summary .arrow {
+  font-size: 9px; display: inline-block;
+  transition: transform 0.15s;
+}
+.sidebar details[open] summary .arrow { transform: rotate(90deg); }
+.sidebar summary .cnt {
+  margin-left: auto; background: #21262d;
+  font-size: 10px; padding: 1px 7px;
+  border-radius: 10px; color: #8b949e;
+}
+/* 카테고리 중첩 details */
+.sidebar details details summary {
+  padding: 6px 16px 6px 32px;
+  font-size: 11px; font-weight: 500; color: #8b949e;
+}
+.sidebar details details summary:hover { background: #21262d; color: #c9d1d9; }
+.sidebar ol { list-style: none; padding: 0; margin: 0 0 4px; }
+.sidebar ol li a {
+  display: block; padding: 5px 16px 5px 44px;
+  font-size: 12px; color: #8b949e; text-decoration: none;
+  line-height: 1.4; border-left: 2px solid transparent;
+}
+.sidebar ol li a:hover {
+  color: #58a6ff; background: #21262d;
+  border-left-color: #58a6ff;
+}
+
+/* ── 본문 ── */
+.content {
+  flex: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 52px;
+  min-height: 100vh;
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.disclaimer {
+  font-size: 13px; color: #7d6608;
+  background: #fff8c5; border-left: 3px solid #d4a72c;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 24px;
+}
+table { border-collapse: collapse; font-size: 13px; margin-bottom: 28px; }
+th {
+  background: #f0f6fc; padding: 8px 14px;
+  text-align: left; border: 1px solid #d0d7de; font-weight: 600;
+}
+td { padding: 8px 14px; border: 1px solid #d0d7de; }
+hr { border: none; border-top: 1px solid #d0d7de; margin: 28px 0; }
+h2 {
+  font-size: 18px; font-weight: 700;
+  margin-bottom: 16px; padding-bottom: 8px;
+  border-bottom: 2px solid #0969da; color: #0969da;
+}
+.card {
+  background: #fff; border: 1px solid #d0d7de;
+  border-radius: 6px; padding: 16px 20px;
+  margin-bottom: 14px; scroll-margin-top: 20px;
+}
+.card h3 { font-size: 15px; margin-bottom: 6px; font-weight: 600; }
+.card h3 a { color: #0969da; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card .meta { font-size: 12px; color: #656d76; margin-bottom: 8px; }
+.card p { font-size: 14px; line-height: 1.65; color: #444c56; }
+.card .abstract {
+  font-size: 13px; color: #444c56; line-height: 1.6;
+  background: #f6f8fa; border-left: 3px solid #0969da;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+.empty { color: #656d76; font-size: 14px; padding: 12px 0; }
+.footer { margin-top: 36px; font-size: 12px; color: #656d76; }
+.method-note {
+  font-size: 13px; color: #0550ae;
+  background: #ddf4ff; border-left: 3px solid #54aeff;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 16px;
+}
+
+.cat-heading {
+  font-size: 15px; font-weight: 700; margin: 20px 0 10px;
+  color: #0969da; display: flex; align-items: center; gap: 6px;
+}
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="logo">
+    <a href="#top" style="color:inherit;text-decoration:none;">Aero Insight 일일 뉴스 브리핑</a>
+    <span>2026-12-22</span>
+  </div>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>국내 뉴스<span class="cnt">60</span></summary>
+    <details open><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">20</span></summary><ol><li><a href="#news-1">日자위대, &#x27;타국 군사위성 감시&#x27; 위성 발사 추진…첫 직접 운용</a></li>
+<li><a href="#news-3">AP위성, 초고용량 데이터 초고속 인터페이스 모듈개발 계약</a></li>
+<li><a href="#news-4">美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원</a></li>
+<li><a href="#news-7">이지스, 디지털 트윈 기반 AI 데이터센터 입지분석 솔루션 출시</a></li>
+<li><a href="#news-8">‘항공자위대’ 간판 내린다…우주작전집단 격상한 日, 2032년엔 독자 ‘...</a></li>
+<li><a href="#news-9">인터넷 잘되는 위성 최적 배치 공식 찾았다</a></li>
+<li><a href="#news-10">해군 다섯 번째 이지스함···HD현대重, &#x27;다산정약용함&#x27; 조기 인도</a></li>
+<li><a href="#news-11">HD현대重, 이지스구축함 &#x27;다산정약용함&#x27; 해군 인도</a></li>
+<li><a href="#news-12">일본, 첫 SDA 위성 발사 추진…우주 감시 역량 강화</a></li>
+<li><a href="#news-22">일본, VLS 탑재 잠수함 도입 본격화…약 3583억원 편성</a></li>
+<li><a href="#news-23">[특징주] 루미르, 내년 2월 스페이스X 발사 확정·우주항공주 강세에 25...</a></li>
+<li><a href="#news-24">루미르, &#x27;루미르X-1&#x27; 내년 2월 스페이스X &#x27;팰컨9&#x27; 미션으로 발사 일정 확...</a></li>
+<li><a href="#news-25">루미르, ‘LumirX-1’ 발사 일정 확정…위성영상 사업 본격화</a></li>
+<li><a href="#news-26">힉스필드, GPT-Ada로 GTA풍 오픈월드 게임 &#x27;뚝딱&#x27;…오픈AI도 3D 게임 2종 ...</a></li>
+<li><a href="#news-27">스페이스X, 이번엔 ‘더블 캐치’ 성공할까…1단 추진체는 귀환, 본체 회...</a></li>
+<li><a href="#news-28">‘초소형위성 홀추력기’ 코스모비, 신보 퍼스트펭귄기업 선정</a></li>
+<li><a href="#news-29">[특징주] AP위성, 글로벌 우주개발 경쟁 기대감 확산에 장중 18% 넘게 올...</a></li>
+<li><a href="#news-30">오태석 청장 &amp;quot;로켓 회수 기술 로드맵, 비용 1/10로 낮출 듯&amp;quot;[한판승부]</a></li>
+<li><a href="#news-31">[단독] 美, 우주 부품 수출통제 완화…영·호·캐나다 면제, 한국 제외</a></li>
+<li><a href="#news-32">조선시대 말 키우던 외딴 섬, 21세기 우주항구로 탈바꿈 [최준호의 사이...</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">20</span></summary><ol><li><a href="#news-0">나토, 루마니아에 反드론 장비 배치…커지는 러 위협 대응</a></li>
+<li><a href="#news-2">한화에어로스페이스, 8612억원 규모 &#x27;천호&#x27; 추가 양산 계약…군 방공 전...</a></li>
+<li><a href="#news-5">위험지역에만 재난문자 발송…행안부, 기술 개발 착수</a></li>
+<li><a href="#news-13">덩치만 키운 화성시 기업투자실 2627억 예산… ‘중복·선심성·이원화...</a></li>
+<li><a href="#news-14">김정은 &amp;quot;핵태세 강화 추가 조치...현상 변경 용납 못해&amp;quot;</a></li>
+<li><a href="#news-15">군부까지 싹 바꾼 북한...김정은 꺼낸 섬뜩한 카드 [자막뉴스]</a></li>
+<li><a href="#news-40">크루지아, 2027년 설 연휴 크루즈 일정 20개 공개.. 부모님과 함께 떠난...</a></li>
+<li><a href="#news-41">에어프레미아, IATA 국제항공안전평가 재인증 획득 … 안전관리 역량 입...</a></li>
+<li><a href="#news-42">‘M&amp;amp;A 컨설팅’ 룩센트, 정재상 신임 대표 선임… 2인 대표 체제로</a></li>
+<li><a href="#news-43">캐탈리온스, CES 2027서 차세대 배터리용 이온전도성 고분자 소재 공개…...</a></li>
+<li><a href="#news-44">&amp;quot;관광+미래산업 기지로 방향 설정, 이제 실천의 시간이다&amp;quot;</a></li>
+<li><a href="#news-45">1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상</a></li>
+<li><a href="#news-46">재난상황관리과 출범 1년…24시간 대응 빛나</a></li>
+<li><a href="#news-47">다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상</a></li>
+<li><a href="#news-48">&#x27;1천200억 다단계 조직 일망타진&#x27; 등 공무원 66명 포상</a></li>
+<li><a href="#news-55">美 ‘겨울폭풍’ 호주 ‘47℃’…엘니뇨에 성탄절도 ‘극과극’</a></li>
+<li><a href="#news-56">고성군, 미래항공산업 육성…순천향대와 협력체계 구축</a></li>
+<li><a href="#news-57">고성 무인기종합타운에 대학 캠퍼스 유치…순천향대와 협력 논의</a></li>
+<li><a href="#news-58">러 원유 생산 23년만 최저…&#x27;증산 허용&#x27;에도 못 퍼올린다</a></li>
+<li><a href="#news-59">재해위험지역 정비에 1.2조…AI·드론으로 재난 대응 강화</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">20</span></summary><ol><li><a href="#news-6">한화투자 &amp;quot;LIGD&amp;amp;A 목표주가 상향, 천궁-II 수출 확대에 실적 성장 본격화...</a></li>
+<li><a href="#news-16">방사청, 전술교량-II 체계개발 성공…미국 수출 추진한다</a></li>
+<li><a href="#news-17">HD현대중공업, 차세대 이지스함 &#x27;다산정약용함&#x27; 해군 인도…해양방산 5...</a></li>
+<li><a href="#news-18">KGM, 스페인 치안기관에 렉스턴 428대 공급…2년 연속 수주</a></li>
+<li><a href="#news-19">HD현대중공업 &amp;quot;2035년 방산 매출 10조&amp;quot;… 이지스함 인도한 날 50년 청사진</a></li>
+<li><a href="#news-20">나루씨큐리티, &#x27;글로벌 팁스&#x27; 선정...AI해킹 대응 자율시스템 개발</a></li>
+<li><a href="#news-21">[특징주] LIG디펜스앤에어로스페이스, 천궁-II 수출 확대에 실적 성장 기...</a></li>
+<li><a href="#news-33">IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 [2026 결산]</a></li>
+<li><a href="#news-34">K조선 기술유출 비상…한화오션 중수청 1호 강제수사</a></li>
+<li><a href="#news-35">HD현대重 ‘다산정약용함’ 해군에 인도… 2035년 방산 연매출 10조 선언</a></li>
+<li><a href="#news-36">﻿HD현대重, 차세대 이지스함 &#x27;다산정약용함&#x27; 조기 인도…50년 방산 저력...</a></li>
+<li><a href="#news-37">&#x27;대구의 5배&#x27; 구미 수출액 사상 첫 &#x27;400억 달러&#x27; 돌파(종합)</a></li>
+<li><a href="#news-38">HD현대중공업, 최신예 이지스구축함 ‘다산정약용함’ 해군에 조기 인도</a></li>
+<li><a href="#news-39">해군, 최신예 이지스구축함 &#x27;다산정약용함&#x27; 인수 … 北 핵·미사일 대응...</a></li>
+<li><a href="#news-49">포천시, 투자유치 안내서 &#x27;인베스트 인 포천&#x27; 발간…기업 유치 총력전</a></li>
+<li><a href="#news-50">한국수출입은행, LS전선에 1,500억원 지원…희토류 공급망 자립 기반 강...</a></li>
+<li><a href="#news-51">포천시, &#x27;인베스트 인 포천&#x27; 기업 투자유치 안내서 발간</a></li>
+<li><a href="#news-52">[2027 경제정책] 반도체·AI로 고성장 기조 잇고 미래동력 만든다</a></li>
+<li><a href="#news-53">크레인으로 설치 인원·시간 줄인 전술교량 개발 성공…미국도 관심</a></li>
+<li><a href="#news-54">양구군, 햇빛소득마을 추진 우수 지자체 선정…특교세 7200만원 확보</a></li></ol></details>
+  </details>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>🇺🇸 US 특허 뉴스<span class="cnt">1</span></summary>
+    <details ><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">0</span></summary><ol><li><em style='color:#555'>없음</em></li></ol></details>
+<details ><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">0</span></summary><ol><li><em style='color:#555'>없음</em></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">1</span></summary><ol><li><a href="#us-news-0">53T6 Interceptor From A-135 Amur Could Form Basis for New Kamerton Missile System: What We Know About This Weapon - Defense Express</a></li></ol></details>
+  </details>
+</nav>
+
+<main class="content" id="top">
+  <h1>Aero Insight 일일 뉴스 브리핑 — 2026-12-22</h1>
+  <div class="disclaimer">본 보고서는 AI가 자동으로 수집·요약한 내용입니다. 원문을 반드시 확인하세요.</div>
+  
+  <table>
+    <tr><th>수집 출처</th><th>조건</th><th>수집 건수</th></tr>
+    <tr><td>네이버 뉴스 API</td><td>키워드: 항공우주, 방위산업, 우주항공청, 방산 / 최근 1일</td><td>60건</td></tr>
+    <tr><td>Google News RSS</td><td>미국 항공우주·방산 특허 관련 뉴스 / 최근 1일</td><td>1건</td></tr>
+  </table>
+  
+  <h2>국내 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (20건)</h3>
+<div class="card" id="news-1"><h3><a href="https://www.yna.co.kr/view/AKR20261222067500009?input=1195m" target="_blank" rel="noopener">日자위대, &#x27;타국 군사위성 감시&#x27; 위성 발사 추진…첫 직접 운용</a></h3><p>일본 방위성과 자위대가 타국의 군사위성을 감시하기 위한 우주영역파악(SDA) 위성을 내년 2월 주력 로켓인 H3에 실어 발사할 계획입니다. 이 위성은 광학센서를 탑재해 타국 위성의 위치와 형태, 성능 등을 독자적으로 분석하는 임무를 수행합니다. [출처: 연합뉴스, 2026-12-22]</p></div>
+<div class="card" id="news-3"><h3><a href="https://www.mt.co.kr/stock/2026/12/22/2026122210305692433" target="_blank" rel="noopener">AP위성, 초고용량 데이터 초고속 인터페이스 모듈개발 계약</a></h3><p>AP위성이 한국항공우주연구원과 초고해상도 광학위성용 초고용량 데이터 초고속 인터페이스 유닛 개발 계약을 체결했습니다. 이 장치는 기존 우주용 고속자료처리장치에 비해 목표 입력 속도는 약 25배, 저장 용량은 2.9배 향상된 성능을 제공합니다. [출처: 머니투데이, 2026-12-22]</p></div>
+<div class="card" id="news-4"><h3><a href="https://www.news1.kr/world/usa-canada/6395050" target="_blank" rel="noopener">美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원</a></h3><p>미국 국무부가 예멘 후티 반군의 위협에 대응하는 사우디아라비아를 지원하기 위해 120억 달러 규모의 탄도미사일 경보 및 위성통신 시스템 판매를 승인했습니다. 이번 무기 판매 승인을 통해 사우디는 미사일 방어 및 안보 감시 능력을 크게 확충할 것으로 예상됩니다. [출처: 뉴스1, 2026-12-22]</p></div>
+<div class="card" id="news-7"><h3><a href="https://www.mt.co.kr/stock/2026/12/22/2026122211592992312" target="_blank" rel="noopener">이지스, 디지털 트윈 기반 AI 데이터센터 입지분석 솔루션 출시</a></h3><p>디지털 트윈(가상공간에 현실을 구현하는 기술) 전문기업 이지스가 우주항공 및 피지컬 AI에 이어 AI 데이터센터 입지분석 솔루션으로 사업 영역을 확장했습니다. 이 솔루션은 대규모 전력과 냉각 시설이 필요한 AI 데이터센터의 최적 입지를 효율적으로 분석하는 데 기여합니다. [출처: 머니투데이, 2026-12-22]</p></div>
+<div class="card" id="news-8"><h3><a href="https://www.seoul.co.kr/news/international/japan/2026/12/22/20261222500095?wlog_tag3=naver" target="_blank" rel="noopener">‘항공자위대’ 간판 내린다…우주작전집단 격상한 日, 2032년엔 독자 ‘...</a></h3><p>일본이 항공자위대를 항공우주자위대로 개편하고 우주작전집단을 격상하며 우주 안보 역량을 강화하고 있습니다. 방위성은 내년 2월 첫 우주영역파악(SDA) 위성 발사를 추진하는 등 2032년 독자적인 우주군 창설을 향한 행보를 가속화하고 있습니다. [출처: 서울신문, 2026-12-22]</p></div>
+<div class="card" id="news-9"><h3><a href="http://www.cctimes.kr/news/articleView.html?idxno=943628" target="_blank" rel="noopener">인터넷 잘되는 위성 최적 배치 공식 찾았다</a></h3><p>국내 KAIST 연구진이 통신위성들이 서로의 신호를 방해하는 간섭 현상을 최소화하면서 최적의 통신 품질을 낼 수 있는 위성 배치 공식을 찾아냈습니다. 이 기술을 통해 불필요한 위성 발사를 줄이면서도 산간, 바다, 비행기 등 통신 사각지대에서 고속 인터넷 서비스를 제공할 수 있게 되었습니다. [출처: cctimes.kr, 2026-12-22]</p></div>
+<div class="card" id="news-10"><h3><a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=330913" target="_blank" rel="noopener">해군 다섯 번째 이지스함···HD현대重, &#x27;다산정약용함&#x27; 조기 인도</a></h3><p>HD현대중공업이 해군의 다섯 번째 이지스구축함인 &#x27;다산정약용함&#x27;을 성공적으로 조기 인도했습니다. 이 함정은 국내 기술로 개발된 통합소나체계와 한국형 수직발사체계를 탑재해 국산화율을 높이고 연료 소모와 소음을 줄인 것이 특징입니다. [출처: pointdaily.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-11"><h3><a href="https://www.fetv.co.kr/news/articleView.html?idxno=315789" target="_blank" rel="noopener">HD현대重, 이지스구축함 &#x27;다산정약용함&#x27; 해군 인도</a></h3><p>HD현대중공업이 건조한 차세대 이지스구축함 &#x27;다산정약용함&#x27;이 해군에 인도되었습니다. 첨단 국산 무기체계와 보조추진체계를 적용하여 해양 방위 능력을 한층 강화했습니다. [출처: fetv.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-12"><h3><a href="https://www.newsis.com/view/NISX20261222_0003918608" target="_blank" rel="noopener">일본, 첫 SDA 위성 발사 추진…우주 감시 역량 강화</a></h3><p>일본 방위성이 자체 우주 감시 역량을 높이기 위해 첫 소형위성군(SDA) 위성을 내년 2월 H3 로켓을 통해 발사할 계획입니다. 이번 발사가 성공하면 방위성과 자위대는 독자적인 우주 기반 감시 체계를 확보하게 됩니다. [출처: 뉴시스, 2026-12-22]</p></div>
+<div class="card" id="news-22"><h3><a href="https://www.newsis.com/view/NISX20261222_0003918934" target="_blank" rel="noopener">일본, VLS 탑재 잠수함 도입 본격화…약 3583억원 편성</a></h3><p>일본 정부가 수직발사관(VLS)을 탑재한 잠수함 도입을 본격적으로 추진하기 위해 관련 예산을 편성했습니다. 또한 인공지능(AI)을 활용하여 여러 위성에서 수집한 정보를 통합하고 무기체계와 연동하는 연구에도 예산을 투입할 계획입니다. [출처: 뉴시스, 2026-12-22]</p></div>
+<div class="card" id="news-23"><h3><a href="https://www.widedaily.com/news/articleView.html?idxno=306767" target="_blank" rel="noopener">[특징주] 루미르, 내년 2월 스페이스X 발사 확정·우주항공주 강세에 25...</a></h3><p>루미르가 스페이스X의 팰컨9 발사체를 통한 초고해상도 소형위성 &#x27;루미르X-1&#x27;의 발사 일정을 확정하면서 우주항공 관련주로 주목받고 있습니다. 정부의 우주발사체 개발 및 위성통신 기술 자립 지원 정책과 맞물려 우주 산업 성장에 대한 기대감이 커지고 있습니다. [출처: widedaily.com, 2026-12-22]</p></div>
+<div class="card" id="news-24"><h3><a href="http://www.newsprime.co.kr/news/article.html?no=760252" target="_blank" rel="noopener">루미르, &#x27;루미르X-1&#x27; 내년 2월 스페이스X &#x27;팰컨9&#x27; 미션으로 발사 일정 확...</a></h3><p>루미르는 3m 초고해상도 합성개구레이다(SAR) 소형위성인 &#x27;루미르X-1&#x27;의 제작과 우주환경시험을 모두 마쳤습니다. 이후 미국 스페이스X의 팰컨9 발사체를 이용해 2027년 2월 트랜스포터-19 미션으로 위성을 발사할 예정입니다. [출처: newsprime.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-25"><h3><a href="https://www.topdaily.kr/articles/113573" target="_blank" rel="noopener">루미르, ‘LumirX-1’ 발사 일정 확정…위성영상 사업 본격화</a></h3><p>루미르가 미국 스페이스X의 팰컨9 발사체를 통한 초고해상도 SAR 위성 &#x27;LumirX-1&#x27;의 발사 일정을 확정하며 위성영상 사업에 박차를 가하고 있습니다. SAR(합성개구레이다) 위성은 악천후나 야간에도 레이더 전파를 이용해 지상 영상을 정밀하게 촬영할 수 있습니다. [출처: topdaily.kr, 2026-12-22]</p></div>
+<div class="card" id="news-26"><h3><a href="https://game.donga.com/125714/" target="_blank" rel="noopener">힉스필드, GPT-Ada로 GTA풍 오픈월드 게임 &#x27;뚝딱&#x27;…오픈AI도 3D 게임 2종 ...</a></h3><p>힉스필드가 AI 기술을 활용해 건물 붕괴나 차량 충돌 등 물리 법칙과 역동적인 환경이 구현된 3D 오픈월드 게임을 선보였습니다. 이는 인공지능이 복잡한 가상 공간과 실시간 상호작용 요소를 생성하는 능력이 크게 향상되었음을 보여줍니다. [출처: 동아일보, 2026-12-22]</p></div>
+<div class="card" id="news-27"><h3><a href="https://www.dt.co.kr/article/12101858?ref=naver" target="_blank" rel="noopener">스페이스X, 이번엔 ‘더블 캐치’ 성공할까…1단 추진체는 귀환, 본체 회...</a></h3><p>스페이스X가 1단 로켓 추진체를 무사히 회수한 데 이어 위성을 쏘아 올리는 상단 본체까지 회수하는 항공우주 역사상 최초의 기록에 도전합니다. 재사용 로켓 기술의 고도화를 통해 우주 발사 비용을 획기적으로 낮추려는 시도가 계속되고 있습니다. [출처: 디지털타임스, 2026-12-22]</p></div>
+<div class="card" id="news-28"><h3><a href="https://www.mk.co.kr/article/12240097" target="_blank" rel="noopener">‘초소형위성 홀추력기’ 코스모비, 신보 퍼스트펭귄기업 선정</a></h3><p>초소형위성용 홀추력기(플라즈마 엔진)를 개발하는 코스모비가 신용보증기금의 퍼스트펭귄 기업에 선정되며 기술력을 인정받았습니다. 이탈리아 우주기업 디오빗과의 협력을 통해 2027년 궤도상 실증을 앞두고 있어 글로벌 시장 진출이 기대됩니다. [출처: 매일경제, 2026-12-22]</p></div>
+<div class="card" id="news-29"><h3><a href="https://www.widedaily.com/news/articleView.html?idxno=306732" target="_blank" rel="noopener">[특징주] AP위성, 글로벌 우주개발 경쟁 기대감 확산에 장중 18% 넘게 올...</a></h3><p>우주항공청 출범 이후 국내 인공지능 위성 및 발사체 개발 사업이 확대되면서 AP위성 등 관련 종목들이 강세를 보였습니다. 저궤도 위성통신 시장의 가파른 성장이 예상됨에 따라 통신장비 및 우주항공 산업 전반에 대한 투자 심리가 개선되고 있습니다. [출처: widedaily.com, 2026-12-22]</p></div>
+<div class="card" id="news-30"><h3><a href="https://www.nocutnews.co.kr/news/6625231?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261222080047" target="_blank" rel="noopener">오태석 청장 &amp;quot;로켓 회수 기술 로드맵, 비용 1/10로 낮출 듯&amp;quot;[한판승부]</a></h3><p>우주항공청이 로켓 재사용 기술 개발을 위한 로드맵을 추진하여 발사 비용을 대폭 낮출 계획이라고 밝혔다. 이를 통해 국내 우주 발사체의 경제성과 경쟁력이 크게 향상될 것으로 기대된다. [출처: nocutnews.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-31"><h3><a href="https://www.newsverse.kr/news/articleView.html?idxno=12336" target="_blank" rel="noopener">[단독] 美, 우주 부품 수출통제 완화…영·호·캐나다 면제, 한국 제외</a></h3><p>미국이 일부 우방국에 대해 우주 부품 수출통제를 완화했으나 한국은 면제 대상에서 제외되었다. 국내 우주·방산 기업들이 미국산 핵심 부품에 의존하고 있어 우주항공청 등의 대응이 주목된다. [출처: newsverse.kr, 2026-12-22]</p></div>
+<div class="card" id="news-32"><h3><a href="https://www.joongang.co.kr/article/25489605" target="_blank" rel="noopener">조선시대 말 키우던 외딴 섬, 21세기 우주항구로 탈바꿈 [최준호의 사이...</a></h3><p>외나로도가 대한민국 제2우주센터로 거듭나며 2030년대 중반까지 연간 20회 이상의 우주발사체를 쏘아 올릴 계획이다. 저궤도 통신망 구축 등 공공위성 발사 수요에 맞춰 국가 우주 인프라가 대폭 확충되고 있다. [출처: 중앙일보, 2026-12-22]</p></div>
+<h3 class="cat-heading">✈ 항공 (20건)</h3>
+<div class="card" id="news-0"><h3><a href="https://www.newsis.com/view/NISX20261222_0003919227" target="_blank" rel="noopener">나토, 루마니아에 反드론 장비 배치…커지는 러 위협 대응</a></h3><p>북대서양조약기구(NATO·나토) 회원국들이 러시아의 군사적 위협에 대응하기 위해 루마니아에 무인기(드론) 전파 교란 및 요격 등 반드론 장비를 배치했습니다. 이번 조치는 최근 증가하는 저고도 공중 위협으로부터 동유럽 회원국의 방공망을 강화하기 위한 것입니다. [출처: 뉴시스, 2026-12-22]</p></div>
+<div class="card" id="news-2"><h3><a href="https://www.koreaittimes.com/news/articleView.html?idxno=160421" target="_blank" rel="noopener">한화에어로스페이스, 8612억원 규모 &#x27;천호&#x27; 추가 양산 계약…군 방공 전...</a></h3><p>한화에어로스페이스가 무인기 등 저고도 공중 위협에 대응하기 위해 8,612억 원 규모의 &#x27;천호&#x27; 방공무기 체계 추가 양산 계약을 체결했습니다. &#x27;천호&#x27;는 전자광학추적장치(EOTS) 등을 갖춰 저고도로 침투하는 다양한 적 항공기와 드론을 효과적으로 요격할 수 있습니다. [출처: koreaittimes.com, 2026-12-22]</p></div>
+<div class="card" id="news-5"><h3><a href="https://www.newsis.com/view/NISX20261222_0003918725" target="_blank" rel="noopener">위험지역에만 재난문자 발송…행안부, 기술 개발 착수</a></h3><p>행정안전부가 재난 발생 시 위험 지역에만 선별적으로 재난문자를 발송하는 기술 개발에 착수했습니다. 또한 드론 영상과 위치정보를 재난 상황실에 연계하는 모니터링 체계를 전국 지자체로 확대하여 재난 대응의 정확도를 높일 계획입니다. [출처: 뉴시스, 2026-12-22]</p></div>
+<div class="card" id="news-13"><h3><a href="https://www.kgnews.co.kr/news/article.html?no=924533" target="_blank" rel="noopener">덩치만 키운 화성시 기업투자실 2627억 예산… ‘중복·선심성·이원화...</a></h3><p>화성시의 기업투자실 예산 집행 과정에서 UAM(도심항공교통) 시범운용구역 연구용역 등이 시기상조라는 지적이 제기되었습니다. 효율적인 예산 배분을 위해 신산업 관련 정책의 타당성 검토가 요구됩니다. [출처: kgnews.co.kr, 2026-12-21]</p></div>
+<div class="card" id="news-14"><h3><a href="https://www.ytn.co.kr/_ln/0101_202612221148399820" target="_blank" rel="noopener">김정은 &amp;quot;핵태세 강화 추가 조치...현상 변경 용납 못해&amp;quot;</a></h3><p>북한 김정은 국무위원장이 탄도미사일과 무인기 등 주요 무기체계가 실전배치 단계에 진입했다고 강조하며 핵태세 강화를 시사했습니다. 적대세력의 현상 변경 시도를 제압하겠다는 입장을 밝혀 긴장감이 고조되고 있습니다. [출처: YTN, 2026-12-22]</p></div>
+<div class="card" id="news-15"><h3><a href="https://www.ytn.co.kr/_ln/0134_202612221122408346" target="_blank" rel="noopener">군부까지 싹 바꾼 북한...김정은 꺼낸 섬뜩한 카드 [자막뉴스]</a></h3><p>북한이 탄도미사일과 무인기 등의 실전배치를 앞세워 핵보유국 지위의 불가역성을 주장했습니다. 군부 개편과 함께 군사적 위협 수위를 높이며 대외 강경 기조를 이어가고 있습니다. [출처: YTN, 2026-12-22]</p></div>
+<div class="card" id="news-40"><h3><a href="https://www.discoverynews.kr/news/articleView.html?idxno=1110541" target="_blank" rel="noopener">크루지아, 2027년 설 연휴 크루즈 일정 20개 공개.. 부모님과 함께 떠난...</a></h3><p>크루지아가 2027년 설 연휴를 겨냥한 20개의 크루즈 여행 일정을 공개하며 유네스코 문화유산 기항지 등을 포함한 상품을 선보였다. 다만 한국 출발 왕복 항공편 및 현지 공항과 항구 간 이동 일정에 따라 전체적인 여정은 변동될 수 있다. [출처: discoverynews.kr, 2026-12-22]</p></div>
+<div class="card" id="news-41"><h3><a href="http://www.worktoday.co.kr/news/articleView.html?idxno=94268" target="_blank" rel="noopener">에어프레미아, IATA 국제항공안전평가 재인증 획득 … 안전관리 역량 입...</a></h3><p>에어프레미아가 국제항공운송협회(IATA)의 국제항공안전평가(IOSA) 재인증을 획득하며 글로벌 수준의 항공 안전관리 운영 역량을 재입증했다. 이번 인증은 장거리 국제선 운항에 필수적인 엄격한 안전 기준을 충족했음을 의미한다. [출처: worktoday.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-42"><h3><a href="https://biz.chosun.com/stock/stock_general/2026/12/22/YEUKN42INFHVXB7PDUAFRYFGSU/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">‘M&amp;amp;A 컨설팅’ 룩센트, 정재상 신임 대표 선임… 2인 대표 체제로</a></h3><p>M&amp;A(인수합병) 컨설팅 기업 룩센트가 서울대 기계항공공학부 출신의 정재상 신임 대표를 선임하며 2인 대표 체제로 전환했다. 정 대표는 다수의 기업 인수 실사 경험을 바탕으로 회사의 전문성을 강화할 예정이다. [출처: 조선일보, 2026-12-22]</p></div>
+<div class="card" id="news-43"><h3><a href="https://kr.aving.net/news/articleView.html?idxno=1818420" target="_blank" rel="noopener">캐탈리온스, CES 2027서 차세대 배터리용 이온전도성 고분자 소재 공개…...</a></h3><p>캐탈리온스가 CES 2027에서 로봇 및 도심항공교통(UAM)용 배터리에 필수적인 고체 전해질용 기능성 바인더 소재를 공개한다. 고에너지 밀도와 경량화가 요구되는 미래 항공 모빌리티 분야에 차세대 배터리 기술을 공급할 계획이다. [출처: kr.aving.net, 2026-12-21]</p></div>
+<div class="card" id="news-44"><h3><a href="https://www.m-joongang.com/news/articleView.html?idxno=403431" target="_blank" rel="noopener">&amp;quot;관광+미래산업 기지로 방향 설정, 이제 실천의 시간이다&amp;quot;</a></h3><p>제주도가 관광 산업과 더불어 UAM(도심항공교통) 버티포트(수직이착륙장) 구축 등 미래 항공 모빌리티 산업 기지로의 도약을 추진하고 있다. 해상 풍력과 민간위성 발사 성공 등 첨단 인프라를 바탕으로 실질적인 실행 단계에 돌입했다. [출처: m-joongang.com, 2026-12-21]</p></div>
+<div class="card" id="news-45"><h3><a href="https://view.asiae.co.kr/article/2026122212064099624" target="_blank" rel="noopener">1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상</a></h3><p>경기 성남시 김기한 주무관이 드론 등 미래 모빌리티 기술을 행정에 접목해 성남시가 국제 스마트시티 어워즈 모빌리티 부문에서 대상을 수상하는 데 기여했다. 첨단 항공·모빌리티 기술을 활용한 공공 서비스 혁신 사례로 주목받고 있다. [출처: view.asiae.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-46"><h3><a href="http://www.cctimes.kr/news/articleView.html?idxno=943657" target="_blank" rel="noopener">재난상황관리과 출범 1년…24시간 대응 빛나</a></h3><p>충청북도가 재난 현장의 드론 영상과 위치정보를 실시간으로 공유하는 스마트 재난 대응 체계를 구축할 계획이다. 어업지도선과의 해상 영상 연계 등을 통해 항공 및 해양 감시 역량을 강화하고 있다. [출처: cctimes.kr, 2026-12-22]</p></div>
+<div class="card" id="news-47"><h3><a href="https://www.viva100.com/article/20261222500337" target="_blank" rel="noopener">다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상</a></h3><p>경기 성남시 김기한 주무관이 서울공항 관제권 내 무인기(드론) 도입 및 관련 규제 개선을 이끌어낸 공로로 포상을 받았다. 이는 국내 드론 산업의 상용화 기반을 다지는 데 중요한 역할을 했다. [출처: viva100.com, 2026-12-22]</p></div>
+<div class="card" id="news-48"><h3><a href="https://www.yna.co.kr/view/AKR20261222089500001?input=1195m" target="_blank" rel="noopener">&#x27;1천200억 다단계 조직 일망타진&#x27; 등 공무원 66명 포상</a></h3><p>정부가 서울공항의 엄격한 관제권 내에서 무인기(드론) 도입을 허용하고 규제를 개선한 공무원에게 근정포장을 수훈했다. 이번 조치는 군사 공항 인근에서의 드론 활용과 상용화 촉진을 위한 선제적 규제 혁신 사례로 평가받는다. [출처: 연합뉴스, 2026-12-22]</p></div>
+<div class="card" id="news-55"><h3><a href="https://www.newstree.kr/article/view/ntr202612220006" target="_blank" rel="noopener">美 ‘겨울폭풍’ 호주 ‘47℃’…엘니뇨에 성탄절도 ‘극과극’</a></h3><p>미국 전역에 불어닥친 강력한 겨울폭풍과 폭설로 인해 대규모 항공기 결항과 활주로 폐쇄가 잇따라 발생했습니다. 극단적인 기상 악화로 민간 항공 운항 차질은 물론 물류 및 교통 시스템에 큰 혼란이 빚어지고 있습니다. [출처: newstree.kr, 2026-12-22]</p></div>
+<div class="card" id="news-56"><h3><a href="https://www.newsis.com/view/NISX20261222_0003918982" target="_blank" rel="noopener">고성군, 미래항공산업 육성…순천향대와 협력체계 구축</a></h3><p>경남 고성군이 순천향대학교와 손잡고 무인기종합타운 내 대학 캠퍼스 및 UAM(도심항공교통) 융합연구센터 유치를 추진합니다. 이를 통해 미래항공산업 특화 교육과정을 개설하고 전문 인력을 양성하여 지역의 신성장 동력을 확보할 계획입니다. [출처: 뉴시스, 2026-12-22]</p></div>
+<div class="card" id="news-57"><h3><a href="https://www.news1.kr/local/busan-gyeongnam/6394908" target="_blank" rel="noopener">고성 무인기종합타운에 대학 캠퍼스 유치…순천향대와 협력 논의</a></h3><p>경남 고성군이 무인기종합타운 활성화를 위해 순천향대학교와 유·무인기 전문 연구·교육시설 유치를 위한 협력 방안을 논의했습니다. 양 기관은 향후 미래항공 분야의 특화 교육과정을 운영하고 정부 공모사업에 공동 대응하기로 했습니다. [출처: 뉴스1, 2026-12-22]</p></div>
+<div class="card" id="news-58"><h3><a href="https://www.edaily.co.kr/News/Read?newsId=03788406645681144&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">러 원유 생산 23년만 최저…&#x27;증산 허용&#x27;에도 못 퍼올린다</a></h3><p>우크라이나군의 지속적인 드론 공격으로 인해 러시아 주요 정유시설이 타격을 입으면서 원유 정제 및 생산 차질이 극심해졌습니다. 이로 인해 러시아의 원유 생산량이 23년 만에 최저 수준으로 떨어지는 등 방공망 및 안보 취약성이 경제 지표에도 영향을 미치고 있습니다. [출처: 이데일리, 2026-12-22]</p></div>
+<div class="card" id="news-59"><h3><a href="https://www.edaily.co.kr/News/Read?newsId=03712966645681144&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">재해위험지역 정비에 1.2조…AI·드론으로 재난 대응 강화</a></h3><p>정부가 재해위험지역 정비에 1조 2천억원을 투입하며 인공지능(AI)과 드론 등 첨단 기술을 적극 도입하기로 했습니다. 드론을 활용한 실시간 현장 파악 체계와 AI 기반 침수 예측 기술을 통해 국가 재난 관리 및 대응 역량이 크게 향상될 것으로 기대됩니다. [출처: 이데일리, 2026-12-22]</p></div>
+<h3 class="cat-heading">🛡 방산 (20건)</h3>
+<div class="card" id="news-6"><h3><a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=455026" target="_blank" rel="noopener">한화투자 &amp;quot;LIGD&amp;amp;A 목표주가 상향, 천궁-II 수출 확대에 실적 성장 본격화...</a></h3><p>한화투자증권은 LIG넥스원이 &#x27;천궁-II&#x27; 등의 수출 확대에 힘입어 본격적인 실적 성장을 이룰 것으로 전망하며 목표주가를 상향 조정했습니다. 특히 최근 방위산업전에서 공개된 비궁과 검매 기반의 대드론 유도무기는 고가 요격탄 대신 저가 드론에 대응하는 비용 부담을 크게 덜어줄 것으로 평가받고 있습니다. [출처: 비즈니스포스트, 2026-12-22]</p></div>
+<div class="card" id="news-16"><h3><a href="http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/22/2026122280094.html" target="_blank" rel="noopener">방사청, 전술교량-II 체계개발 성공…미국 수출 추진한다</a></h3><p>방위사업청이 군의 기동성을 지원하는 &#x27;전술교량-II&#x27; 체계개발에 성공했습니다. 향후 국내 양산과 성능 개량형 개발을 추진하는 동시에 방산 경쟁력을 바탕으로 미국 등 해외 시장 수출을 모색할 계획입니다. [출처: digitalchosun.dizzo.com, 2026-12-22]</p></div>
+<div class="card" id="news-17"><h3><a href="http://www.worktoday.co.kr/news/articleView.html?idxno=94240" target="_blank" rel="noopener">HD현대중공업, 차세대 이지스함 &#x27;다산정약용함&#x27; 해군 인도…해양방산 5...</a></h3><p>HD현대중공업이 건조한 다섯 번째 이지스함 &#x27;다산정약용함&#x27;이 해군에 인도되었습니다. 이번 인도는 대한민국의 우수한 해양 방위산업 기술력을 대내외에 입증하는 계기가 되었습니다. [출처: worktoday.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-18"><h3><a href="https://www.seoultimes.news/news/article.html?no=2000103856" target="_blank" rel="noopener">KGM, 스페인 치안기관에 렉스턴 428대 공급…2년 연속 수주</a></h3><p>KGM이 스페인 치안기관에 렉스턴 차량 428대를 공급하며 2년 연속 대규모 수주에 성공했습니다. 엄격한 품질 심사를 통과한 이번 공급은 글로벌 시장에서 브랜드의 신뢰도를 높이고 있습니다. [출처: seoultimes.news, 2026-12-22]</p></div>
+<div class="card" id="news-19"><h3><a href="https://www.newspim.com/news/view/20261222000665" target="_blank" rel="noopener">HD현대중공업 &amp;quot;2035년 방산 매출 10조&amp;quot;… 이지스함 인도한 날 50년 청사진</a></h3><p>HD현대중공업이 이지스함 인도와 함께 2035년 방산 매출 10조 원 달성을 목표로 하는 장기 청사진을 발표했습니다. 탄도미사일 탐지·추적 및 요격 능력을 갖춘 함정을 바탕으로 글로벌 해양 방산 리더로 도약할 계획입니다. [출처: 뉴스핌, 2026-12-22]</p></div>
+<div class="card" id="news-20"><h3><a href="https://zdnet.co.kr/view/?no=20261222121915" target="_blank" rel="noopener">나루씨큐리티, &#x27;글로벌 팁스&#x27; 선정...AI해킹 대응 자율시스템 개발</a></h3><p>나루씨큐리티가 인공지능(AI) 기반 해킹에 대응하기 위한 자율방어체계인 &#x27;에이전틱 AI 보안관제(Agentic-AI SOC)&#x27; 기술 개발을 본격화합니다. 이는 AI가 공격의 무기가 된 시대에 발맞춰 방어 체계 역시 AI 중심으로 전환하려는 노력의 일환입니다. [출처: 지디넷코리아, 2026-12-22]</p></div>
+<div class="card" id="news-21"><h3><a href="https://www.newstnt.com/news/articleView.html?idxno=735339" target="_blank" rel="noopener">[특징주] LIG디펜스앤에어로스페이스, 천궁-II 수출 확대에 실적 성장 기...</a></h3><p>중동 지역을 중심으로 방공망 확충과 요격탄 재고 보충 수요가 지속되면서 천궁-II 등 유도무기 수출 확대가 실적 성장을 견인하고 있습니다. 글로벌 방공체계 공급 부족 상황 속에서 추가 수주 가능성에 대한 시장의 긍정적인 평가가 이어지고 있습니다. [출처: newstnt.com, 2026-12-22]</p></div>
+<div class="card" id="news-33"><h3><a href="https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250122.html" target="_blank" rel="noopener">IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 [2026 결산]</a></h3><p>인공지능(AI) 기술의 확산과 함께 전력, 방위산업 등 주요 산업 전반에서 사이버 보안 위협이 고조되고 있다. 글로벌 AI 기업들도 본격적으로 보안 시장에 진출하며 성능 검증과 상용화를 추진하고 있다. [출처: biz.newdaily.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-34"><h3><a href="http://www.4th.kr/news/articleView.html?idxno=2124675" target="_blank" rel="noopener">K조선 기술유출 비상…한화오션 중수청 1호 강제수사</a></h3><p>잠수함과 구축함 등 핵심 방산기술 및 선박 건조 공정의 유출을 막기 위해 당국이 본격적인 수사에 착수했다. 국내 조선·방산 업계의 기술 보호 강화와 보안 점검이 시급한 과제로 떠올랐다. [출처: 4th.kr, 2026-12-22]</p></div>
+<div class="card" id="news-35"><h3><a href="https://www.munhwa.com/article/11640488?ref=naver" target="_blank" rel="noopener">HD현대重 ‘다산정약용함’ 해군에 인도… 2035년 방산 연매출 10조 선언</a></h3><p>HD현대중공업이 전투함 개발 50주년을 맞아 차세대 이지스구축함 &#x27;다산정약용함&#x27;을 해군에 조기 인도했다. 회사는 이번 인도를 계기로 2035년까지 방산 부문 연매출 10조 원을 달성하겠다는 비전을 선언했다. [출처: 문화일보, 2026-12-22]</p></div>
+<div class="card" id="news-36"><h3><a href="https://www.mdtoday.co.kr/news/articleView.html?idxno=633133" target="_blank" rel="noopener">﻿HD현대重, 차세대 이지스함 &#x27;다산정약용함&#x27; 조기 인도…50년 방산 저력...</a></h3><p>HD현대중공업이 건조한 최신예 이지스구축함 &#x27;다산정약용함&#x27;이 해군에 성공적으로 인도되었다. 이는 K-해양방산의 우수한 함정 건조 역량을 입증하는 상징적인 전력으로 평가받고 있다. [출처: mdtoday.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-37"><h3><a href="https://www.news1.kr/local/daegu-gyeongbuk/6395041" target="_blank" rel="noopener">&#x27;대구의 5배&#x27; 구미 수출액 사상 첫 &#x27;400억 달러&#x27; 돌파(종합)</a></h3><p>경북 구미시가 반도체와 방산 등 신산업 중심의 체질 개선과 특화단지 지정 등에 힘입어 사상 처음 수출 400억 달러를 돌파했다. 적극적인 기업 유치와 국가적 지원이 지역 경제 성장을 견인한 것으로 분석된다. [출처: 뉴스1, 2026-12-22]</p></div>
+<div class="card" id="news-38"><h3><a href="http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/22/2026122280091.html" target="_blank" rel="noopener">HD현대중공업, 최신예 이지스구축함 ‘다산정약용함’ 해군에 조기 인도</a></h3><p>HD현대중공업이 대한민국 해군의 다섯 번째 이지스구축함인 &#x27;다산정약용함&#x27;을 예정보다 앞서 인도했다. 축적된 함정 건조 기술력을 바탕으로 글로벌 해양방산 시장에서의 입지를 더욱 공고히 할 예정이다. [출처: digitalchosun.dizzo.com, 2026-12-22]</p></div>
+<div class="card" id="news-39"><h3><a href="https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250168.html" target="_blank" rel="noopener">해군, 최신예 이지스구축함 &#x27;다산정약용함&#x27; 인수 … 北 핵·미사일 대응...</a></h3><p>탄도미사일 요격 능력을 갖춘 정조대왕급 이지스구축함 &#x27;다산정약용함&#x27;이 해군에 실전 배치되었다. 이에 따라 북한의 핵과 미사일 위협에 대응할 해군의 핵심 해상 작전 능력이 한층 강화되었다. [출처: newdaily.co.kr, 2026-12-22]</p></div>
+<div class="card" id="news-49"><h3><a href="https://www.eroun.net/news/articleView.html?idxno=99986" target="_blank" rel="noopener">포천시, 투자유치 안내서 &#x27;인베스트 인 포천&#x27; 발간…기업 유치 총력전</a></h3><p>포천시 첨단방위산업과가 기업의 입지 검토를 돕기 위한 투자유치 안내서 &#x27;인베스트 인 포천&#x27;을 발간하며 방산 및 첨단 기업 유치에 나섰다. 이를 통해 잠재적 투자 기업들을 대상으로 찾아가는 상담 등 적극적인 홍보 활동을 펼칠 예정이다. [출처: eroun.net, 2026-12-22]</p></div>
+<div class="card" id="news-50"><h3><a href="https://www.koreaittimes.com/news/articleView.html?idxno=160409" target="_blank" rel="noopener">한국수출입은행, LS전선에 1,500억원 지원…희토류 공급망 자립 기반 강...</a></h3><p>한국수출입은행이 공급망안정화기금을 통해 LS전선에 1,500억원을 지원하여 전기차, 로봇, 방위산업 등 첨단산업의 필수 소재인 희토류 공급망 자립화 기반을 강화합니다. 이번 투자는 중국 의존도가 높은 핵심 원자재의 공급 불확실성에 대응하고 국내 부품 생산 역량을 높이기 위해 추진되었습니다. [출처: koreaittimes.com, 2026-12-22]</p></div>
+<div class="card" id="news-51"><h3><a href="https://www.newspim.com/news/view/20261222000522" target="_blank" rel="noopener">포천시, &#x27;인베스트 인 포천&#x27; 기업 투자유치 안내서 발간</a></h3><p>포천시가 잠재적 투자 기업을 발굴하고 실제 투자 유치로 연결하기 위해 &#x27;인베스트 인 포천&#x27; 안내서를 발간했습니다. 특히 첨단방위산업과 관련해 시의 투자 환경을 적극 홍보하며 관련 기업 유치에 박차를 가하고 있습니다. [출처: 뉴스핌, 2026-12-22]</p></div>
+<div class="card" id="news-52"><h3><a href="https://www.yna.co.kr/view/AKR20261221114600003?input=1195m" target="_blank" rel="noopener">[2027 경제정책] 반도체·AI로 고성장 기조 잇고 미래동력 만든다</a></h3><p>정부가 내년 1분기 방위산업 분야 핵심기술 보유 기업에 직접 투자하는 &#x27;한국형 인큐텔(안보전문 투자기관)&#x27;을 설립할 계획입니다. 이와 함께 국방첨단전력법을 제정하여 민간의 혁신적인 기술이 국방 분야에 신속하게 도입되도록 촉진할 방침입니다. [출처: 연합뉴스, 2026-12-22]</p></div>
+<div class="card" id="news-53"><h3><a href="http://www.newstomato.com/ReadNews.aspx?no=1325008&amp;inflow=N" target="_blank" rel="noopener">크레인으로 설치 인원·시간 줄인 전술교량 개발 성공…미국도 관심</a></h3><p>민간의 기술과 역량을 활용해 크레인으로 신속하게 설치할 수 있는 혁신적인 전술교량이 개발되어 우리 군의 작전 수행 능력과 방산 경쟁력을 높였습니다. 설치 인원과 소요 시간을 대폭 줄인 이 장비는 뛰어난 성능으로 미국 등 해외에서도 큰 관심을 받고 있습니다. [출처: newstomato.com, 2026-12-22]</p></div>
+<div class="card" id="news-54"><h3><a href="https://www.shinailbo.co.kr/news/articleView.html?idxno=5097990" target="_blank" rel="noopener">양구군, 햇빛소득마을 추진 우수 지자체 선정…특교세 7200만원 확보</a></h3><p>강원특별자치도 양구군이 햇빛소득마을 추진 우수 지자체로 선정되어 특별교세 7,200만원을 확보했습니다. 이번 사업 대상지 중에는 방산면 장평리도 포함되어 있어 원활한 신재생에너지 발전시설 구축과 전력망 확보가 기대됩니다. [출처: shinailbo.co.kr, 2026-12-22]</p></div>
+  
+  <hr>
+  <h2>🇺🇸 미국 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (0건)</h3>
+<p class="empty">해당 분야 뉴스가 없습니다.</p>
+<h3 class="cat-heading">✈ 항공 (0건)</h3>
+<p class="empty">해당 분야 뉴스가 없습니다.</p>
+<h3 class="cat-heading">🛡 방산 (1건)</h3>
+<div class="card" id="us-news-0"><h3><a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUXcxYXQ3U3l2VVFrVVE1TG50THhHVmh1WjE5THd1NnZkdGM1Q21uanQ2VTBYeDhYNndnU1Y2UFBaZ0JpWkpZYkNaWU51YjQwMVdBa1YwM2V6VWdQb0JDMndjZjc0dThEWU4teXJqZmE5V2d1bDVDVjhoeDZ1UFR5QlZRMzNERll6M3BxZzg5Qy10cnc0WFQ1dEhRVWlieUVNLTBBOTRBa3MwWWZ6Z0xOTDRXSVN5QjQ4MDRVZW5JNk9LN2l0dVVLU3VvQUQ5aDNzRXF1dHNIVHVsVlFPVTJibFBDVVhQNk1rdExlNTNIREZGamJGRXBqWQ?oc=5" target="_blank" rel="noopener">53T6 Interceptor From A-135 Amur Could Form Basis for New Kamerton Missile System: What We Know About This Weapon - Defense Express</a></h3><p>러시아의 A-135 아무르(Amur) 미사일 방어 체계에 사용되는 53T6고요원(Interceptor) 미사일이 새로운 &#x27;카메르톤(Kamerton)&#x27; 미사일 시스템의 기반이 될 수 있다는 분석이 제기되었습니다. 이 무기 체계는 고속으로 비행하는 탄도미사일 위협을 요격하기 위한 전략적 방어 능력을 강화하는 데 목적이 있습니다. [출처: Defense Express, 2026-12-21]</p></div>
+
+  <hr>
+  <div class="footer">생성 시각: 2026-12-22 03:37 KST</div>
+</main>
+
+</body>
+</html>
