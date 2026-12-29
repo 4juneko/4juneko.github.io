@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero Insight 일일 뉴스 브리핑 — 2026-12-29</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f6f8fa; color: #24292f;
+  display: flex; align-items: flex-start;
+}
+
+/* ── 사이드바 ── */
+.sidebar {
+  position: sticky; top: 0;
+  width: 320px; min-width: 320px; flex-shrink: 0;
+  height: 100vh;
+  background: #161b22; color: #c9d1d9;
+  overflow-y: auto; padding: 20px 0;
+  border-right: 1px solid #30363d;
+}
+.sidebar .logo {
+  padding: 0 16px 14px;
+  font-size: 14px; font-weight: 700; color: #58a6ff;
+  border-bottom: 1px solid #30363d; margin-bottom: 8px;
+}
+.sidebar .logo span {
+  color: #8b949e; font-weight: 400;
+  font-size: 11px; display: block; margin-top: 3px;
+}
+.sidebar details { margin: 2px 0; }
+.sidebar summary {
+  padding: 8px 16px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: #c9d1d9;
+  list-style: none; display: flex; align-items: center; gap: 8px;
+  user-select: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary:hover { background: #21262d; }
+.sidebar summary .arrow {
+  font-size: 9px; display: inline-block;
+  transition: transform 0.15s;
+}
+.sidebar details[open] summary .arrow { transform: rotate(90deg); }
+.sidebar summary .cnt {
+  margin-left: auto; background: #21262d;
+  font-size: 10px; padding: 1px 7px;
+  border-radius: 10px; color: #8b949e;
+}
+/* 카테고리 중첩 details */
+.sidebar details details summary {
+  padding: 6px 16px 6px 32px;
+  font-size: 11px; font-weight: 500; color: #8b949e;
+}
+.sidebar details details summary:hover { background: #21262d; color: #c9d1d9; }
+.sidebar ol { list-style: none; padding: 0; margin: 0 0 4px; }
+.sidebar ol li a {
+  display: block; padding: 5px 16px 5px 44px;
+  font-size: 12px; color: #8b949e; text-decoration: none;
+  line-height: 1.4; border-left: 2px solid transparent;
+}
+.sidebar ol li a:hover {
+  color: #58a6ff; background: #21262d;
+  border-left-color: #58a6ff;
+}
+
+/* ── 본문 ── */
+.content {
+  flex: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 52px;
+  min-height: 100vh;
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.disclaimer {
+  font-size: 13px; color: #7d6608;
+  background: #fff8c5; border-left: 3px solid #d4a72c;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 24px;
+}
+table { border-collapse: collapse; font-size: 13px; margin-bottom: 28px; }
+th {
+  background: #f0f6fc; padding: 8px 14px;
+  text-align: left; border: 1px solid #d0d7de; font-weight: 600;
+}
+td { padding: 8px 14px; border: 1px solid #d0d7de; }
+hr { border: none; border-top: 1px solid #d0d7de; margin: 28px 0; }
+h2 {
+  font-size: 18px; font-weight: 700;
+  margin-bottom: 16px; padding-bottom: 8px;
+  border-bottom: 2px solid #0969da; color: #0969da;
+}
+.card {
+  background: #fff; border: 1px solid #d0d7de;
+  border-radius: 6px; padding: 16px 20px;
+  margin-bottom: 14px; scroll-margin-top: 20px;
+}
+.card h3 { font-size: 15px; margin-bottom: 6px; font-weight: 600; }
+.card h3 a { color: #0969da; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card .meta { font-size: 12px; color: #656d76; margin-bottom: 8px; }
+.card p { font-size: 14px; line-height: 1.65; color: #444c56; }
+.card .abstract {
+  font-size: 13px; color: #444c56; line-height: 1.6;
+  background: #f6f8fa; border-left: 3px solid #0969da;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+.empty { color: #656d76; font-size: 14px; padding: 12px 0; }
+.footer { margin-top: 36px; font-size: 12px; color: #656d76; }
+.method-note {
+  font-size: 13px; color: #0550ae;
+  background: #ddf4ff; border-left: 3px solid #54aeff;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 16px;
+}
+
+.cat-heading {
+  font-size: 15px; font-weight: 700; margin: 20px 0 10px;
+  color: #0969da; display: flex; align-items: center; gap: 6px;
+}
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="logo">
+    <a href="#top" style="color:inherit;text-decoration:none;">Aero Insight 일일 뉴스 브리핑</a>
+    <span>2026-12-29</span>
+  </div>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>국내 뉴스<span class="cnt">60</span></summary>
+    <details open><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">20</span></summary><ol><li><a href="#news-0">페리지-한화에어로스페이스, 독자 발사체 메탄엔진 개발·공급 MOU 체결</a></li>
+<li><a href="#news-1">한화에어로, HLV 우주발사체 엔진 공급계약 체결</a></li>
+<li><a href="#news-3">상륙훈련서 로켓 쏜 中 로봇개…시진핑, 대만 침공 결심 더 쉬워질까</a></li>
+<li><a href="#news-4">한화에어로스페이스, 페리지와 소형 발사체 엔진 개발 협력… 글로벌 우...</a></li>
+<li><a href="#news-5">한화에어로, 독자 우주발사체 개발 가속…2029년 글로벌 우주수송 진출</a></li>
+<li><a href="#news-6">한화에어로스페이스, 독자 우주발사체 개발 속도…페리지 메탄엔진 탑재</a></li>
+<li><a href="#news-7">한화에어로, 국내 우주기업과 ‘독자 발사체’ 개발</a></li>
+<li><a href="#news-8">우주항공주에 무슨 이슈 있나… 연말 증시 달구는 위성·발사체 투자 열...</a></li>
+<li><a href="#news-10">한화에어로, 독자 발사체에 페리지 엔진…29년 우주수송 시장 진출</a></li>
+<li><a href="#news-11">시진핑 따라가는 트럼프…41개 기업에 정부 지분투자</a></li>
+<li><a href="#news-12">한화에어로스페이스·페리지, 독자 발사체 &#x27;HLV&#x27;에 국산 메탄엔진 탑재...</a></li>
+<li><a href="#news-13">[우주항공 룩업] 아스트, 수주잔액 3조…현금 확보·CB 대응 과제</a></li>
+<li><a href="#news-23">한화에어로스페이스, 페리지와 손잡고 독자 발사체 상단 엔진 확보</a></li>
+<li><a href="#news-24">페리지, 한화 HLV 상단 메탄엔진 공급…자체 발사체에도 적용</a></li>
+<li><a href="#news-25">&#x27;사람 따라가는 주소&#x27;…작가 정소진, 행안부 공모전 우수상</a></li>
+<li><a href="#news-26">한화에어로, 독자 발사체에 페리지 엔진 싣는다</a></li>
+<li><a href="#news-27">한화에어로, 독자 우주발사체에 페리지 메탄엔진 탑재 … 글로벌 우주수...</a></li>
+<li><a href="#news-28">한화에어로스페이스, 韓독자 소형 발사체 &#x27;HLV&#x27; 상단 엔진 확보</a></li>
+<li><a href="#news-29">쿠팡, 아이쇼스피드 신발·의류 브랜드 &#x27;발룬&#x27; 국내 정식 출시</a></li>
+<li><a href="#news-30">쿠팡, 아이쇼스피드 브랜드 &#x27;발룬&#x27; 국내 정식 출시</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">20</span></summary><ol><li><a href="#news-9">정부, 공항 개발에 5년간 16.4조 투자…신공항 지방정부 참여 확대</a></li>
+<li><a href="#news-14">진도 유출 기름 제주 연안까지 밀려와 양식장 비상</a></li>
+<li><a href="#news-15">한화시스템, 유·무인 복합 &#x27;자율전투 AI&#x27; 개발 착수..233억원 규모</a></li>
+<li><a href="#news-16">화학연, 드론 탑재형 초저전력 유해가스 센서 개발</a></li>
+<li><a href="#news-17">한화시스템, 233억원 규모 국방 AI 개발 착수…무인체계 자율화 추진</a></li>
+<li><a href="#news-18">한화시스템, 유·무인 복합체계 이끌 ‘자율전투AI’ 개발 착수…“실제...</a></li>
+<li><a href="#news-19">한화시스템, LLM 기반 국방 AI 개발 착수… 무인전력 자율협업 구현</a></li>
+<li><a href="#news-20">말 알아듣고 스스로 작전 수행···한화시스템 &#x27;자율전투AI&#x27; 개발 시동</a></li>
+<li><a href="#news-31">공항 시설 개선하고 신공항 개발…5년간 16.4조원 투입</a></li>
+<li><a href="#news-32">정의선 승부수 유럽서 통했다…기아 PV5, 수출 효자로</a></li>
+<li><a href="#news-33">쿠바 공습, 항공편 대거 취소…FAA, 해당 영공 운항 제한</a></li>
+<li><a href="#news-34">트럼프 쿠바 공습, 진짜 노림수는 따로 있다? [이슈톺]</a></li>
+<li><a href="#news-35">미국, 쿠바 전격 공습...트럼프 &#x27;8개국째 공격&#x27; [뉴스퀘어10]</a></li>
+<li><a href="#news-41">삼성디스플레이, 스마트 안경에 초소형 OLED 심는다…내년 시제품 공개</a></li>
+<li><a href="#news-42">박중화 서울시의원, 도심항공교통 도입·산업 육성 기반 마련</a></li>
+<li><a href="#news-43">공항 인프라에 16조 4,000억 투자…항공안전·지방공항 경쟁력 강화</a></li>
+<li><a href="#news-44">&amp;quot;지방공항 활성화·신공항 건설에 12.8조 투입&amp;quot;…정부, &#x27;제7차 공항개발...</a></li>
+<li><a href="#news-45">지방공항 국제선 늘리고 인천공항과 연결…정부, 16조4000억원 투자</a></li>
+<li><a href="#news-46">신공항 건설·노후 공항 개선에 16.4조…지방정부도 개발 참여</a></li>
+<li><a href="#news-47">고려아연, 차세대 배터리 소재 &#x27;복합동박&#x27; 개발…&amp;quot;산업용 드론 탑재&amp;quot;</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">20</span></summary><ol><li><a href="#news-2">[영상] 美 본토 위협한다더니 취미용 드론?…트럼프 공개 사진에 의문</a></li>
+<li><a href="#news-21">육군 넘어 해병대로···현대로템 K2 전차 3729억 수주</a></li>
+<li><a href="#news-22">한화시스템, 233억원 규모 ‘자율전투 AI’ 개발 착수…통신 끊겨도 임...</a></li>
+<li><a href="#news-36">전자서명 인증평가 2년에 한 번…가상자산 유동성 공급 허용 추진</a></li>
+<li><a href="#news-37">트럼프가 내세운 ‘쿠바 드론 위협’ 논란</a></li>
+<li><a href="#news-38">&amp;quot;쿠바에는 석유도 없는데&amp;quot;...트럼프의 전쟁 돌려막기</a></li>
+<li><a href="#news-39">공정위, 2026년 경쟁제한적 규제 개선방안 발표</a></li>
+<li><a href="#news-40">[美 쿠바 공습] 트럼프 공개 사진들 &amp;quot;기껏해야 날아다니는 수류탄&amp;quot;</a></li>
+<li><a href="#news-48">포천시, 2040 도시기본계획 수립 착수…중장기 발전 방향 구체화</a></li>
+<li><a href="#news-49">[경남은 오늘]경상남도교육청·경상남도의회·양산시</a></li>
+<li><a href="#news-50">약국·24시간 편의점 없는곳도 상비약 판매…가상자산 LP제 도입 추진</a></li>
+<li><a href="#news-51">경북, AI·반도체·로봇에 글로벌 자본 연결…투자유치 전략 다변화</a></li>
+<li><a href="#news-52">구미시, 창업지원 예산 42억원으로 확대…기술창업 육성 박차</a></li>
+<li><a href="#news-53">美 쿠바 공습에 유럽 전역 반발…마크롱·유엔 &amp;quot;국제법 위반&amp;quot;</a></li>
+<li><a href="#news-54">다시 불붙은 예멘 내전…후티 &amp;quot;사우디 공격에 최소 15명 사망&amp;quot;</a></li>
+<li><a href="#news-55">방사청, 무인수색차량 블록-I 개발 완료…정찰능력 강화 기대</a></li>
+<li><a href="#news-56">방산 진입장벽 낮추고 상비약 판매처 늘린다…규제 20건 개선</a></li>
+<li><a href="#news-57">HJ중공업, 2493억 규모 해군 고속정 4척 진수… 특수선 경쟁력 입증</a></li>
+<li><a href="#news-58">폐차 견적 온라인서 비교한다…공정위, 경쟁제한 규제 20건 개선</a></li>
+<li><a href="#news-59">가상자산 유동성 공급 허용 추진…폐차 중개플랫폼 합법화 검토</a></li></ol></details>
+  </details>
+  
+</nav>
+
+<main class="content" id="top">
+  <h1>Aero Insight 일일 뉴스 브리핑 — 2026-12-29</h1>
+  <div class="disclaimer">본 보고서는 AI가 자동으로 수집·요약한 내용입니다. 원문을 반드시 확인하세요.</div>
+  
+  <table>
+    <tr><th>수집 출처</th><th>조건</th><th>수집 건수</th></tr>
+    <tr><td>네이버 뉴스 API</td><td>키워드: 항공우주, 방위산업, 우주항공청, 방산 / 최근 1일</td><td>60건</td></tr>
+    <tr><td>Google News RSS</td><td>미국 항공우주·방산 특허 관련 뉴스 / 최근 1일</td><td>0건</td></tr>
+  </table>
+  
+  <h2>국내 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (20건)</h3>
+<div class="card" id="news-0"><h3><a href="http://www.cctimes.kr/news/articleView.html?idxno=944575" target="_blank" rel="noopener">페리지-한화에어로스페이스, 독자 발사체 메탄엔진 개발·공급 MOU 체결</a></h3><p>한화에어로스페이스가 페리지에어로스페이스와 손잡고 독자 우주발사체 &#x27;HLV(Hanwha Launch Vehicle)&#x27;의 상단에 쓰일 3톤급 메탄엔진 개발 및 공급을 추진한다. 친환경 연료인 메탄을 사용하는 이 엔진은 로켓의 상단부에 탑재되어 위성을 최종 궤도에 올려놓는 핵심 역할을 맡는다. [출처: cctimes.kr, 2026-12-29]</p></div>
+<div class="card" id="news-1"><h3><a href="http://www.sisacast.kr/news/articleView.html?idxno=103745" target="_blank" rel="noopener">한화에어로, HLV 우주발사체 엔진 공급계약 체결</a></h3><p>한화에어로스페이스가 자체 개발 중인 우주발사체 HLV의 성능을 높이기 위해 국내 전문기업인 페리지로부터 상단용 메탄엔진을 확보한다. 상단 메탄엔진은 우주발사체의 효율성과 정밀 제어를 결정하는 핵심 기술 요소다. [출처: sisacast.kr, 2026-12-29]</p></div>
+<div class="card" id="news-3"><h3><a href="https://www.newsis.com/view/NISX20261229_0003927437" target="_blank" rel="noopener">상륙훈련서 로켓 쏜 中 로봇개…시진핑, 대만 침공 결심 더 쉬워질까</a></h3><p>중국 인민해방군이 상륙훈련에서 로켓 발사기를 탑재한 로봇개를 활용해 화력 지원 임무를 수행하는 모습이 공개됐다. 이러한 무인 무기 체계의 발전은 향후 대만 침공 시 인명 피해를 줄이고 전술적 우위를 차지하기 위한 중국의 군사 현대화 전략과 맞닿아 있다. [출처: 뉴시스, 2026-12-29]</p></div>
+<div class="card" id="news-4"><h3><a href="https://www.koreaittimes.com/news/articleView.html?idxno=160625" target="_blank" rel="noopener">한화에어로스페이스, 페리지와 소형 발사체 엔진 개발 협력… 글로벌 우...</a></h3><p>글로벌 저궤도 위성 시장의 급성장에 따라 소형 위성을 우주로 쏘아 올릴 상업용 발사체 수요가 크게 증가하고 있다. 이에 따라 발사 수단의 기술적 신뢰성과 가격 경쟁력을 동시에 확보하는 것이 글로벌 우주수송 시장 선점의 열쇠로 부각되고 있다. [출처: koreaittimes.com, 2026-12-29]</p></div>
+<div class="card" id="news-5"><h3><a href="https://www.shinailbo.co.kr/news/articleView.html?idxno=5100325" target="_blank" rel="noopener">한화에어로, 독자 우주발사체 개발 가속…2029년 글로벌 우주수송 진출</a></h3><p>한화에어로스페이스가 국내 우주 스타트업과의 기술 협력을 통해 독자 발사체 개발에 박차를 가하고 있다. 2028년까지 자체 발사체 개발을 마무리한 뒤, 2029년부터 본격적으로 글로벌 우주수송 서비스 시장에 뛰어들 계획이다. [출처: shinailbo.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-6"><h3><a href="https://www.newsgn.com/news/articleView.html?idxno=593530" target="_blank" rel="noopener">한화에어로스페이스, 독자 우주발사체 개발 속도…페리지 메탄엔진 탑재</a></h3><p>한화에어로스페이스가 페리지에어로스페이스와의 협력을 바탕으로 독자 우주발사체 완성 시기를 앞당기고 있다. 상단 엔진 국산화를 통해 발사체의 전체적인 가격 경쟁력을 높이고 글로벌 시장 공략에 유리한 고지를 선점한다는 전략이다. [출처: newsgn.com, 2026-12-29]</p></div>
+<div class="card" id="news-7"><h3><a href="https://biz.heraldcorp.com/article/10982751?ref=naver" target="_blank" rel="noopener">한화에어로, 국내 우주기업과 ‘독자 발사체’ 개발</a></h3><p>한화에어로스페이스가 개발 중인 HLV는 메탄 연료를 사용하는 2단형 소형 우주발사체로 설계되었다. 이 발사체는 약 1톤 분량의 탑재체(위성 등)를 고도 400~600㎞의 지구 저궤도에 성공적으로 진입시킬 수 있는 능력을 갖추게 된다. [출처: 헤럴드경제, 2026-12-29]</p></div>
+<div class="card" id="news-8"><h3><a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518687" target="_blank" rel="noopener">우주항공주에 무슨 이슈 있나… 연말 증시 달구는 위성·발사체 투자 열...</a></h3><p>우주항공청(KASA) 출범 이후 국내 우주산업 육성 정책에 대한 기대감이 커지면서 관련 기업 주가에 매수세가 몰리고 있다. 특히 위성과 발사체 개발 사업의 가속화 및 저궤도 위성통신 상용화 전망이 맞물려 투자자들의 이목을 집중시키고 있다. [출처: pinpointnews.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-10"><h3><a href="https://www.ajunews.com/view/20261229114408312" target="_blank" rel="noopener">한화에어로, 독자 발사체에 페리지 엔진…29년 우주수송 시장 진출</a></h3><p>한화에어로스페이스가 페리지에어로스페이스와 협력하여 독자 개발 중인 우주발사체(HLV)의 상단에 3톤급 메탄 엔진을 탑재하기로 했다. 이를 통해 2029년 본격적인 우주수송 시장 진출을 목표로 하고 있다. [출처: 아주경제, 2026-12-29]</p></div>
+<div class="card" id="news-11"><h3><a href="https://www.chosun.com/economy/int_economy/2026/12/29/J5INOM6W7JD7VCARY43EYNEKCU/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener">시진핑 따라가는 트럼프…41개 기업에 정부 지분투자</a></h3><p>미국 정부가 핵심 광물과 로켓 등 주요 전략 산업 분야의 41개 기업에 대해 직접적인 지분 투자를 단행했다. 국방부 등 주요 부처가 참여하여 첨단 방산 및 우주 공급망의 안정을 꾀하고 있다. [출처: 조선일보, 2026-12-29]</p></div>
+<div class="card" id="news-12"><h3><a href="https://www.e-science.co.kr/news/articleView.html?idxno=143315" target="_blank" rel="noopener">한화에어로스페이스·페리지, 독자 발사체 &#x27;HLV&#x27;에 국산 메탄엔진 탑재...</a></h3><p>우주항공청의 지원 사업으로 개발된 국산 메탄 엔진이 페리지의 준궤도발사체 &#x27;오르카(ORCA)&#x27;와 한화의 독자 발사체 &#x27;HLV&#x27;에 적용된다. 양사는 이번 협력을 통해 민간 주도의 우주 발사체 역량을 한층 강화할 예정이다. [출처: e-science.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-13"><h3><a href="https://www.bloter.net/news/articleView.html?idxno=682588" target="_blank" rel="noopener">[우주항공 룩업] 아스트, 수주잔액 3조…현금 확보·CB 대응 과제</a></h3><p>항공부품 제조업체 아스트가 연방항공청(FAA) 형식증명 획득에 맞춰 보잉 1차 협력사 격상 및 공급계약 연장을 추진하고 있다. 군용 수송기 부품과 화물기 개조 키트 등으로 사업 영역을 넓히고 있으나 현금 확보와 전환사채(CB) 대응이 과제로 꼽힌다. [출처: 블로터, 2026-12-29]</p></div>
+<div class="card" id="news-23"><h3><a href="https://www.lawissue.co.kr/view.php?ud=202612291316172533204ead0791_12" target="_blank" rel="noopener">한화에어로스페이스, 페리지와 손잡고 독자 발사체 상단 엔진 확보</a></h3><p>한화에어로스페이스가 민간 우주기업 페리지에어로스페이스와 협력해 독자 소형 우주발사체 &#x27;HLV(Hanwha Launch Vehicle)&#x27;의 상단 메탄엔진을 확보했다. 양사는 2028년 발사체 개발 완료를 목표로 삼고 있으며, 이를 통해 2029년부터 본격적인 글로벌 우주수송 서비스를 제공할 계획이다. [출처: lawissue.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-24"><h3><a href="https://www.lawissue.co.kr/view.php?ud=202612291313492342204ead0791_12" target="_blank" rel="noopener">페리지, 한화 HLV 상단 메탄엔진 공급…자체 발사체에도 적용</a></h3><p>페리지에어로스페이스가 우주항공청 지원 사업을 통해 개발한 3톤급 액체 메탄엔진을 한화에어로스페이스의 독자 우주발사체 &#x27;HLV&#x27;에 공급한다. 우주발사체 상단에 쓰이는 고성능 메탄엔진인 이 기술은 한화의 대형 우주수송 프로젝트뿐만 아니라 페리지 자체 발사체에도 적용될 예정이다. [출처: lawissue.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-25"><h3><a href="http://www.newsprime.co.kr/news/article.html?no=761090" target="_blank" rel="noopener">&#x27;사람 따라가는 주소&#x27;…작가 정소진, 행안부 공모전 우수상</a></h3><p>기존 인프라를 활용해 위성항법시스템(GPS)을 대체하지 않고도 사람의 위치를 추적할 수 있는 주소체계 기술이 행정안전부 공모전에서 우수상을 받았다. 이 기술은 별도의 복잡한 인프라 구축 없이 산악사고 구조, 실종자 수색, 치매 환자 돌봄 등 다양한 분야에 실용적으로 적용될 수 있다. [출처: newsprime.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-26"><h3><a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=331643" target="_blank" rel="noopener">한화에어로, 독자 발사체에 페리지 엔진 싣는다</a></h3><p>한화에어로스페이스가 국내 민간 우주 스타트업인 페리지에어로스페이스와 손을 잡고 독자 우주발사체 개발에 박차를 가한다. 양사는 핵심 추진기관인 상단 엔진 분야에서 협력하며 국내 독자 우주발사체 경쟁력을 높이고 있다. [출처: pointdaily.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-27"><h3><a href="https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950150.html" target="_blank" rel="noopener">한화에어로, 독자 우주발사체에 페리지 메탄엔진 탑재 … 글로벌 우주수...</a></h3><p>한화에어로스페이스가 독자 소형 우주발사체 &#x27;HLV&#x27;의 핵심 구성품인 상단 메탄엔진을 페리지에어로스페이스로부터 공급받아 글로벌 우주수송 서비스 시장 진출을 서두른다. 그룹 내 위성 발사 수요를 바탕으로 발사체의 개발부터 양산, 운용까지 아우르는 수직계열화를 구축하고 있다. [출처: biz.newdaily.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-28"><h3><a href="https://www.wikileaks-kr.org/news/articleView.html?idxno=197106" target="_blank" rel="noopener">한화에어로스페이스, 韓독자 소형 발사체 &#x27;HLV&#x27; 상단 엔진 확보</a></h3><p>한화에어로스페이스가 국내 우주발사체 전문기업 페리지에어로스페이스와 협력하여 독자 소형 우주발사체 &#x27;HLV&#x27;의 상단 엔진을 안정적으로 확보했다. 양사의 이번 협업은 민간 주도의 우주 개발 역량을 강화하고 대한민국 독자 우주수송 능력을 조기에 확보하는 계기가 될 전망이다. [출처: wikileaks-kr.org, 2026-12-29]</p></div>
+<div class="card" id="news-29"><h3><a href="https://www.betanews.net/article/view/beta202612290080" target="_blank" rel="noopener">쿠팡, 아이쇼스피드 신발·의류 브랜드 &#x27;발룬&#x27; 국내 정식 출시</a></h3><p>쿠팡이 유명 글로벌 엔터테이너 아이쇼스피드가 론칭한 패션 브랜드 &#x27;발룬&#x27;을 국내에 정식으로 도입하고 로켓배송 서비스를 시작했다. 일상과 플레이의 경계를 허무는 콘셉트의 신발과 의류 제품들을 국내 소비자들에게 빠르게 선보이게 되었다. [출처: betanews.net, 2026-12-29]</p></div>
+<div class="card" id="news-30"><h3><a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518731" target="_blank" rel="noopener">쿠팡, 아이쇼스피드 브랜드 &#x27;발룬&#x27; 국내 정식 출시</a></h3><p>쿠팡이 유명 인플루언서의 브랜드인 발룬을 국내에 정식 론칭하고 로켓배송 서비스를 시작했습니다. 이번 출시는 국내 소비자들에게 다양한 글로벌 상품의 접근성을 높여줄 것입니다. [출처: pinpointnews.co.kr, 2026-12-29]</p></div>
+<h3 class="cat-heading">✈ 항공 (20건)</h3>
+<div class="card" id="news-9"><h3><a href="https://www.etnews.com/20261229000153" target="_blank" rel="noopener">정부, 공항 개발에 5년간 16.4조 투자…신공항 지방정부 참여 확대</a></h3><p>정부가 향후 5년간 16조 원 이상을 투입하여 항공기 정비(MRO)와 도심항공교통(UAM) 같은 미래 항공 신산업 인프라를 대거 확충한다. 이와 함께 지방공항의 국제선 노선을 늘리고 인천국제공항공사의 운영 노하우를 공유하여 지역 공항의 경쟁력을 높일 방침이다. [출처: 전자신문, 2026-12-29]</p></div>
+<div class="card" id="news-14"><h3><a href="https://www.jemin.com/news/articleView.html?idxno=855980" target="_blank" rel="noopener">진도 유출 기름 제주 연안까지 밀려와 양식장 비상</a></h3><p>진도 해상에서 유출된 기름이 제주 연안까지 유입되면서 해경이 항공기와 함정을 동원해 긴급 방제 작업에 나섰다. 유회수기와 흡착포 등을 활용해 해상 확산을 막고 양식장 피해 최소화에 주력하고 있다. [출처: jemin.com, 2026-12-29]</p></div>
+<div class="card" id="news-15"><h3><a href="http://www.breaknews.com/1264926" target="_blank" rel="noopener">한화시스템, 유·무인 복합 &#x27;자율전투 AI&#x27; 개발 착수..233억원 규모</a></h3><p>한화시스템이 233억원 규모의 국방 인공지능(AI) 사업에 착수하여 무인체계 자율화 기술을 개발한다. 가상 전장 환경에서 학습한 피지컬 AI를 무인차량과 드론 등에 적용해 전장 운용 효율을 극대화할 계획이다. [출처: breaknews.com, 2026-12-29]</p></div>
+<div class="card" id="news-16"><h3><a href="http://www.ccnnews.co.kr/news/articleView.html?idxno=420160" target="_blank" rel="noopener">화학연, 드론 탑재형 초저전력 유해가스 센서 개발</a></h3><p>한국화학연구원이 가열 없이 자외선만으로 극미량의 유해가스를 감지할 수 있는 드론 탑재형 센서를 개발했다. 이 초저전력 무선 센서 시스템은 위험 지역에 드론으로 투입되어 실시간 안전 모니터링을 수행할 수 있다. [출처: ccnnews.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-17"><h3><a href="http://www.thefirstmedia.net/news/articleView.html?idxno=217504" target="_blank" rel="noopener">한화시스템, 233억원 규모 국방 AI 개발 착수…무인체계 자율화 추진</a></h3><p>한화시스템이 통신이 두절되는 극한의 전장 상황에서도 무인체계가 독자적으로 임무를 수행할 수 있는 자율전투 AI 개발에 돌입했다. 차륜형 및 다족형 무인차량과 드론에 적용되어 아군의 인명 피해를 줄이는 데 기여할 것이다. [출처: thefirstmedia.net, 2026-12-29]</p></div>
+<div class="card" id="news-18"><h3><a href="https://www.munhwa.com/article/11642014?ref=naver" target="_blank" rel="noopener">한화시스템, 유·무인 복합체계 이끌 ‘자율전투AI’ 개발 착수…“실제...</a></h3><p>텍스트와 영상 분석을 넘어 하드웨어의 움직임까지 제어하는 차세대 피지컬 AI 기술 개발이 본격화된다. 한화시스템은 드론과 무인 로봇 등에 이 기술을 탑재해 미래 전장의 유·무인 복합전투 체계를 선도할 방침이다. [출처: 문화일보, 2026-12-29]</p></div>
+<div class="card" id="news-19"><h3><a href="https://www.koreaittimes.com/news/articleView.html?idxno=160608" target="_blank" rel="noopener">한화시스템, LLM 기반 국방 AI 개발 착수… 무인전력 자율협업 구현</a></h3><p>거대언어모델(LLM)을 기반으로 운용자의 자연어 명령을 이해하는 국방 AI 기술 개발이 시작되었다. AI가 전장 상황을 스스로 분석하고 무인기와 무인차량을 제어하여 효율적인 자율협업 임무 수행을 지원한다. [출처: koreaittimes.com, 2026-12-29]</p></div>
+<div class="card" id="news-20"><h3><a href="http://www.enewstoday.co.kr/news/articleView.html?idxno=2509481" target="_blank" rel="noopener">말 알아듣고 스스로 작전 수행···한화시스템 &#x27;자율전투AI&#x27; 개발 시동</a></h3><p>한화시스템이 사람의 세부 조작 없이 스스로 목표를 이해하고 임무를 수행하는 거대언어모델(LLM) 기반의 &#x27;AI 에이전트&#x27; 개발에 착수했다. 이는 무인차량과 무인기 등 실제 하드웨어에 탑재되어 통신이 끊긴 환경에서도 독자적으로 작전을 수행할 수 있는 차세대 무인 무기체계 기술이다. [출처: enewstoday.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-31"><h3><a href="https://www.edaily.co.kr/News/Read?newsId=03201286645683440&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">공항 시설 개선하고 신공항 개발…5년간 16.4조원 투입</a></h3><p>정부가 향후 5년간 16조 4000억원을 투입해 공항 시설을 개선하고 신공항 개발을 추진합니다. 특히 항공기 정비(MRO)와 도심항공교통(UAM) 등 미래 신산업 유치를 위한 배후단지 조성이 함께 추진될 예정입니다. [출처: 이데일리, 2026-12-29]</p></div>
+<div class="card" id="news-32"><h3><a href="https://www.dt.co.kr/article/12102833?ref=naver" target="_blank" rel="noopener">정의선 승부수 유럽서 통했다…기아 PV5, 수출 효자로</a></h3><p>기아의 목적기반차량(PBV)인 PV5가 유럽 시장에서 큰 호응을 얻으며 수출 효자 노릇을 하고 있습니다. 현대차그룹은 과거 CES에서 발표한 도심 항공 모빌리티(UAM)와 모빌리티 허브 등 미래 도시 구상을 바탕으로 모빌리티 혁신을 가속화하고 있습니다. [출처: 디지털타임스, 2026-12-28]</p></div>
+<div class="card" id="news-33"><h3><a href="https://www.koreadaily.com/article/20261228201509648" target="_blank" rel="noopener">쿠바 공습, 항공편 대거 취소…FAA, 해당 영공 운항 제한</a></h3><p>미국 연방항공청(FAA)이 쿠바에 대한 정밀 군사 타격 이후 민간 항공기의 쿠바 영공 운항을 전면 금지했습니다. 이로 인해 다수의 항공편이 대거 취소되며 지역 항공 교통에 큰 차질이 빚어지고 있습니다. [출처: koreadaily.com, 2026-12-29]</p></div>
+<div class="card" id="news-34"><h3><a href="https://www.ytn.co.kr/_ln/0134_202612291206340635" target="_blank" rel="noopener">트럼프 쿠바 공습, 진짜 노림수는 따로 있다? [이슈톺]</a></h3><p>미국이 쿠바의 무인기와 미사일 시설을 겨냥해 전격적인 공습을 단행한 배경을 두고 다양한 해석이 나오고 있습니다. 표면적으로는 군사적 위협 제거를 내세웠으나, 전략적 요충지 및 자원 확보 등 숨겨진 의도가 있다는 분석이 제기됩니다. [출처: YTN, 2026-12-29]</p></div>
+<div class="card" id="news-35"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612291100130346" target="_blank" rel="noopener">미국, 쿠바 전격 공습...트럼프 &#x27;8개국째 공격&#x27; [뉴스퀘어10]</a></h3><p>미국 트럼프 행정부가 쿠바의 드론 및 미사일 프로그램을 타격하며 군사 작전을 감행했습니다. 이는 트럼프 대통령 집권 이후 군사력을 행사한 8번째 국가로 기록되며 국제사회의 큰 주목을 받고 있습니다. [출처: YTN, 2026-12-29]</p></div>
+<div class="card" id="news-41"><h3><a href="https://www.bloter.net/news/articleView.html?idxno=682637" target="_blank" rel="noopener">삼성디스플레이, 스마트 안경에 초소형 OLED 심는다…내년 시제품 공개</a></h3><p>삼성디스플레이가 항공기 조종사용 헬멧 디스플레이 기술을 기반으로 소형·경량화된 초소형 OLED를 개발하여 스마트 안경에 적용합니다. 이를 통해 고효율 영상 투사 기술을 고도화하고 내년에 시제품을 공개할 예정입니다. [출처: 블로터, 2026-12-29]</p></div>
+<div class="card" id="news-42"><h3><a href="https://daily.hankooki.com/news/articleView.html?idxno=1439709" target="_blank" rel="noopener">박중화 서울시의원, 도심항공교통 도입·산업 육성 기반 마련</a></h3><p>박중화 서울시의원이 서울시의 미래 교통수단인 도심항공교통(UAM, Urban Air Mobility)의 도입과 관련 산업 육성을 위한 제도적 기반을 마련했습니다. 민관 협력을 강화하여 안전하고 실현 가능한 UAM 생태계를 선도적으로 구축할 것으로 기대됩니다. [출처: daily.hankooki.com, 2026-12-29]</p></div>
+<div class="card" id="news-43"><h3><a href="https://www.newswhoplus.com/news/articleView.html?idxno=78298" target="_blank" rel="noopener">공항 인프라에 16조 4,000억 투자…항공안전·지방공항 경쟁력 강화</a></h3><p>정부가 공항 인프라 확충과 항공안전 강화를 위해 16조 4,000억원을 투입합니다. 특히 지방공항에는 항공기 정비(MRO)와 도심항공교통(UAM) 등 신산업 배후단지를 조성하여 지역 경쟁력을 높일 계획입니다. [출처: newswhoplus.com, 2026-12-29]</p></div>
+<div class="card" id="news-44"><h3><a href="https://www.youthdaily.co.kr/news/article.html?no=231768" target="_blank" rel="noopener">&amp;quot;지방공항 활성화·신공항 건설에 12.8조 투입&amp;quot;…정부, &#x27;제7차 공항개발...</a></h3><p>정부가 제7차 공항개발을 통해 지방공항 활성화 및 신공항 건설에 대규모 예산을 투입합니다. 국제선 노선 확대와 더불어 항공기 정비(MRO) 및 도심항공교통(UAM) 등의 신산업 유치로 공항 배후지역의 물류 기능을 강화합니다. [출처: youthdaily.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-45"><h3><a href="https://www.dailian.co.kr/news/view/1733072/?sc=Naver" target="_blank" rel="noopener">지방공항 국제선 늘리고 인천공항과 연결…정부, 16조4000억원 투자</a></h3><p>정부가 지방공항 경쟁력 강화를 위해 16조 4,000억원을 투자하는 공항개발 계획을 발표했습니다. 전용 운수권 확보로 국제선을 늘리고, 항공기 정비(MRO) 및 도심항공교통(UAM) 같은 첨단 신산업 배후단지를 조성합니다. [출처: dailian.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-46"><h3><a href="https://www.newspim.com/news/view/20261229000370" target="_blank" rel="noopener">신공항 건설·노후 공항 개선에 16.4조…지방정부도 개발 참여</a></h3><p>정부가 신공항 건설과 노후 공항 개선에 16조 4,000억원을 투자하며 지방정부의 개발 참여를 유도합니다. 공항 배후단지에는 항공기 정비(MRO)와 도심항공교통(UAM) 등의 신산업을 유치하고 활주로 제동시설 등 안전 체계를 개편합니다. [출처: 뉴스핌, 2026-12-29]</p></div>
+<div class="card" id="news-47"><h3><a href="http://www.newsdream.kr/news/articleView.html?idxno=125309" target="_blank" rel="noopener">고려아연, 차세대 배터리 소재 &#x27;복합동박&#x27; 개발…&amp;quot;산업용 드론 탑재&amp;quot;</a></h3><p>고려아연이 자체 개발한 차세대 배터리 소재인 &#x27;복합동박&#x27;을 산업용 드론에 우선 탑재합니다. 이를 통해 기술 검증을 거치고 본격적인 상용화 기반을 다질 계획입니다. [출처: newsdream.kr, 2026-12-29]</p></div>
+<h3 class="cat-heading">🛡 방산 (20건)</h3>
+<div class="card" id="news-2"><h3><a href="https://www.yna.co.kr/view/AKR20261229092000704?input=1195m" target="_blank" rel="noopener">[영상] 美 본토 위협한다더니 취미용 드론?…트럼프 공개 사진에 의문</a></h3><p>미국 정부가 쿠바의 공격용 드론과 미사일 개발 프로그램을 저지하기 위해 군사 작전을 단행한 가운데, 공개된 무기의 실체를 두고 성능에 대한 의문이 제기되고 있다. 군사 전문가들은 공개된 사진 속 기체가 고도화된 무기라기보다는 시중의 취미용 드론과 유사하다고 지적하고 있다. [출처: 연합뉴스, 2026-12-29]</p></div>
+<div class="card" id="news-21"><h3><a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=331652" target="_blank" rel="noopener">육군 넘어 해병대로···현대로템 K2 전차 3729억 수주</a></h3><p>현대로템이 방위사업청과 3,728억 원 규모의 해병대용 K2 전차 양산 계약을 체결하며 육군을 넘어 해병대까지 기갑전력 현대화 수요를 확보했다. 이번 계약은 해병대의 준4군 체제 개편에 발맞춘 것으로, 향후 중장기 방산 사업 전반에 큰 활력이 될 것으로 기대된다. [출처: pointdaily.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-22"><h3><a href="https://www.todayeconomic.com/news/article.html?no=33483" target="_blank" rel="noopener">한화시스템, 233억원 규모 ‘자율전투 AI’ 개발 착수…통신 끊겨도 임...</a></h3><p>한화시스템이 233억 원 규모의 &#x27;자율전투 AI&#x27; 개발 사업에 본격 착수하여 차세대 무인 무기체계 적용을 추진한다. 군 지휘통제에 특화된 소형언어모델과 지능형 전장인식 기술을 바탕으로, 전장 환경에서 통신이 단절되더라도 무인 로봇과 차량이 자율적으로 임무를 수행하도록 지원한다. [출처: todayeconomic.com, 2026-12-29]</p></div>
+<div class="card" id="news-36"><h3><a href="https://www.newsis.com/view/NISX20261229_0003927095" target="_blank" rel="noopener">전자서명 인증평가 2년에 한 번…가상자산 유동성 공급 허용 추진</a></h3><p>정부가 방위산업 시장의 진입 장벽을 낮추기 위해 신규 기업의 진입 기회를 확대하는 제도 개선을 추진합니다. 이는 방산 공급망의 다변화와 경쟁력 강화를 도모하기 위한 조치입니다. [출처: 뉴시스, 2026-12-29]</p></div>
+<div class="card" id="news-37"><h3><a href="https://www.naeil.com/news/read/613970?ref=naver" target="_blank" rel="noopener">트럼프가 내세운 ‘쿠바 드론 위협’ 논란</a></h3><p>미국 백악관은 쿠바가 드론, 미사일, 무인 수중 공격체계를 은밀히 개발해 플로리다주 등 본토를 직접 위협했다고 주장했습니다. 그러나 이러한 군사적 위협의 실체와 공습의 정당성을 두고 외교가와 전문가들 사이에서 논란이 이어지고 있습니다. [출처: naeil.com, 2026-12-29]</p></div>
+<div class="card" id="news-38"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612291223239301" target="_blank" rel="noopener">&amp;quot;쿠바에는 석유도 없는데&amp;quot;...트럼프의 전쟁 돌려막기</a></h3><p>미국 정부가 드론 및 미사일 위협을 명분으로 쿠바를 공습했으나 실제 명확한 첩보가 부족하다는 지적이 나오고 있습니다. 일각에서는 석유 대신 니켈이나 코발트 같은 핵심 광물 확보를 노린 포석이라는 관측도 제기됩니다. [출처: YTN, 2026-12-29]</p></div>
+<div class="card" id="news-39"><h3><a href="https://www.intn.co.kr/news/articleView.html?idxno=3001292" target="_blank" rel="noopener">공정위, 2026년 경쟁제한적 규제 개선방안 발표</a></h3><p>공정거래위원회와 방위사업청이 방산물자 지정 취소 상세검토 대상 조정을 통해 신규 기업의 방위산업 시장 진입을 활성화하기로 했습니다. 무기체계 물자의 안정적 조달원 확보와 보안 유지를 유지하면서도 불합리한 진입 규제를 개선하는 것이 핵심입니다. [출처: intn.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-40"><h3><a href="https://www.newsis.com/view/NISX20261229_0003926827" target="_blank" rel="noopener">[美 쿠바 공습] 트럼프 공개 사진들 &amp;quot;기껏해야 날아다니는 수류탄&amp;quot;</a></h3><p>미군 남부사령부 분석가에 따르면, 미국 정부가 공개한 쿠바의 무기 체계 사진들은 미군의 압도적인 군사력에 맞서기엔 터무니없이 부족한 수준입니다. 이러한 무기들은 실전에서 위협적이기보다 단순한 방해 수단에 불과하다는 평가를 받고 있습니다. [출처: 뉴시스, 2026-12-29]</p></div>
+<div class="card" id="news-48"><h3><a href="https://www.shinailbo.co.kr/news/articleView.html?idxno=5100358" target="_blank" rel="noopener">포천시, 2040 도시기본계획 수립 착수…중장기 발전 방향 구체화</a></h3><p>포천시가 2040 도시기본계획 수립 용역에 착수하여 중장기 발전 방향을 구체화합니다. 이번 계획에는 인공지능(AI) 기반 첨단방위산업 육성과 광역교통망 확충 등 핵심 정책 사업이 반영될 예정입니다. [출처: shinailbo.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-49"><h3><a href="http://www.iminju.net/news/articleView.html?idxno=174756" target="_blank" rel="noopener">[경남은 오늘]경상남도교육청·경상남도의회·양산시</a></h3><p>경남 지역의 국민의힘 도의원들이 경남이 우주항공 및 방위산업 등 국가 전략산업의 핵심 거점임에도 지역 특성이 충분히 반영되지 않았다고 지적했습니다. 이는 국가균형발전의 취지에 부합하지 않는 결과라며 개선을 촉구했습니다. [출처: iminju.net, 2026-12-29]</p></div>
+<div class="card" id="news-50"><h3><a href="https://www.etoday.co.kr/news/view/2666261" target="_blank" rel="noopener">약국·24시간 편의점 없는곳도 상비약 판매…가상자산 LP제 도입 추진</a></h3><p>정부가 장기간 소수 기업 중심이었던 방위산업 시장의 진입장벽을 낮추고 경쟁 조달을 촉진하기 위한 규제 개선에 나선다. 이를 통해 방산물자 지정 취소 기준을 조정하여 신규 업체의 시장 진입을 활성화할 계획이다. [출처: etoday.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-51"><h3><a href="https://www.fntimes.com/html/view.php?ud=2026122912473226982a735e27af_18" target="_blank" rel="noopener">경북, AI·반도체·로봇에 글로벌 자본 연결…투자유치 전략 다변화</a></h3><p>인공지능(AI) 기술이 화면 밖으로 확장되면서 반도체, 전기, 로봇, 소재와 함께 방산 분야가 새로운 글로벌 성장 기회로 부상하고 있다. 이에 따라 경북도는 관련 첨단 산업에 글로벌 자본을 연결하는 투자 유치 전략을 추진한다. [출처: fntimes.com, 2026-12-29]</p></div>
+<div class="card" id="news-52"><h3><a href="https://www.hidomin.com/news/articleView.html?idxno=735818" target="_blank" rel="noopener">구미시, 창업지원 예산 42억원으로 확대…기술창업 육성 박차</a></h3><p>구미시는 옛 창업보육센터 부지에 280억 원 규모의 &#x27;방산·AI 특화 공유공장&#x27; 조성을 추진한다. 2027년 국비 확보를 바탕으로 제조 창업기업들의 시제품 제작부터 초도양산까지 전폭적으로 지원할 예정이다. [출처: hidomin.com, 2026-12-29]</p></div>
+<div class="card" id="news-53"><h3><a href="https://www.mt.co.kr/world/2026/12/29/2026122910112772379" target="_blank" rel="noopener">美 쿠바 공습에 유럽 전역 반발…마크롱·유엔 &amp;quot;국제법 위반&amp;quot;</a></h3><p>미국이 쿠바의 드론 및 미사일 프로그램이 본토를 위협했다는 이유로 공습을 감행한 것에 대해 유럽과 유엔 등 국제사회가 국제법 위반이라며 강하게 반발하고 있다. 쿠바는 미국의 공격 빌미가 된 무기 보유 주장을 부인하며 외교관계 단절을 선언했다. [출처: 머니투데이, 2026-12-29]</p></div>
+<div class="card" id="news-54"><h3><a href="https://www.yna.co.kr/view/AKR20261229092900009?input=1195m" target="_blank" rel="noopener">다시 불붙은 예멘 내전…후티 &amp;quot;사우디 공격에 최소 15명 사망&amp;quot;</a></h3><p>예멘 내전이 격화되는 가운데 후티 반군은 사우디아라비아의 시장 공격으로 다수의 사상자가 발생했다고 주장했다. 반면 예멘 정부군 측은 후티 민병대가 발사한 미사일이 시장에 낙하한 것이라며 공방을 벌이고 있다. [출처: 연합뉴스, 2026-12-29]</p></div>
+<div class="card" id="news-55"><h3><a href="https://www.econovill.com/news/articleView.html?idxno=762601" target="_blank" rel="noopener">방사청, 무인수색차량 블록-I 개발 완료…정찰능력 강화 기대</a></h3><p>방위사업청이 최전방 정찰 임무를 수행할 &#x27;무인수색차량 블록-I&#x27;의 체계개발을 성공적으로 마쳤다. 이번 무인 체계 도입을 통해 작전 지역에서 장병의 생존성을 높이고 기계화부대의 전투 수행 능력이 크게 강화될 것으로 기대된다. [출처: econovill.com, 2026-12-29]</p></div>
+<div class="card" id="news-56"><h3><a href="https://www.dt.co.kr/article/12102943?ref=naver" target="_blank" rel="noopener">방산 진입장벽 낮추고 상비약 판매처 늘린다…규제 20건 개선</a></h3><p>정부가 기존 사업자 중심의 방위산업 진입장벽을 낮추고 신규 기업의 참여를 확대하는 규제 개선안을 발표했다. 기술 수준 평가 기준을 완화하여 경쟁 조달이 가능한 품목의 지정을 적극 검토할 방침이다. [출처: 디지털타임스, 2026-12-29]</p></div>
+<div class="card" id="news-57"><h3><a href="https://www.s-journal.co.kr/news/articleView.html?idxno=46853" target="_blank" rel="noopener">HJ중공업, 2493억 규모 해군 고속정 4척 진수… 특수선 경쟁력 입증</a></h3><p>HJ중공업이 약 2,493억 원 규모의 해군 고속정 4척을 성공적으로 진수하며 특수선 건조 분야의 독보적 경쟁력을 입증했다. 국산 고속함정 분야에서 다수의 건조 실적을 보유한 동사는 앞으로도 해군 전력 증강에 기여할 계획이다. [출처: s-journal.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-58"><h3><a href="https://news.tf.co.kr/read/economy/2406490.htm" target="_blank" rel="noopener">폐차 견적 온라인서 비교한다…공정위, 경쟁제한 규제 20건 개선</a></h3><p>공정거래위원회가 방위산업 분야의 경쟁 제한적 요소를 해소하기 위해 방산물자 지정 취소 검토 기준을 완화한다. 델파이 조사 점수 기준을 상향하여 경쟁 조달이 가능한 품목을 늘리고 신규 방산 기업의 진입을 유도한다. [출처: news.tf.co.kr, 2026-12-29]</p></div>
+<div class="card" id="news-59"><h3><a href="https://www.news1.kr/economy/trend/6401279" target="_blank" rel="noopener">가상자산 유동성 공급 허용 추진…폐차 중개플랫폼 합법화 검토</a></h3><p>공정거래위원회가 관계부처와 협의해 방위산업 등 주요 산업 분야의 신규 기업 진입을 막던 규제들을 대폭 개선한다. 오랫동안 소수 기업 중심으로 고착화된 방산 시장에 경쟁 체제를 도입하여 효율성을 높일 예정이다. [출처: 뉴스1, 2026-12-29]</p></div>
+  
+
+  <hr>
+  <div class="footer">생성 시각: 2026-12-29 04:29 KST</div>
+</main>
+
+</body>
+</html>
