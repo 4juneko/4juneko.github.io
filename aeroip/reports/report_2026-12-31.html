@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero Insight 일일 뉴스 브리핑 — 2026-12-31</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f6f8fa; color: #24292f;
+  display: flex; align-items: flex-start;
+}
+
+/* ── 사이드바 ── */
+.sidebar {
+  position: sticky; top: 0;
+  width: 320px; min-width: 320px; flex-shrink: 0;
+  height: 100vh;
+  background: #161b22; color: #c9d1d9;
+  overflow-y: auto; padding: 20px 0;
+  border-right: 1px solid #30363d;
+}
+.sidebar .logo {
+  padding: 0 16px 14px;
+  font-size: 14px; font-weight: 700; color: #58a6ff;
+  border-bottom: 1px solid #30363d; margin-bottom: 8px;
+}
+.sidebar .logo span {
+  color: #8b949e; font-weight: 400;
+  font-size: 11px; display: block; margin-top: 3px;
+}
+.sidebar details { margin: 2px 0; }
+.sidebar summary {
+  padding: 8px 16px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: #c9d1d9;
+  list-style: none; display: flex; align-items: center; gap: 8px;
+  user-select: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary:hover { background: #21262d; }
+.sidebar summary .arrow {
+  font-size: 9px; display: inline-block;
+  transition: transform 0.15s;
+}
+.sidebar details[open] summary .arrow { transform: rotate(90deg); }
+.sidebar summary .cnt {
+  margin-left: auto; background: #21262d;
+  font-size: 10px; padding: 1px 7px;
+  border-radius: 10px; color: #8b949e;
+}
+/* 카테고리 중첩 details */
+.sidebar details details summary {
+  padding: 6px 16px 6px 32px;
+  font-size: 11px; font-weight: 500; color: #8b949e;
+}
+.sidebar details details summary:hover { background: #21262d; color: #c9d1d9; }
+.sidebar ol { list-style: none; padding: 0; margin: 0 0 4px; }
+.sidebar ol li a {
+  display: block; padding: 5px 16px 5px 44px;
+  font-size: 12px; color: #8b949e; text-decoration: none;
+  line-height: 1.4; border-left: 2px solid transparent;
+}
+.sidebar ol li a:hover {
+  color: #58a6ff; background: #21262d;
+  border-left-color: #58a6ff;
+}
+
+/* ── 본문 ── */
+.content {
+  flex: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 52px;
+  min-height: 100vh;
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.disclaimer {
+  font-size: 13px; color: #7d6608;
+  background: #fff8c5; border-left: 3px solid #d4a72c;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 24px;
+}
+table { border-collapse: collapse; font-size: 13px; margin-bottom: 28px; }
+th {
+  background: #f0f6fc; padding: 8px 14px;
+  text-align: left; border: 1px solid #d0d7de; font-weight: 600;
+}
+td { padding: 8px 14px; border: 1px solid #d0d7de; }
+hr { border: none; border-top: 1px solid #d0d7de; margin: 28px 0; }
+h2 {
+  font-size: 18px; font-weight: 700;
+  margin-bottom: 16px; padding-bottom: 8px;
+  border-bottom: 2px solid #0969da; color: #0969da;
+}
+.card {
+  background: #fff; border: 1px solid #d0d7de;
+  border-radius: 6px; padding: 16px 20px;
+  margin-bottom: 14px; scroll-margin-top: 20px;
+}
+.card h3 { font-size: 15px; margin-bottom: 6px; font-weight: 600; }
+.card h3 a { color: #0969da; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card .meta { font-size: 12px; color: #656d76; margin-bottom: 8px; }
+.card p { font-size: 14px; line-height: 1.65; color: #444c56; }
+.card .abstract {
+  font-size: 13px; color: #444c56; line-height: 1.6;
+  background: #f6f8fa; border-left: 3px solid #0969da;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+.empty { color: #656d76; font-size: 14px; padding: 12px 0; }
+.footer { margin-top: 36px; font-size: 12px; color: #656d76; }
+.method-note {
+  font-size: 13px; color: #0550ae;
+  background: #ddf4ff; border-left: 3px solid #54aeff;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 16px;
+}
+
+.cat-heading {
+  font-size: 15px; font-weight: 700; margin: 20px 0 10px;
+  color: #0969da; display: flex; align-items: center; gap: 6px;
+}
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="logo">
+    <a href="#top" style="color:inherit;text-decoration:none;">Aero Insight 일일 뉴스 브리핑</a>
+    <span>2026-12-31</span>
+  </div>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>국내 뉴스<span class="cnt">60</span></summary>
+    <details open><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">20</span></summary><ol><li><a href="#news-2">[새해 달라지는 것] K-브랜드 정부인증제도 시행…소상공인 AI 서비스 제...</a></li>
+<li><a href="#news-4">스페이스X, 달-지구 잇는 위성통신 ‘루나링크’ 추진</a></li>
+<li><a href="#news-8">[2027 달라지는 것] 韓서 반도체·전기차 만들어 팔면 세금 깎아준다</a></li>
+<li><a href="#news-9">[신년인터뷰] 공영민 고흥군수 &amp;quot;우주·드론·스마트팜 집중 육성&amp;quot;</a></li>
+<li><a href="#news-10">후티, 사우디 발전소·공항 등 기반 시설 잇따라 공격</a></li>
+<li><a href="#news-11">중국, 1년 새 우주 로켓 99번 쐈다…상업 발사가 3분의 2 이끈 우주 질주</a></li>
+<li><a href="#news-12">후티 &amp;quot;리야드 발전소 등 타격&amp;quot;…사우디 기반시설 잇단 공격</a></li>
+<li><a href="#news-21">사천공항 노후시설 현대화·CIQ 도입 검토, 국가계획 반영</a></li>
+<li><a href="#news-22">국산 탐사로봇, 내년 달 표면 첫 주행 도전…베이조스 우주선에 탑재</a></li>
+<li><a href="#news-23">지구도 모자라 이제 달까지...심상찮은 &#x27;우주 전쟁&#x27; 시나리오 [자막뉴스...</a></li>
+<li><a href="#news-24">[2027 신년사] 농진청장 “로열티 부담 큰 작물, 국산 품종으로 대체할...</a></li>
+<li><a href="#news-25">후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조</a></li>
+<li><a href="#news-26">전남광주 철도망 11조대 확정…반도체부터 우주산업까지 잇는다</a></li>
+<li><a href="#news-27">후티, 사우디 발전소·공항 등 공격… “홍해 항구 떠나라” 경고</a></li>
+<li><a href="#news-28">로켓·위성 넘어 군사 AI까지… 스페이스X, 미 전쟁부와 최대 28억 달러...</a></li>
+<li><a href="#news-29">[조간브리핑] 9조 원짜리 한국형 AI, 그리고 GPU를 못 살 수도 있는 이유</a></li>
+<li><a href="#news-30">‘전국 최다 정족수’ 경상대, 曺 탄핵 규탄...대전, 국립대 모두 결의</a></li>
+<li><a href="#news-31">“북한군 사상자 7000명 넘어 사망·실종 등 2251명”… 쿠르스크에 지금...</a></li>
+<li><a href="#news-32">한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄</a></li>
+<li><a href="#news-33">사천공항, 제7차 공항개발 종합계획 최종 반영</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">20</span></summary><ol><li><a href="#news-0">사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격</a></li>
+<li><a href="#news-3">쿠바 때린 트럼프, 또 이란 공격하나…미 안보 수뇌부 긴급 소집</a></li>
+<li><a href="#news-13">고영향 AI 신뢰성 검·인증 기준 나왔다…위험관리·설명·사람 감독 5대...</a></li>
+<li><a href="#news-14">[새해 달라지는 것들]하사 1호봉 월평균 보수 300만원…예비군훈련비 1...</a></li>
+<li><a href="#news-15">제주해안 덮친 선박사고 기름, 이틀째 총력 방제...&amp;quot;끝이 안보인다&amp;quot;</a></li>
+<li><a href="#news-16">[동북아 정세 브리핑] 中 서해 핵잠수함 기지 구축·대만 상륙작전 역량...</a></li>
+<li><a href="#news-17">이란 국영방송, 솔레이마니 7주기 앞두고 &#x27;트럼프 암살&#x27; AI영상 공개</a></li>
+<li><a href="#news-34">내년 해군·해병대 일반병 공개 전산선발…13세 미만 자녀 돌봄 시 동원...</a></li>
+<li><a href="#news-35">메타드론항공, CES 2027서 보안 비행제어기·240대 통합관제 공개… 미국...</a></li>
+<li><a href="#news-36">[신년인터뷰] 최정호 익산시장 &amp;quot;반도체특화단지·익산역 축으로 경제 대...</a></li>
+<li><a href="#news-37">에코프로 “어떤 환경에서도 이익 내야”… 수직계열화·사업 다변화로...</a></li>
+<li><a href="#news-38">쿠바 수교 주역 &amp;quot;트럼프, 쿠바·이란 압박으로 美 끝없는 수렁에&amp;quot;</a></li>
+<li><a href="#news-39">수단 내전 동부로 확산…호텔 드론공격에 알자지라 기자 숨져</a></li>
+<li><a href="#news-40">한국기술교육대 공동 연구팀, 드론으로 공기질 감시한다</a></li>
+<li><a href="#news-41">&quot;미국에 무릎 꿇지 않겠다&quot;...붕괴 조짐 없는 쿠바에 난감해진 트럼프 ...</a></li>
+<li><a href="#news-42">쿠바 때리고도 협상 난항...트럼프 &#x27;진퇴양난&#x27;</a></li>
+<li><a href="#news-43">쿠바 때리고도 협상 난항...트럼프 &#x27;진퇴양난&#x27;</a></li>
+<li><a href="#news-57">미국방부 “中, 서해에 핵잠 기지 구축...쿠바서 美 정보수집”</a></li>
+<li><a href="#news-58">[지역이 경쟁력이다] 고양특례시, 새해 조직개편…첨단산업·교통혁신·...</a></li>
+<li><a href="#news-59">개미들 버티길 잘했네…&quot;8만원 주식이 11만원 됐다&quot; 환호 [분석+]</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">20</span></summary><ol><li><a href="#news-1">한화에어로스페이스 K9A2 자주포 개발 완료, 2028년 본격 양산 추진</a></li>
+<li><a href="#news-5">한화에어로스페이스, 국내외 계약금액 9417억원 확대…글로벌 생산체계...</a></li>
+<li><a href="#news-6">한화에어로스페이스, K9A2 개발 완료…2028년 본격 양산 추진</a></li>
+<li><a href="#news-7">[영상] &amp;quot;러 S-400 국외반출 완료&amp;quot; 튀르키예 F-35 도입 급물살 타나</a></li>
+<li><a href="#news-18">[기자시각] &#x27;신규 수주 급감&#x27; K-방산, 반등 전략 시급하다</a></li>
+<li><a href="#news-19">&amp;quot;북미회담 내년 하반기 가능성…불발시 北 7차핵실험 감행할 수도&amp;quot;</a></li>
+<li><a href="#news-20">K9A2 자주포, ‘전투용 적합’ 판정 획득…2027년 첫 전력화 추진</a></li>
+<li><a href="#news-44">HS효성, 올해의 자랑스러운 HS효성인상에 베트남법인 이은배 PL 선정</a></li>
+<li><a href="#news-45">K-방산, 수출 잭팟 이후가 더 위험하다</a></li>
+<li><a href="#news-46">미국 투자회사 움직이자 국내 지주사도 주목…한화·HD현대 상승랠리 올...</a></li>
+<li><a href="#news-47">&quot;참호를 파라&quot;…베트남전 참전 김진규 장군, 육사 생도에게 전장 교훈 ...</a></li>
+<li><a href="#news-48">K9A2자주포, 전투용 적합 판정 획득…한화에어로, 2028년 본격 양산</a></li>
+<li><a href="#news-49">사격 완전 자동화한 K9A2, 전투용 적합 판정 &quot;글로벌 자주포 초격차 잇는...</a></li>
+<li><a href="#news-50">쿠바 사태보다 반도체 수출 규제 주목…메모리 수요는 장기전</a></li>
+<li><a href="#news-51">[오동룡의 밀리터리 인사이드] 합참 작전본부장에 첫 해군… 육군 독점...</a></li>
+<li><a href="#news-52">미 전문가 &quot;쿠바 공습 지켜본 김정은…핵 포기 안 할 것&quot;</a></li>
+<li><a href="#news-53">아산정책硏 “北, 내년 4월께 서해 해상국경선 선포 가능성”</a></li>
+<li><a href="#news-54">트럼프·푸틴, &#x27;우크라 3자회담&#x27; 합의…1월 아부다비서 만난다</a></li>
+<li><a href="#news-55">&#x27;실전 검증 통과&#x27; 한화에어로 K9A2…K-자주포 수출 영토 넓힌다</a></li>
+<li><a href="#news-56">[포토타임] 패트리엇 3분의 1 가격에 명중률 96%…세계가 주목한 천궁-Ⅱ</a></li></ol></details>
+  </details>
+  
+</nav>
+
+<main class="content" id="top">
+  <h1>Aero Insight 일일 뉴스 브리핑 — 2026-12-31</h1>
+  <div class="disclaimer">본 보고서는 AI가 자동으로 수집·요약한 내용입니다. 원문을 반드시 확인하세요.</div>
+  
+  <table>
+    <tr><th>수집 출처</th><th>조건</th><th>수집 건수</th></tr>
+    <tr><td>네이버 뉴스 API</td><td>키워드: 항공우주, 방위산업, 우주항공청, 방산 / 최근 1일</td><td>60건</td></tr>
+    <tr><td>Google News RSS</td><td>미국 항공우주·방산 특허 관련 뉴스 / 최근 1일</td><td>0건</td></tr>
+  </table>
+  
+  <h2>국내 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (20건)</h3>
+<div class="card" id="news-2"><h3><a href="https://www.yna.co.kr/view/AKR20261229160800030?input=1195m" target="_blank" rel="noopener">[새해 달라지는 것] K-브랜드 정부인증제도 시행…소상공인 AI 서비스 제...</a></h3><p>정부가 우주발사체 반복발사 일괄 허가 제도를 도입하여 민간 우주 산업의 규제를 완화합니다. 앞으로는 5년 이내 같은 발사장에서 동일한 제원의 우주발사체를 두 차례 이상 쏠 경우 매번 받던 개별 허가 대신 일괄 허가를 받을 수 있게 됩니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-4"><h3><a href="https://www.donga.com/news/Economy/article/all/20261230/135293751/2" target="_blank" rel="noopener">스페이스X, 달-지구 잇는 위성통신 ‘루나링크’ 추진</a></h3><p>미국 스페이스X가 달과 지구를 연결하는 위성통신망 &#x27;루나링크&#x27; 사업을 추진합니다. 이는 미국 항공우주국(NASA)의 유인 달 착륙 및 달 기지 건설 계획에 발맞추어 우주 통신 인프라를 선점하려는 전략입니다. [출처: 동아일보, 2026-12-31]</p></div>
+<div class="card" id="news-8"><h3><a href="https://biz.chosun.com/policy/policy_sub/2026/12/31/6RWXEPJRPZHSRLRG6VXV2SCX24/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">[2027 달라지는 것] 韓서 반도체·전기차 만들어 팔면 세금 깎아준다</a></h3><p>정부가 AI 인프라 확충과 우주 발사체 분야의 규제를 대폭 완화하여 첨단 산업 성장을 지원합니다. 특히 우주 발사체는 일정 조건 충족 시 건별 심사를 면제하여 민간 주도의 우주 개발 속도가 한층 빨라질 것입니다. [출처: 조선일보, 2026-12-31]</p></div>
+<div class="card" id="news-9"><h3><a href="https://www.yna.co.kr/view/AKR20261228119900054?input=1195m" target="_blank" rel="noopener">[신년인터뷰] 공영민 고흥군수 &amp;quot;우주·드론·스마트팜 집중 육성&amp;quot;</a></h3><p>전남 고흥군이 우주발사체 국가산업단지 조성과 제2 우주센터 건립 등을 통해 대한민국 우주항공산업의 중심지로 도약할 계획입니다. 민간 발사장 건설과 발사체 기술사업화센터 조성을 차질 없이 추진하여 미래 성장 동력을 확보한다는 방침입니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-10"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612310626210867" target="_blank" rel="noopener">후티, 사우디 발전소·공항 등 기반 시설 잇따라 공격</a></h3><p>예멘의 후티 반군이 드론과 미확인 발사체를 이용해 사우디아라비아의 정유 시설과 원유 운반선을 잇따라 공격하여 화재가 발생했습니다. 이로 인해 중동 지역의 해상 보안 및 주요 에너지 기반 시설의 안보 위협이 고조되고 있습니다. [출처: YTN, 2026-12-31]</p></div>
+<div class="card" id="news-11"><h3><a href="https://www.g-enews.com/view.php?ud=202612302355548313fda4f5ab74_1" target="_blank" rel="noopener">중국, 1년 새 우주 로켓 99번 쐈다…상업 발사가 3분의 2 이끈 우주 질주</a></h3><p>중국이 1년 동안 우주 로켓을 99회 발사하며 발사 빈도 연 100회 시대에 진입했으며, 이 중 3분의 2를 상업 발사가 주도했습니다. 향후 글로벌 우주 패권은 2027년 예정된 재사용 로켓의 상용 재비행과 대형 발사체 개발 성공 여부에 따라 판가름 날 전망입니다. [출처: g-enews.com, 2026-12-31]</p></div>
+<div class="card" id="news-12"><h3><a href="https://www.yna.co.kr/view/AKR20261231006700099?input=1195m" target="_blank" rel="noopener">후티 &amp;quot;리야드 발전소 등 타격&amp;quot;…사우디 기반시설 잇단 공격</a></h3><p>예멘 반군 후티가 사우디아라비아의 수도 리야드 발전소와 남부 지역의 주요 시설들을 무인 발사체로 타격했다고 주장했습니다. 영국해사무역기구(UKMTO)도 자잔 정유시설의 유조선 피격 사실을 확인했으나 다행히 인명 피해는 없는 것으로 알려졌습니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-21"><h3><a href="http://www.breaknews.com/1265824" target="_blank" rel="noopener">사천공항 노후시설 현대화·CIQ 도입 검토, 국가계획 반영</a></h3><p>최근 우주항공청 개청 등으로 항공 수요가 증가한 사천공항의 노후 시설 현대화와 CIQ(세관·출입국·검역) 시설 도입이 국가계획에 검토됩니다. 이를 통해 우주항공 분야의 해외 전문 인력과 기업들의 이동 편의가 크게 향상될 것으로 기대됩니다. [출처: breaknews.com, 2026-12-31]</p></div>
+<div class="card" id="news-22"><h3><a href="https://www.mk.co.kr/article/12246797" target="_blank" rel="noopener">국산 탐사로봇, 내년 달 표면 첫 주행 도전…베이조스 우주선에 탑재</a></h3><p>국내 기술로 개발된 탐사로봇(로버)이 민간 우주기업 블루오리진의 우주선에 실려 내년 달 표면 첫 주행에 도전합니다. 그동안 누리호 발사를 통해 우주 환경 검증을 마친 핵심 컴퓨터와 구동제어장치 등이 실제 달 탐사에서 성능을 발휘하게 됩니다. [출처: 매일경제, 2026-12-31]</p></div>
+<div class="card" id="news-23"><h3><a href="https://www.ytn.co.kr/_ln/0134_202612311059512845" target="_blank" rel="noopener">지구도 모자라 이제 달까지...심상찮은 &#x27;우주 전쟁&#x27; 시나리오 [자막뉴스...</a></h3><p>우주 공간이 새로운 군사적 격전지로 부상하며 인공위성 운용을 방해하는 안티위성 시스템 등의 개발 경쟁이 치열해지고 있습니다. 이는 우주 자산이 현대 군사력의 우위를 좌우하는 핵심 요소로 자리 잡았음을 보여줍니다. [출처: YTN, 2026-12-31]</p></div>
+<div class="card" id="news-24"><h3><a href="https://biz.chosun.com/policy/policy_sub/2026/12/31/O4FRECTKORGKBHLYUA66QMYP2I/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">[2027 신년사] 농진청장 “로열티 부담 큰 작물, 국산 품종으로 대체할...</a></h3><p>농촌진흥청은 인공지능(AI)과 첨단 기술을 활용해 농업 경쟁력을 강화하고 농림위성에서 수집한 51종의 관측 정보를 단계적으로 제공할 계획입니다. 이를 통해 작물 생육 및 재배 면적 정보를 효율적으로 모니터링하여 스마트 농업을 실현하고자 합니다. [출처: 조선일보, 2026-12-31]</p></div>
+<div class="card" id="news-25"><h3><a href="https://www.news1.kr/world/middleeast-africa/6404193" target="_blank" rel="noopener">후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조</a></h3><p>예멘 반군 후티가 사우디아라비아의 정유시설과 공항 등을 동시다발적으로 공격하여 홍해 인근의 지정학적 긴장이 고조되고 있습니다. 정체불명의 발사체에 유조선이 타격을 입었으나 다행히 인명 피해는 없는 것으로 보고되었습니다. [출처: 뉴스1, 2026-12-31]</p></div>
+<div class="card" id="news-26"><h3><a href="https://www.mt.co.kr/policy/2026/12/31/2026123020385179256" target="_blank" rel="noopener">전남광주 철도망 11조대 확정…반도체부터 우주산업까지 잇는다</a></h3><p>나로우주센터와 우주발사체 국가산단이 위치한 고흥을 포함한 전남·광주 지역의 대규모 철도망 구축 계획이 확정되었습니다. 이번 교통망 확충은 우주산업 관련 전문 인력과 기업들의 유입을 촉진하는 발판이 될 것입니다. [출처: 머니투데이, 2026-12-31]</p></div>
+<div class="card" id="news-27"><h3><a href="https://www.kmib.co.kr/article/20261231500031" target="_blank" rel="noopener">후티, 사우디 발전소·공항 등 공격… “홍해 항구 떠나라” 경고</a></h3><p>예멘 반군 후티가 사우디 발전소와 공항을 공격한 데 이어 홍해 인근 사우디 항구를 군사 작전 지역으로 규정하며 경고를 발령했습니다. 영국해사무역기구(UKMTO)는 자잔 정유시설 내 유조선 피격 사실을 확인하며 해상 안전에 주의를 당부했습니다. [출처: 국민일보, 2026-12-31]</p></div>
+<div class="card" id="news-28"><h3><a href="https://www.news2day.co.kr/article/20261231500084" target="_blank" rel="noopener">로켓·위성 넘어 군사 AI까지… 스페이스X, 미 전쟁부와 최대 28억 달러...</a></h3><p>스페이스X가 로켓과 위성통신 사업을 넘어 미국 전쟁부(국방부)와 최대 28억 달러 규모의 서비스형 소프트웨어(SaaS) 계약을 체결했습니다. 이번 계약은 AI 연산 인프라를 활용한 군사 인공지능(AI) 분야로 사업 영역을 확장하는 중요한 계기가 됩니다. [출처: news2day.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-29"><h3><a href="http://www.hellodd.com/news/articleView.html?idxno=114411" target="_blank" rel="noopener">[조간브리핑] 9조 원짜리 한국형 AI, 그리고 GPU를 못 살 수도 있는 이유</a></h3><p>NASA의 아르테미스 3호 유인 달 탐사 임무를 앞두고 SLS 로켓의 연료주입 시험과 랑데부·도킹 검증 절차가 본격화되고 있습니다. 이번 임무는 우주비행사들을 지구 저궤도로 보내 상업용 달 착륙선과 도킹하는 기술을 시험하는 핵심 단계입니다. [출처: hellodd.com, 2026-12-31]</p></div>
+<div class="card" id="news-30"><h3><a href="https://www.joongang.co.kr/article/25492351" target="_blank" rel="noopener">‘전국 최다 정족수’ 경상대, 曺 탄핵 규탄...대전, 국립대 모두 결의</a></h3><p>경상국립대학교 항공우주공학부 학생들이 로켓 비행 궤도 제어의 원리를 인용하며 민주주의의 견제와 참여의 중요성을 강조하는 시국 발언에 동참했습니다. 대학가에서 시국선언과 탄핵 규탄 목소리가 이어지는 가운데 관련 학과 학생들의 참여가 주목받고 있습니다. [출처: 중앙일보, 2026-12-31]</p></div>
+<div class="card" id="news-31"><h3><a href="https://www.seoul.co.kr/news/international/europe/2026/12/31/20261231500008?wlog_tag3=naver" target="_blank" rel="noopener">“북한군 사상자 7000명 넘어 사망·실종 등 2251명”… 쿠르스크에 지금...</a></h3><p>북한이 러시아에 지원한 무기 체계에는 170㎜ 곡산 자주포와 240㎜ 방사포(다연장로켓)를 비롯해 KN-23 및 KN-24 단거리 탄도미사일 등이 포함된 것으로 파악되었습니다. 이러한 방산 물자 지원은 전장 상황에 직접적인 영향을 미치고 있습니다. [출처: 서울신문, 2026-12-31]</p></div>
+<div class="card" id="news-32"><h3><a href="https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener">한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄</a></h3><p>경상국립대 항공우주공학부 학생이 집회 단상에 올라 로켓이 안정적인 궤도에 오르기 위해 끊임없는 제어가 필요한 것처럼 민주주의에도 지속적인 견제가 필요하다고 역설했습니다. 영하의 추위 속에서도 대학 구성원들의 자발적인 시국 집회 참여가 이어졌습니다. [출처: 조선일보, 2026-12-31]</p></div>
+<div class="card" id="news-33"><h3><a href="https://www.newsfreezone.co.kr/news/articleView.html?idxno=726747" target="_blank" rel="noopener">사천공항, 제7차 공항개발 종합계획 최종 반영</a></h3><p>우주항공청 개청과 신규 항공사 취항 등으로 항공 수요와 산업적 중요성이 커진 사천공항이 제7차 공항개발 종합계획에 최종 반영되었습니다. 이에 따라 노후 여객터미널 리모델링 및 확장 등 공항시설 현대화 사업이 본격적으로 추진될 전망입니다. [출처: newsfreezone.co.kr, 2026-12-31]</p></div>
+<h3 class="cat-heading">✈ 항공 (20건)</h3>
+<div class="card" id="news-0"><h3><a href="https://www.newsis.com/view/NISX20261231_0003930897" target="_blank" rel="noopener">사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격</a></h3><p>사우디아라비아 주도 연합군이 수도 리야드의 타워 빌딩을 겨냥해 발사된 예멘 후티 반군의 무인기(드론)를 성공적으로 요격했습니다. 이번 조치로 주요 도심 시설에 대한 공중 위협을 사전에 차단했습니다. [출처: 뉴시스, 2026-12-31]</p></div>
+<div class="card" id="news-3"><h3><a href="https://www.joongang.co.kr/article/25492392" target="_blank" rel="noopener">쿠바 때린 트럼프, 또 이란 공격하나…미 안보 수뇌부 긴급 소집</a></h3><p>미군이 호르무즈 해협에서 이란의 해상 무인기(드론)를 격파한 가운데, 이란군이 강력한 보복을 경고하며 긴장이 고조되고 있습니다. 이에 미국 안보 수뇌부가 긴급 소집되어 중동 지역의 안보 상황을 점검하고 대응책을 논의하고 있습니다. [출처: 중앙일보, 2026-12-31]</p></div>
+<div class="card" id="news-13"><h3><a href="https://www.gokorea.kr/news/articleView.html?idxno=891017" target="_blank" rel="noopener">고영향 AI 신뢰성 검·인증 기준 나왔다…위험관리·설명·사람 감독 5대...</a></h3><p>해상 수색 레이다, 기상관측 위성, 도심항공교통(K-UAM) 등에 활용되는 고영향 인공지능(AI)의 신뢰성 검증 및 인증 기준이 마련되었습니다. 이번 기준은 위험 관리, 설명 가능성, 사람의 감독 등 5대 요소를 중심으로 AI 시스템의 안전성을 확보하는 데 중점을 둡니다. [출처: gokorea.kr, 2026-12-30]</p></div>
+<div class="card" id="news-14"><h3><a href="https://www.newsis.com/view/NISX20261231_0003931099" target="_blank" rel="noopener">[새해 달라지는 것들]하사 1호봉 월평균 보수 300만원…예비군훈련비 1...</a></h3><p>내년부터 하사 보수가 인상되고 상비예비군 규모가 확대되며 드론 전문 직위가 신설되는 등 국방 인력 운영 체계가 개편됩니다. 또한 예비군 동원훈련 참가비가 전년 대비 37% 증액되는 등 군 장병과 예비군의 복지가 대폭 개선됩니다. [출처: 뉴시스, 2026-12-31]</p></div>
+<div class="card" id="news-15"><h3><a href="https://www.headlinejeju.co.kr/news/articleView.html?idxno=604704" target="_blank" rel="noopener">제주해안 덮친 선박사고 기름, 이틀째 총력 방제...&amp;quot;끝이 안보인다&amp;quot;</a></h3><p>제주 해안에서 발생한 선박 사고로 유출된 기름을 제거하기 위해 해경 함정과 관공선뿐만 아니라 17대의 드론이 투입되어 총력 방제 작업이 펼쳐지고 있습니다. 이틀째 대대적인 작업에도 불구하고 광범위한 해양 오염 확산 우려가 지속되고 있습니다. [출처: headlinejeju.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-16"><h3><a href="http://kor.theasian.asia/archives/428207" target="_blank" rel="noopener">[동북아 정세 브리핑] 中 서해 핵잠수함 기지 구축·대만 상륙작전 역량...</a></h3><p>중국이 반간첩법을 구체화하여 데이터, 인공지능(AI), 무인기(드론) 등을 활용한 국가안보 위협 행위에 대한 통제를 대폭 강화했습니다. 이는 중국 내에서 활동하는 외국 기업과 연구자들에게 더욱 엄격한 보안 책임을 요구하고 있습니다. [출처: kor.theasian.asia, 2026-12-31]</p></div>
+<div class="card" id="news-17"><h3><a href="https://www.news1.kr/world/usa-canada/6403849" target="_blank" rel="noopener">이란 국영방송, 솔레이마니 7주기 앞두고 &#x27;트럼프 암살&#x27; AI영상 공개</a></h3><p>이란 국영방송이 미군의 드론(무인기) 공습으로 사망한 가셈 솔레이마니 전 이슬람혁명수비대 사령관의 7주기를 앞두고 트럼프 전 대통령을 겨냥한 인공지능(AI) 합성 암살 영상을 공개했습니다. 이는 과거 미군의 드론 공습에 대한 보복 의지를 시각적으로 과시하려는 의도로 분석됩니다. [출처: 뉴스1, 2026-12-31]</p></div>
+<div class="card" id="news-34"><h3><a href="https://www.gosiweek.com/article/1065581563833455" target="_blank" rel="noopener">내년 해군·해병대 일반병 공개 전산선발…13세 미만 자녀 돌봄 시 동원...</a></h3><p>해외 거주 병역의무자가 현역병 입영 등을 위해 국내로 입국할 경우 편도 항공운임을 지원하는 등의 병역 제도 개선 방안이 시행됩니다. 병역 이행 과정에서의 편의를 높이고 민원 서류를 간소화하는 다양한 지원책이 포함되었습니다. [출처: gosiweek.com, 2026-12-31]</p></div>
+<div class="card" id="news-35"><h3><a href="https://kr.aving.net/news/articleView.html?idxno=1818524" target="_blank" rel="noopener">메타드론항공, CES 2027서 보안 비행제어기·240대 통합관제 공개… 미국...</a></h3><p>메타드론항공이 세계 최대 가전·IT 박람회인 CES 2027에서 고도화된 보안 비행제어기와 대규모 드론 통합관제 시스템을 공개할 예정입니다. 국내 유망 드론·도심항공교통(UAM) 기업으로서 미국 시장 진출과 글로벌 바이어 발굴에 박차를 가하고 있습니다. [출처: kr.aving.net, 2026-12-31]</p></div>
+<div class="card" id="news-36"><h3><a href="https://www.yna.co.kr/view/AKR20261228044100055?input=1195m" target="_blank" rel="noopener">[신년인터뷰] 최정호 익산시장 &amp;quot;반도체특화단지·익산역 축으로 경제 대...</a></h3><p>익산시는 익산역 광역복합환승센터 건립을 추진하며 미래 교통수단인 도심항공교통(UAM)과의 연계 기반을 마련할 계획입니다. 이를 통해 지역 교통 허브를 강화하고 원도심 활성화를 도모한다는 방침입니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-37"><h3><a href="https://biz.chosun.com/industry/company/2026/12/30/3LXAGSASNZBTLIHN5TMFKB7TIE/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">에코프로 “어떤 환경에서도 이익 내야”… 수직계열화·사업 다변화로...</a></h3><p>에코프로그룹은 고성능 삼원계 양극재의 적용 분야를 전기차를 넘어 도심항공교통(UAM) 및 휴머노이드 로봇 등으로 적극 확대할 방침입니다. AI 자율제조 등 첨단 기술을 도입해 대외 환경 변화에 대응하고 수익 구조를 다변화할 계획입니다. [출처: 조선일보, 2026-12-30]</p></div>
+<div class="card" id="news-38"><h3><a href="https://www.news1.kr/world/usa-canada/6404290" target="_blank" rel="noopener">쿠바 수교 주역 &amp;quot;트럼프, 쿠바·이란 압박으로 美 끝없는 수렁에&amp;quot;</a></h3><p>미국의 대외 정책과 관련해 군사적 행동의 근거를 엄밀히 조사해야 한다는 비판의 목소리가 제기되었습니다. 특히 국가 안보 위협의 원인으로 무분별한 군사적 개입 등을 지적하는 의견이 주목받고 있습니다. [출처: 뉴스1, 2026-12-31]</p></div>
+<div class="card" id="news-39"><h3><a href="https://www.yna.co.kr/view/AKR20261231079100009?input=1195m" target="_blank" rel="noopener">수단 내전 동부로 확산…호텔 드론공격에 알자지라 기자 숨져</a></h3><p>수단 내전이 동부 지역으로 확산되는 가운데 호텔을 겨냥한 드론 공습으로 언론사 기자가 사망하는 안타까운 사고가 발생했습니다. 무인 항공기를 활용한 공격이 민간 시설과 언론인에게까지 피해를 입히며 안보 불안이 고조되고 있습니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-40"><h3><a href="https://www.joongang.co.kr/article/25492399" target="_blank" rel="noopener">한국기술교육대 공동 연구팀, 드론으로 공기질 감시한다</a></h3><p>한국기술교육대학교 연구팀이 저전력 블루투스 기술을 적용한 센서 모듈과 드론을 연계하여 공기질을 효율적으로 감시할 수 있는 시스템을 개발했습니다. 이 기술은 드론을 활용해 대기 오염 상태를 정밀하고 신속하게 측정할 수 있는 기반을 마련합니다. [출처: 중앙일보, 2026-12-31]</p></div>
+<div class="card" id="news-41"><h3><a href="https://www.ytn.co.kr/_ln/0134_202612310850586359" target="_blank" rel="noopener">&quot;미국에 무릎 꿇지 않겠다&quot;...붕괴 조짐 없는 쿠바에 난감해진 트럼프 ...</a></h3><p>도널드 트럼프 미국 대통령이 쿠바 정권이 공격용 무인기(드론)와 미사일, 폭발물 탑재 잠수정 등을 무기화하고 있다고 지적하며 무기 출처에 대한 조사를 진행 중이라고 밝혔습니다. 쿠바의 지속적인 군사적 위협과 협상 난항으로 인해 미국 행정부가 외교·안보적 진퇴양난에 빠졌습니다. [출처: YTN, 2026-12-31]</p></div>
+<div class="card" id="news-42"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612310755434482" target="_blank" rel="noopener">쿠바 때리고도 협상 난항...트럼프 &#x27;진퇴양난&#x27;</a></h3><p>미국 트럼프 대통령은 쿠바 정권이 무인기와 미사일 등을 무기화한 정황을 포착하고 무기의 유입 경위를 조사하고 있습니다. 쿠바에 대한 압박에도 불구하고 협상이 난항을 겪으면서 대외 안보 전략에 부담이 가중되고 있습니다. [출처: YTN, 2026-12-31]</p></div>
+<div class="card" id="news-43"><h3><a href="https://www.ytn.co.kr/_ln/0104_202612310706458240" target="_blank" rel="noopener">쿠바 때리고도 협상 난항...트럼프 &#x27;진퇴양난&#x27;</a></h3><p>미국 대통령이 쿠바의 공격용 무인기 및 미사일 무기화 실태를 지적하며 배후 조사를 시사했습니다. 쿠바를 향한 고강도 압박에도 불구하고 뚜렷한 협상 성과가 나타나지 않아 미국의 전략적 고민이 깊어지고 있습니다. [출처: YTN, 2026-12-31]</p></div>
+<div class="card" id="news-57"><h3><a href="https://www.sedaily.com/article/20133064?ref=naver" target="_blank" rel="noopener">미국방부 “中, 서해에 핵잠 기지 구축...쿠바서 美 정보수집”</a></h3><p>미 국방부는 2026년 중국 군사력 평가 보고서를 통해 중국 인민해방군이 서해에 전략핵잠수함(SSBN) 기지를 구축하고 쿠바에서 대미 정보 수집 활동을 벌이고 있다고 밝혔다. 이는 중국이 항모 건조와 함께 해상작전 역량을 대폭 강화하여 미국에 대응하고 있음을 보여준다. [출처: 서울경제, 2026-12-31]</p></div>
+<div class="card" id="news-58"><h3><a href="https://www.joongangenews.com/news/articleView.html?idxno=574409" target="_blank" rel="noopener">[지역이 경쟁력이다] 고양특례시, 새해 조직개편…첨단산업·교통혁신·...</a></h3><p>고양특례시는 첨단산업 육성과 광역교통망 확충을 위해 내년 1월 조직개편을 단행하고 주요 정책 추진에 박차를 가한다. 특히 킨텍스를 중심으로 한 도심항공교통(UAM) 수직이착륙장(버티포트) 조성을 포함한 미래 교통 혁신에 속도를 낼 계획이다. [출처: joongangenews.com, 2026-12-31]</p></div>
+<div class="card" id="news-59"><h3><a href="https://www.hankyung.com/article/2026123015636" target="_blank" rel="noopener">개미들 버티길 잘했네…&quot;8만원 주식이 11만원 됐다&quot; 환호 [분석+]</a></h3><p>삼원계 양극재 제조기업이 휴머노이드 로봇과 도심항공교통(UAM) 등 미래 첨단 산업으로 공급망 다변화를 추진하고 있다. 인공지능(AI) 데이터센터 확산에 따른 에너지저장장치(ESS) 시장 수요 증가에 맞춰 리튬인산철(LFP) 배터리용 소재 등도 적극 공략할 방침이다. [출처: 한국경제, 2026-12-30]</p></div>
+<h3 class="cat-heading">🛡 방산 (20건)</h3>
+<div class="card" id="news-1"><h3><a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=455668" target="_blank" rel="noopener">한화에어로스페이스 K9A2 자주포 개발 완료, 2028년 본격 양산 추진</a></h3><p>한화에어로스페이스가 성능이 향상된 K9A2 자주포(대포에 자체 엔진을 달아 이동하는 무기 체계) 개발을 완료하고 2028년부터 본격적인 양산에 돌입합니다. 자동화 포탑 시스템을 적용해 전투 효율성을 극대화하며 글로벌 방산 시장 공략을 가속화하고 있습니다. [출처: 비즈니스포스트, 2026-12-31]</p></div>
+<div class="card" id="news-5"><h3><a href="https://www.upkoreanews.kr/news/articleView.html?idxno=101969" target="_blank" rel="noopener">한화에어로스페이스, 국내외 계약금액 9417억원 확대…글로벌 생산체계...</a></h3><p>한화에어로스페이스가 노르웨이 국방물자청과 K9 자주포 포탑 시뮬레이터(모의 훈련 장비) 공급계약을 체결하는 등 글로벌 방산 계약을 확대하고 있습니다. 이를 통해 전 세계 12개국 이상에서 운용 중인 K9 자주포의 입지를 더욱 공고히 하고 있습니다. [출처: upkoreanews.kr, 2026-12-31]</p></div>
+<div class="card" id="news-6"><h3><a href="https://www.koreaittimes.com/news/articleView.html?idxno=160713" target="_blank" rel="noopener">한화에어로스페이스, K9A2 개발 완료…2028년 본격 양산 추진</a></h3><p>한화에어로스페이스가 성능 개량된 K9A2 자주포의 개발을 성공적으로 마치고 2028년 양산을 추진합니다. 기존 도입국들의 성능 개량 수요와 맞물려 글로벌 방산 시장에서의 추가 수출 확대가 기대됩니다. [출처: koreaittimes.com, 2026-12-31]</p></div>
+<div class="card" id="news-7"><h3><a href="https://www.yna.co.kr/view/AKR20261231074700704?input=1195m" target="_blank" rel="noopener">[영상] &amp;quot;러 S-400 국외반출 완료&amp;quot; 튀르키예 F-35 도입 급물살 타나</a></h3><p>튀르키예가 러시아로부터 도입했던 S-400 방공미사일(적의 항공기나 미사일을 요격하는 무기 체계) 시스템을 국외로 반출했다고 밝혔습니다. 이로 인해 과거 도입이 무산되었던 미국산 스텔스 전투기 F-35의 재도급 협상이 급물살을 탈 것으로 전망됩니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-18"><h3><a href="http://www.newswatch.kr/news/articleView.html?idxno=82533" target="_blank" rel="noopener">[기자시각] &#x27;신규 수주 급감&#x27; K-방산, 반등 전략 시급하다</a></h3><p>그동안 가성비를 앞세워 글로벌 방산 시장을 확대해 온 K-방산이 최근 신규 수주 급감이라는 도전에 직면해 새로운 반등 전략이 요구되고 있습니다. 단순 수출을 넘어 상대국의 방위산업 육성을 위한 기술 이전, 현지 생산설비 구축, 차세대 무기 체계 공동 연구 등으로 패러다임을 전환해야 할 때입니다. [출처: newswatch.kr, 2026-12-31]</p></div>
+<div class="card" id="news-19"><h3><a href="https://www.yna.co.kr/view/AKR20261231071400504?input=1195m" target="_blank" rel="noopener">&amp;quot;북미회담 내년 하반기 가능성…불발시 北 7차핵실험 감행할 수도&amp;quot;</a></h3><p>전문 연구원에 따르면 북한은 상반기 동안 한국과 일본을 겨냥한 핵·미사일 무력시위에 집중할 것으로 예상됩니다. 특히 북미 회담이 불발되거나 미국을 자극할 필요가 없다고 판단할 경우, 신형 대륙간탄도미사일(ICBM) 정상 발사나 7차 핵실험 등의 고강도 도발을 감행할 가능성이 제기됩니다. [출처: 연합뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-20"><h3><a href="https://www.news2day.co.kr/article/20261231500156" target="_blank" rel="noopener">K9A2 자주포, ‘전투용 적합’ 판정 획득…2027년 첫 전력화 추진</a></h3><p>국산 명품 무기인 K9A2 자주포가 군이 요구하는 성능과 작전 운용 기준을 충족해 &#x27;전투용 적합&#x27; 판정을 받았습니다. 체계개발을 성공적으로 마무리한 K9A2는 후속 절차를 거쳐 2027년부터 본격적인 군 전력화에 돌입할 예정입니다. [출처: news2day.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-44"><h3><a href="https://www.cnbnews.com/news/articleView.html?idxno=1030948" target="_blank" rel="noopener">HS효성, 올해의 자랑스러운 HS효성인상에 베트남법인 이은배 PL 선정</a></h3><p>자동차, 항공우주, 방위산업 등에 필수적인 고성능 소재를 공급하는 HS효성이 베트남 법인의 사업 확대에 기여한 이은배 PL을 올해의 수상자로 선정했습니다. 이번 수상은 회사의 글로벌 공급망 강화와 첨단 소재 산업 성장의 중요성을 보여줍니다. [출처: cnbnews.com, 2026-12-31]</p></div>
+<div class="card" id="news-45"><h3><a href="http://www.4th.kr/news/articleView.html?idxno=2125293" target="_blank" rel="noopener">K-방산, 수출 잭팟 이후가 더 위험하다</a></h3><p>글로벌 군비 증강 수요에 힘입어 K-방산이 대규모 수출 성과를 거두었으나, 향후 지속 가능한 성장을 위해서는 리스크 관리와 경쟁력 유지 방안이 필요하다는 지적이 나옵니다. 단기적인 수출 호조를 넘어 장기적인 방위산업 생태계의 건전성 확보가 과제로 대두되고 있습니다. [출처: 4th.kr, 2026-12-31]</p></div>
+<div class="card" id="news-46"><h3><a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=519571" target="_blank" rel="noopener">미국 투자회사 움직이자 국내 지주사도 주목…한화·HD현대 상승랠리 올...</a></h3><p>방위산업과 인공지능 등 미래 성장 산업을 중심으로 한 투자 확대가 국내 주요 지주사들의 주가 상승을 견인하고 있습니다. 특히 방산 부문을 포함한 핵심 사업의 성장성이 부각되면서 시장의 긍정적인 평가가 이어지고 있습니다. [출처: pinpointnews.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-47"><h3><a href="https://monthly.chosun.com/news/articleView.html?idxno=72440" target="_blank" rel="noopener">&quot;참호를 파라&quot;…베트남전 참전 김진규 장군, 육사 생도에게 전장 교훈 ...</a></h3><p>베트남전에 참전했던 예비역 장성이 육군사관학교 생도들을 대상으로 실전 경험과 안보 교훈을 강연했습니다. 군의 핵심 간부가 될 생도들에게 실전적인 방위 태세와 리더십의 중요성을 전달하는 계기가 되었습니다. [출처: 조선일보, 2026-12-31]</p></div>
+<div class="card" id="news-48"><h3><a href="https://www.ddaily.co.kr/page/view/2026123109380089326" target="_blank" rel="noopener">K9A2자주포, 전투용 적합 판정 획득…한화에어로, 2028년 본격 양산</a></h3><p>한화에어로스페이스의 K9A2 자주포가 군으로부터 전투용 적합 판정을 받아 2028년부터 본격적인 양산에 돌입합니다. 이번 판정은 사격 완전 자동화 등 첨단 화력체계의 성능을 군이 직접 검증한 결과로, 글로벌 방산 시장에서의 경쟁력을 한층 높일 것으로 기대됩니다. [출처: ddaily.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-49"><h3><a href="https://www.fnnews.com/news/202612311121599162" target="_blank" rel="noopener">사격 완전 자동화한 K9A2, 전투용 적합 판정 &quot;글로벌 자주포 초격차 잇는...</a></h3><p>사격 통제와 장전 시스템을 완전히 자동화한 K9A2 자주포가 전투용 적합 판정을 획득하며 초격차 기술력을 입증했습니다. 정부와 기업은 이를 바탕으로 글로벌 자주포 시장에서의 지위를 공고히 하고 방산 4대 강국 진입을 가속화할 방침입니다. [출처: 파이낸셜뉴스, 2026-12-31]</p></div>
+<div class="card" id="news-50"><h3><a href="https://www.tokenpost.kr/news/cryptocurrency/462784" target="_blank" rel="noopener">쿠바 사태보다 반도체 수출 규제 주목…메모리 수요는 장기전</a></h3><p>시장은 쿠바 관련 지정학적 리스크보다 반도체 수출 규제와 메모리 반도체 수요의 장기전에 더 주목하고 있다. 방산 대기업 주가는 일시적으로 소폭 상승했으나 곧 상승분을 반납하며 제한적인 반응을 보였다. [출처: tokenpost.kr, 2026-12-31]</p></div>
+<div class="card" id="news-51"><h3><a href="https://www.newspim.com/news/view/20261231000396" target="_blank" rel="noopener">[오동룡의 밀리터리 인사이드] 합참 작전본부장에 첫 해군… 육군 독점...</a></h3><p>정부가 단행한 장성급 인사에서 육군이 독점해왔던 합동참모본부 작전본부장에 창군 이래 최초로 해군 출신이 임명되었다. 이는 육군 중심의 군 지휘 체계에 변화를 주어 합동 작전의 균형을 도모하려는 조치로 풀이된다. [출처: 뉴스핌, 2026-12-31]</p></div>
+<div class="card" id="news-52"><h3><a href="https://www.news1.kr/nk/politics-diplomacy/6404320" target="_blank" rel="noopener">미 전문가 &quot;쿠바 공습 지켜본 김정은…핵 포기 안 할 것&quot;</a></h3><p>미국 전문가들은 북한이 최근 대륙간탄도미사일(ICBM) 추가 배치를 언급한 것과 관련해 핵무기를 포기하지 않겠다는 의지를 재확인한 것으로 분석했다. 쿠바 사태 등의 국제 정세 속에서도 북한은 자신들의 군사 역량 강화를 지속할 것으로 전망된다. [출처: 뉴스1, 2026-12-31]</p></div>
+<div class="card" id="news-53"><h3><a href="https://www.mk.co.kr/article/12246811" target="_blank" rel="noopener">아산정책硏 “北, 내년 4월께 서해 해상국경선 선포 가능성”</a></h3><p>아산정책연구원은 북한이 내년 상반기 한국과 일본을 겨냥해 핵·미사일 무력시위를 집중하고 서해 해상국경선을 선포할 가능성이 있다고 분석했다. 특히 신형 대륙간탄도미사일(ICBM)의 정상 각도 발사 등을 통해 대미 위협을 고조시킬 것으로 예상된다. [출처: 매일경제, 2026-12-31]</p></div>
+<div class="card" id="news-54"><h3><a href="https://www.mt.co.kr/world/2026/12/31/2026123110513969794" target="_blank" rel="noopener">트럼프·푸틴, &#x27;우크라 3자회담&#x27; 합의…1월 아부다비서 만난다</a></h3><p>러시아가 우크라이나를 향해 대규모 미사일과 드론 공격을 감행한 가운데, 트럼프와 푸틴이 우크라이나 문제를 다룰 3자 회담에 합의하고 내년 1월 아부다비에서 회동하기로 했다. 이번 만남이 장기화된 전쟁의 평화적 해결을 위한 전기가 될지 주목된다. [출처: 머니투데이, 2026-12-31]</p></div>
+<div class="card" id="news-55"><h3><a href="http://www.newsprime.co.kr/news/article.html?no=761419" target="_blank" rel="noopener">&#x27;실전 검증 통과&#x27; 한화에어로 K9A2…K-자주포 수출 영토 넓힌다</a></h3><p>실전 검증을 마친 한화에어로스페이스의 K9A2 자주포가 뛰어난 성능을 바탕으로 세계 시장에서 K-방산의 영토를 넓히고 있다. 안정적인 군 운용 실적을 바탕으로 기존 K9 도입국뿐만 아니라 신규 도입 검토국들로의 수출도 가속화될 전망이다. [출처: newsprime.co.kr, 2026-12-31]</p></div>
+<div class="card" id="news-56"><h3><a href="https://www.joongang.co.kr/article/25492375" target="_blank" rel="noopener">[포토타임] 패트리엇 3분의 1 가격에 명중률 96%…세계가 주목한 천궁-Ⅱ</a></h3><p>국내 기술로 독자 개발된 중거리 지대공 유도무기체계 &#x27;천궁-Ⅱ&#x27;가 뛰어난 가성비와 96%에 달하는 높은 명중률로 세계적인 주목을 받고 있다. 이는 적의 미사일 위협에 대응하는 한국형 미사일방어체계(KAMD)의 핵심 방어 전력으로 360도 전방위 대응이 가능하다. [출처: 중앙일보, 2026-12-31]</p></div>
+  
+
+  <hr>
+  <div class="footer">생성 시각: 2026-12-31 03:13 KST</div>
+</main>
+
+</body>
+</html>
