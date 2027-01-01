@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero Insight 일일 뉴스 브리핑 — 2027-01-01</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f6f8fa; color: #24292f;
+  display: flex; align-items: flex-start;
+}
+
+/* ── 사이드바 ── */
+.sidebar {
+  position: sticky; top: 0;
+  width: 320px; min-width: 320px; flex-shrink: 0;
+  height: 100vh;
+  background: #161b22; color: #c9d1d9;
+  overflow-y: auto; padding: 20px 0;
+  border-right: 1px solid #30363d;
+}
+.sidebar .logo {
+  padding: 0 16px 14px;
+  font-size: 14px; font-weight: 700; color: #58a6ff;
+  border-bottom: 1px solid #30363d; margin-bottom: 8px;
+}
+.sidebar .logo span {
+  color: #8b949e; font-weight: 400;
+  font-size: 11px; display: block; margin-top: 3px;
+}
+.sidebar details { margin: 2px 0; }
+.sidebar summary {
+  padding: 8px 16px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: #c9d1d9;
+  list-style: none; display: flex; align-items: center; gap: 8px;
+  user-select: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary:hover { background: #21262d; }
+.sidebar summary .arrow {
+  font-size: 9px; display: inline-block;
+  transition: transform 0.15s;
+}
+.sidebar details[open] summary .arrow { transform: rotate(90deg); }
+.sidebar summary .cnt {
+  margin-left: auto; background: #21262d;
+  font-size: 10px; padding: 1px 7px;
+  border-radius: 10px; color: #8b949e;
+}
+/* 카테고리 중첩 details */
+.sidebar details details summary {
+  padding: 6px 16px 6px 32px;
+  font-size: 11px; font-weight: 500; color: #8b949e;
+}
+.sidebar details details summary:hover { background: #21262d; color: #c9d1d9; }
+.sidebar ol { list-style: none; padding: 0; margin: 0 0 4px; }
+.sidebar ol li a {
+  display: block; padding: 5px 16px 5px 44px;
+  font-size: 12px; color: #8b949e; text-decoration: none;
+  line-height: 1.4; border-left: 2px solid transparent;
+}
+.sidebar ol li a:hover {
+  color: #58a6ff; background: #21262d;
+  border-left-color: #58a6ff;
+}
+
+/* ── 본문 ── */
+.content {
+  flex: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 52px;
+  min-height: 100vh;
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.disclaimer {
+  font-size: 13px; color: #7d6608;
+  background: #fff8c5; border-left: 3px solid #d4a72c;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 24px;
+}
+table { border-collapse: collapse; font-size: 13px; margin-bottom: 28px; }
+th {
+  background: #f0f6fc; padding: 8px 14px;
+  text-align: left; border: 1px solid #d0d7de; font-weight: 600;
+}
+td { padding: 8px 14px; border: 1px solid #d0d7de; }
+hr { border: none; border-top: 1px solid #d0d7de; margin: 28px 0; }
+h2 {
+  font-size: 18px; font-weight: 700;
+  margin-bottom: 16px; padding-bottom: 8px;
+  border-bottom: 2px solid #0969da; color: #0969da;
+}
+.card {
+  background: #fff; border: 1px solid #d0d7de;
+  border-radius: 6px; padding: 16px 20px;
+  margin-bottom: 14px; scroll-margin-top: 20px;
+}
+.card h3 { font-size: 15px; margin-bottom: 6px; font-weight: 600; }
+.card h3 a { color: #0969da; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card .meta { font-size: 12px; color: #656d76; margin-bottom: 8px; }
+.card p { font-size: 14px; line-height: 1.65; color: #444c56; }
+.card .abstract {
+  font-size: 13px; color: #444c56; line-height: 1.6;
+  background: #f6f8fa; border-left: 3px solid #0969da;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+.empty { color: #656d76; font-size: 14px; padding: 12px 0; }
+.footer { margin-top: 36px; font-size: 12px; color: #656d76; }
+.method-note {
+  font-size: 13px; color: #0550ae;
+  background: #ddf4ff; border-left: 3px solid #54aeff;
+  padding: 8px 12px; border-radius: 0 4px 4px 0;
+  margin-bottom: 16px;
+}
+
+.cat-heading {
+  font-size: 15px; font-weight: 700; margin: 20px 0 10px;
+  color: #0969da; display: flex; align-items: center; gap: 6px;
+}
+</style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="logo">
+    <a href="#top" style="color:inherit;text-decoration:none;">Aero Insight 일일 뉴스 브리핑</a>
+    <span>2027-01-01</span>
+  </div>
+  
+  <details open>
+    <summary><span class="arrow">▶</span>국내 뉴스<span class="cnt">60</span></summary>
+    <details open><summary><span class="arrow">▶</span>🛰 우주<span class="cnt">20</span></summary><ol><li><a href="#news-0">北 &amp;quot;탄도미사일 방공 요격 성공&amp;quot;…합참 &amp;quot;발사 초기부터 동향 감시&amp;quot;(종합...</a></li>
+<li><a href="#news-1">김정은 &amp;quot;적, 우리 능력 실상 알지 못해&amp;quot;…탄도미사일 요격 성공 공개</a></li>
+<li><a href="#news-2">군수공장 간 김정은 &amp;quot;탄도미사일 요격성공…관건적 돌파구&amp;quot;</a></li>
+<li><a href="#news-3">스페이스XSI, AI 모델 &#x27;그록 5&#x27; 베타 공개…테슬라·로켓 개발 시험서 경...</a></li>
+<li><a href="#news-4">김종출의 KAI, KF-21 8대 공군 인도 완료…&#x27;양산 첫 해 목표 100% 달성&#x27;</a></li>
+<li><a href="#news-5">김정은, 새해 벽두 “각이한 탄도미사일 요격 성공”…‘우리는 쿠바와...</a></li>
+<li><a href="#news-6">김정은, 군수공장 현지지도서 &amp;quot;방공미사일로 탄도미사일 요격 성공&amp;quot;</a></li>
+<li><a href="#news-7">[동북아 정세 브리핑] 中 시진핑 당대회·군 창설 100주년 강조·美 대만...</a></li>
+<li><a href="#news-10">김정은 군수공장 방문…탄도미사일 요격 성공 주장, 러시아 지원 부인</a></li>
+<li><a href="#news-11">군수공장 간 김정은 &amp;quot;적들은 우리 능력 몰라&amp;quot;…탄도미사일 요격 과시</a></li>
+<li><a href="#news-12">김정은, 군수공장 찾아 ‘탄도미사일 요격 능력 확보’ 주장</a></li>
+<li><a href="#news-13">김정은, 군수공장 현지지도…&amp;quot;방공미사일로 탄도미사일 요격 성공&amp;quot;</a></li>
+<li><a href="#news-14">국힘 사천시의원 5명 &amp;quot;공기관 이전 건의안 상정 실패…논의했어야&amp;quot;</a></li>
+<li><a href="#news-15">[2027 신년사] 오태석 우주청장 “우주제조·우주바이오 등 신산업 기반...</a></li>
+<li><a href="#news-20">화성, 기초지자체 첫 ‘6조 원 시대’… 광역시 예산도 넘어섰다</a></li>
+<li><a href="#news-21">오태석 “대한민국, 대체불가 우주항공 강국으로 도약하도록 최선 다할...</a></li>
+<li><a href="#news-22">김정은, 왜 연말에 군수공장 찾았나…‘방패 과시·러 지원설 차단·민...</a></li>
+<li><a href="#news-23">[신년사] 오태석 우주항공청장 &amp;quot;누리호 6차·달 착륙선 차질 없이 추진...</a></li>
+<li><a href="#news-30">신년사 | 김희찬 서귀포시장</a></li>
+<li><a href="#news-31">본예산 6조 시대 연 화성...정명근 시장...&amp;quot;시민 행복과 도시 품격도 6조...</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>✈ 항공<span class="cnt">20</span></summary><ol><li><a href="#news-16">윤석열 내란 항소심 26일 선고…새해에도 12·3 비상계엄 재판 이어진다</a></li>
+<li><a href="#news-24">화성특례시, ‘예산 6조원 시대’ 개막…광역시 울산보다 많아</a></li>
+<li><a href="#news-25">[신년사]구자열 원주시장, 생활비 반값 정책 추진…&#x27;원주패스&#x27; 도입</a></li>
+<li><a href="#news-26">한파에도 울산 간절곶 6만명, 지리산 천왕봉 700명 해맞이</a></li>
+<li><a href="#news-27">김정은, 쿠바 대통령에 “적대세력 침략 위협 맞서 자주권 수호하길”</a></li>
+<li><a href="#news-32">새해 첫날부터 하늘길·바닷길 차질</a></li>
+<li><a href="#news-33">화성특례시, 사상 첫 &#x27;예산 6조원 시대&#x27; 개막…전국 기초지자체 1위</a></li>
+<li><a href="#news-34">김대권 수성구청장 정미년 신년사, 본예산 1조원 돌파...일자리·문화·...</a></li>
+<li><a href="#news-35">뉴욕 타임스스퀘어 새해맞이 행사에 구름 인파 몰려</a></li>
+<li><a href="#news-36">트럼프 “내 별장 쿠바드론 사정권”… ‘왜 G20 거기서?’ 묻자 횡설수...</a></li>
+<li><a href="#news-37">김정은, 12년 만에 최다 공개활동…딸 주애는 39회 동행</a></li>
+<li><a href="#news-38">김정은 지난해 12년만에 가장 바빴다…주애 동행 39회 역대 최다</a></li>
+<li><a href="#news-39">대만, 中반간첩법 강화에 &amp;quot;일반 자료수집도 안보문제될 수 있어&amp;quot;</a></li>
+<li><a href="#news-40">새해에도 내란 재판 속도…26일 尹 내란 우두머리 항소심 선고</a></li>
+<li><a href="#news-41">새해에도 내란 재판 계속…1월 말 尹 항소심 선고</a></li>
+<li><a href="#news-42">&amp;quot;320㎞ 비행&amp;quot; vs &amp;quot;100㎞가 한계&amp;quot;…&#x27;쿠바 드론&#x27; 갑론을박</a></li>
+<li><a href="#news-43">한파 뚫고 맞은 &#x27;붉은 양의 해&#x27;…해운대·광안리에 수만명 몰려</a></li>
+<li><a href="#news-44">KF-21 양산 원년…KAI, 2030년 매출 11조 승부수</a></li>
+<li><a href="#news-45">김여정, 2026년만 30건 담화 최다… 사활 건 ‘핵 문제’ 날선 반응 [202...</a></li>
+<li><a href="#news-46">[전쟁의 시대]① 성탄에도 미사일 쏟아졌다… ‘평화의 배당’ 끝난 세...</a></li></ol></details>
+<details open><summary><span class="arrow">▶</span>🛡 방산<span class="cnt">20</span></summary><ol><li><a href="#news-8">&amp;quot;김정은, 12년 만에 최다 공개활동...군사관련 많아&amp;quot;</a></li>
+<li><a href="#news-9">김정은 “탄도미사일 요격 성공…매우 높은 명중률”</a></li>
+<li><a href="#news-17">반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나</a></li>
+<li><a href="#news-18">군수공장 찾은 김정은 “탄도미사일 요격 성공…첨단 기술력 도달”</a></li>
+<li><a href="#news-19">한화에어로스페이스, K9A2 전투용 적합 판정…2028년 본격 양산 추진</a></li>
+<li><a href="#news-28">수출 1조 달러 절반이 반도체…메모리값 꺾이는데 &#x27;다음 먹거리&#x27;는</a></li>
+<li><a href="#news-29">김정은 &amp;quot;신형 대공미사일, 탄도미사일 요격 성공…매우 높은 명중률&amp;quot;</a></li>
+<li><a href="#news-47">반도체 날개 달고 수출 &#x27;세계 4위&#x27;…올해도 고공행진할까</a></li>
+<li><a href="#news-48">작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈...</a></li>
+<li><a href="#news-49">[인사이트 뉴스] 반도체가 끌어올린 한국 수출 1조1931억달러…세계 4위...</a></li>
+<li><a href="#news-50">2027년 수출도 반도체가 이끌까…새해 업종별 온도차·변수 주목</a></li>
+<li><a href="#news-51">11년 끈 제2공항 갈등… &#x27;성산 의견 50%&#x27; vs &#x27;도민 1인 1표&#x27; [2027 제주를...</a></li>
+<li><a href="#news-52">김정은, 美 공습 받은 쿠바에 “적대세력 침략 맞서 자주권 수호”</a></li>
+<li><a href="#news-53">쿠바 때린 트럼프, 다음은 이란?…美 항모 2척에 공중급유기까지 [핫이...</a></li>
+<li><a href="#news-54">쿠바 다음엔 또 이란?...트럼프, 공습으로 새해 여나?</a></li>
+<li><a href="#news-55">[신년사]방사청장 &amp;quot;핵추진잠수함 등 핵심 전력 빈틈없이 관리&amp;quot;</a></li>
+<li><a href="#news-56">김일동 방사청장 “핵추진잠수함·KF-21 빈틈없이 관리”</a></li>
+<li><a href="#news-57">[신년사]이병래 남동구청장, &#x27;남동 대전환&#x27;…재정 안정·산업 혁신 총력</a></li>
+<li><a href="#news-58">[신년사] 황병직 영주시장 &amp;quot;방위산업 육성·청년 일자리 창출&amp;quot;</a></li>
+<li><a href="#news-59">&amp;quot;K자 양극화 넘자&amp;quot;…중기·벤처 신년화두는 &#x27;성장&#x27;</a></li></ol></details>
+  </details>
+  
+</nav>
+
+<main class="content" id="top">
+  <h1>Aero Insight 일일 뉴스 브리핑 — 2027-01-01</h1>
+  <div class="disclaimer">본 보고서는 AI가 자동으로 수집·요약한 내용입니다. 원문을 반드시 확인하세요.</div>
+  
+  <table>
+    <tr><th>수집 출처</th><th>조건</th><th>수집 건수</th></tr>
+    <tr><td>네이버 뉴스 API</td><td>키워드: 항공우주, 방위산업, 우주항공청, 방산 / 최근 1일</td><td>60건</td></tr>
+    <tr><td>Google News RSS</td><td>미국 항공우주·방산 특허 관련 뉴스 / 최근 1일</td><td>0건</td></tr>
+  </table>
+  
+  <h2>국내 항공우주·방산 뉴스</h2>
+  <h3 class="cat-heading">🛰 우주 (20건)</h3>
+<div class="card" id="news-0"><h3><a href="https://www.news1.kr/diplomacy/defense-diplomacy/6405252" target="_blank" rel="noopener">北 &amp;quot;탄도미사일 방공 요격 성공&amp;quot;…합참 &amp;quot;발사 초기부터 동향 감시&amp;quot;(종합...</a></h3><p>북한은 방공미사일을 활용해 탄도미사일 요격 시험에 성공했다고 주장했으며, 우리 군 합동참모본부는 발사 초기부터 관련 동향을 실시간으로 감시해왔다고 밝혔다. 이는 북한이 미사일 방어 능력을 고도화하여 새로운 방공망을 구축하려는 의도로 분석된다. [출처: 뉴스1, 2027-01-01]</p></div>
+<div class="card" id="news-1"><h3><a href="https://www.newsis.com/view/NISX20270101_0003932143" target="_blank" rel="noopener">김정은 &amp;quot;적, 우리 능력 실상 알지 못해&amp;quot;…탄도미사일 요격 성공 공개</a></h3><p>김정은 북한 국무위원장이 군수공장을 현지 지도하며 신형 방공미사일을 통한 탄도미사일 요격 시험 성공을 직접 공개했다. 앞서 우리 군 합참은 북한이 평안북도 정주 일대에서 근거리탄도미사일(CRBM)을 포함한 발사체 수 발을 발사했다고 포착한 바 있다. [출처: 뉴시스, 2027-01-01]</p></div>
+<div class="card" id="news-2"><h3><a href="https://www.yna.co.kr/view/AKR20270101024100504?input=1195m" target="_blank" rel="noopener">군수공장 간 김정은 &amp;quot;탄도미사일 요격성공…관건적 돌파구&amp;quot;</a></h3><p>김정은 북한 국무위원장이 지난달 진행된 근거리탄도미사일(CRBM) 발사 당시 방공미사일의 탄도탄 요격 시험이 성공했다고 밝혔다. 북한은 이를 국방력 강화를 위한 중대한 돌파구로 평가하며 관련 무기 체계의 생산 확대를 독려했다. [출처: 연합뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-3"><h3><a href="http://www.worktoday.co.kr/news/articleView.html?idxno=94718" target="_blank" rel="noopener">스페이스XSI, AI 모델 &#x27;그록 5&#x27; 베타 공개…테슬라·로켓 개발 시험서 경...</a></h3><p>스페이스X는 인공지능(AI) 모델 &#x27;그록 5&#x27;의 베타 버전을 공개하며 테슬라 전기차와 재사용 로켓 개발 시험에 도입했다. 이 AI 모델은 복잡한 로켓 설계 및 기술 평가 과정에서 뛰어난 성과를 거두며 엔지니어들의 개발 효율성을 높이고 있다. [출처: worktoday.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-4"><h3><a href="http://www.paxetv.com/news/articleView.html?idxno=290735" target="_blank" rel="noopener">김종출의 KAI, KF-21 8대 공군 인도 완료…&#x27;양산 첫 해 목표 100% 달성&#x27;</a></h3><p>한국항공우주산업(KAI)이 한국형 전투기 KF-21 양산 8호기를 공군에 성공적으로 인도하며 연내 인도 목표를 100% 달성했다. 이는 지난해 9월 양산 1호기를 인도한 이후 신속한 생산 공정을 증명하며 전력화에 박차를 가하고 있음을 보여준다. [출처: paxetv.com, 2027-01-01]</p></div>
+<div class="card" id="news-5"><h3><a href="https://www.khan.co.kr/article/202701011147001" target="_blank" rel="noopener">김정은, 새해 벽두 “각이한 탄도미사일 요격 성공”…‘우리는 쿠바와...</a></h3><p>김정은 북한 국무위원장이 새해 첫 행보로 군수공장을 찾아 다양한 탄도미사일에 대한 방공망 요격 시험 성공을 선언했다. 이는 한미 군 당국이 포착했던 과거 미사일 발사 시험이 실전형 방공 요격 능력 검증이었음을 공식화한 것이다. [출처: 경향신문, 2027-01-01]</p></div>
+<div class="card" id="news-6"><h3><a href="https://www.mt.co.kr/politics/2027/01/01/2027010110374897234" target="_blank" rel="noopener">김정은, 군수공장 현지지도서 &amp;quot;방공미사일로 탄도미사일 요격 성공&amp;quot;</a></h3><p>김정은 북한 국무위원장이 군수공장을 시찰하며 방공미사일을 통한 탄도미사일 요격에 성공했다고 밝혔다. 북한은 고난도의 탄도탄 요격 기술을 확보함으로써 자체 방어 능력이 한 단계 진화했다고 강조했다. [출처: 머니투데이, 2027-01-01]</p></div>
+<div class="card" id="news-7"><h3><a href="http://kor.theasian.asia/archives/428490" target="_blank" rel="noopener">[동북아 정세 브리핑] 中 시진핑 당대회·군 창설 100주년 강조·美 대만...</a></h3><p>중국은 올해 100회 이상의 우주 발사를 계획하며 재사용 로켓 기술 고도화에 집중하고 있다. 이러한 우주 발사 비용 절감과 위성 운용 능력 향상은 상업적 성과뿐만 아니라 군사적 정찰 능력 강화에도 기여할 것으로 전망된다. [출처: kor.theasian.asia, 2027-01-01]</p></div>
+<div class="card" id="news-10"><h3><a href="https://www.topstarnews.net/news/articleView.html?idxno=16315963" target="_blank" rel="noopener">김정은 군수공장 방문…탄도미사일 요격 성공 주장, 러시아 지원 부인</a></h3><p>김정은 북한 국무위원장이 군수공장을 방문해 방공미사일로 탄도미사일을 요격하는 데 성공했다고 주장했습니다. 한국 군 당국은 북한의 미사일 발사를 포착했으나 요격 성공 주장에 대해서는 신중한 입장을 보이고 있습니다. [출처: topstarnews.net, 2027-01-01]</p></div>
+<div class="card" id="news-11"><h3><a href="https://news.jtbc.co.kr/article/NB12335829?influxDiv=NAVER" target="_blank" rel="noopener">군수공장 간 김정은 &amp;quot;적들은 우리 능력 몰라&amp;quot;…탄도미사일 요격 과시</a></h3><p>김정은 위원장이 군수공장을 시찰하며 탄도미사일 요격 능력 확보를 대외적으로 과시했습니다. 합동참모본부는 앞서 북한이 서해상으로 단거리 탄도미사일 등을 발사한 사실을 포착한 바 있습니다. [출처: news.jtbc.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-12"><h3><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753959&amp;ref=A" target="_blank" rel="noopener">김정은, 군수공장 찾아 ‘탄도미사일 요격 능력 확보’ 주장</a></h3><p>북한 매체들은 김정은 위원장이 중요 군수공장을 찾아 신형 방공미사일 체계를 통한 탄도미사일 요격 시험 성공을 보도했습니다. 이는 북한이 관련 훈련 사실을 공개한 최초의 사례로 군사적 능력을 과시하려는 의도로 분석됩니다. [출처: news.kbs.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-13"><h3><a href="http://www.yonhapnewstv.co.kr/news/AKR20270101101901ZPm" target="_blank" rel="noopener">김정은, 군수공장 현지지도…&amp;quot;방공미사일로 탄도미사일 요격 성공&amp;quot;</a></h3><p>김정은 북한 국무위원장이 군수공장을 현지 지도하며 방공미사일을 이용한 탄도미사일 요격 성공을 주장했습니다. 북한이 이러한 요격 성공을 공식화한 것은 이번이 처음입니다. [출처: yonhapnewstv.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-14"><h3><a href="https://www.newspim.com/news/view/20261231000884" target="_blank" rel="noopener">국힘 사천시의원 5명 &amp;quot;공기관 이전 건의안 상정 실패…논의했어야&amp;quot;</a></h3><p>국민의힘 사천시의원들이 제2차 공공기관 이전 과정에서 우주항공청이 위치한 사천에 관련 공공기관을 배치해야 한다고 촉구했습니다. 우주항공 연구와 기업 지원 기능을 한데 모아 지역 산업을 육성해야 한다는 주장입니다. [출처: 뉴스핌, 2027-01-01]</p></div>
+<div class="card" id="news-15"><h3><a href="https://biz.chosun.com/science-chosun/science/2027/01/01/OQWNETG3UVHB5LINJH5X6GV6UI/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">[2027 신년사] 오태석 우주청장 “우주제조·우주바이오 등 신산업 기반...</a></h3><p>오태석 우주항공청장이 2027년 4대 중점 과제로 우주제조 및 우주바이오 등 신산업 육성을 제시했습니다. 누리호 6차 발사와 달 착륙선 개발 등의 핵심 우주 임무 완수도 함께 강조했습니다. [출처: 조선일보, 2027-01-01]</p></div>
+<div class="card" id="news-20"><h3><a href="https://www.sedaily.com/article/20133401?ref=naver" target="_blank" rel="noopener">화성, 기초지자체 첫 ‘6조 원 시대’… 광역시 예산도 넘어섰다</a></h3><p>화성시가 인공지능(AI)과 우주항공 등 신산업의 실증 및 연구를 본격 확대하기 위해 기초지자체 최초로 예산 6조 원 시대를 열었습니다. 특히 우주항공산업 육성 지원 사업을 통해 관련 종합계획을 수립하고 관내 기업의 기술 개발을 체계적으로 돕고 있습니다. [출처: 서울경제, 2027-01-01]</p></div>
+<div class="card" id="news-21"><h3><a href="https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101500064?wlog_tag3=naver" target="_blank" rel="noopener">오태석 “대한민국, 대체불가 우주항공 강국으로 도약하도록 최선 다할...</a></h3><p>오태석 우주항공청장은 올해 누리호 6차 발사와 다목적 실용위성 개발 등 핵심 우주 임무를 흔들림 없이 완수하겠다고 밝혔습니다. 또한 달 착륙선과 달 궤도 통신위성 사업 등 첨단 우주 탐사 프로젝트를 차질 없이 추진할 계획입니다. [출처: 서울신문, 2027-01-01]</p></div>
+<div class="card" id="news-22"><h3><a href="https://www.dt.co.kr/article/12103395?ref=naver" target="_blank" rel="noopener">김정은, 왜 연말에 군수공장 찾았나…‘방패 과시·러 지원설 차단·민...</a></h3><p>김정은 북한 국무위원장이 군수공장을 현지 지도하며 군수공장에서 개발·생산한 반항공미사일종합체(대공미사일 방어 체계)가 탄도미사일 요격에 성공했다고 주장했습니다. 이는 자체적인 방어 능력을 과시하고 대외적인 군사적 성과를 부각하려는 의도로 분석됩니다. [출처: 디지털타임스, 2027-01-01]</p></div>
+<div class="card" id="news-23"><h3><a href="https://www.ddaily.co.kr/page/view/2026123117152815757" target="_blank" rel="noopener">[신년사] 오태석 우주항공청장 &amp;quot;누리호 6차·달 착륙선 차질 없이 추진...</a></h3><p>오태석 우주항공청장은 신년사를 통해 2027년 우주항공 분야 4대 중점 과제를 제시하며 대한민국을 대체 불가한 우주항공 강국으로 도약시키겠다고 강조했습니다. 특히 누리호 6차 발사 및 달 탐사 사업을 성공적으로 이끌어 미래 성장 동력을 확보하겠다는 의지를 보였습니다. [출처: ddaily.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-30"><h3><a href="https://www.newsjeju.net/news/articleView.html?idxno=430631" target="_blank" rel="noopener">신년사 | 김희찬 서귀포시장</a></h3><p>서귀포시는 하원테크노캠퍼스를 중심축으로 삼아 우주산업과 바이오·웰니스 관광 등 신성장 사업을 적극 육성할 계획입니다. 이를 통해 지역의 미래 경쟁력을 강화하고 글로벌 해양레저 및 첨단 산업의 허브로 도약하고자 합니다. [출처: newsjeju.net, 2027-01-01]</p></div>
+<div class="card" id="news-31"><h3><a href="https://www.tournews21.com/news/articleView.html?idxno=151524" target="_blank" rel="noopener">본예산 6조 시대 연 화성...정명근 시장...&amp;quot;시민 행복과 도시 품격도 6조...</a></h3><p>화성시는 사상 첫 본예산 6조 원 시대를 맞아 우주항공, 인공지능(AI), 도심항공교통(UAM) 등 첨단 신산업 분야에 대한 투자를 대폭 확대합니다. 특히 우주항공산업 육성 종합계획을 바탕으로 관련 기업 유치와 재정 기반 다지기에 주력할 방침입니다. [출처: tournews21.com, 2027-01-01]</p></div>
+<h3 class="cat-heading">✈ 항공 (20건)</h3>
+<div class="card" id="news-16"><h3><a href="https://www.gokorea.kr/news/articleView.html?idxno=891197" target="_blank" rel="noopener">윤석열 내란 항소심 26일 선고…새해에도 12·3 비상계엄 재판 이어진다</a></h3><p>비상계엄 선포 명분 조성을 위한 &#x27;평양 무인기 침투 의혹&#x27; 사건이 대법원 심리에 들어갑니다. 군사적 긴장을 유발했던 무인기 침투 관련 혐의에 대한 법적 판단이 주목됩니다. [출처: gokorea.kr, 2027-01-01]</p></div>
+<div class="card" id="news-24"><h3><a href="https://www.seoul.co.kr/news/publicnews/local_govern/2027/01/01/20270101500027?wlog_tag3=naver" target="_blank" rel="noopener">화성특례시, ‘예산 6조원 시대’ 개막…광역시 울산보다 많아</a></h3><p>화성특례시가 역대 최대 규모의 예산을 바탕으로 AI 기반 드론 실증사업과 도심항공교통(UAM) 활성화 연구용역 등 미래 모빌리티 인프라 구축에 나섭니다. 이를 통해 첨단 교통 및 항공 기술을 선도하는 지자체로 자리매김할 계획입니다. [출처: 서울신문, 2027-01-01]</p></div>
+<div class="card" id="news-25"><h3><a href="https://www.fnnews.com/news/202701011154250174" target="_blank" rel="noopener">[신년사]구자열 원주시장, 생활비 반값 정책 추진…&#x27;원주패스&#x27; 도입</a></h3><p>강원 원주시는 군 유휴부지를 국방드론 및 방산혁신 클러스터와 연계하여 지역의 새로운 성장 동력으로 활용할 계획입니다. 이를 통해 첨단 방위산업과 무인 항공 기술을 지역 경제에 접목하는 시범도시를 조성하고자 합니다. [출처: 파이낸셜뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-26"><h3><a href="https://www.chosun.com/national/regional/2027/01/01/YYLUHUJOD5C4XKD3UZTVOO3I4A/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener">한파에도 울산 간절곶 6만명, 지리산 천왕봉 700명 해맞이</a></h3><p>울산 간절곶에서 열릴 예정이었던 해맞이 축제의 드론 쇼와 공식 행사가 한파와 강풍으로 인해 취소되었습니다. 그럼에도 불구하고 새해 첫 일출을 보기 위해 수많은 인파가 현장을 찾았습니다. [출처: 조선일보, 2027-01-01]</p></div>
+<div class="card" id="news-27"><h3><a href="https://biz.heraldcorp.com/article/10985938?ref=naver" target="_blank" rel="noopener">김정은, 쿠바 대통령에 “적대세력 침략 위협 맞서 자주권 수호하길”</a></h3><p>미국이 쿠바의 무인기(드론) 및 미사일 개발을 국가 안보 위협으로 규정하고 공습을 정당화한 가운데, 관련 외교적 갈등이 고조되고 있습니다. 쿠바 정부는 미국의 무력 사용을 강력히 규탄하며 외교관계 단절을 선언했습니다. [출처: 헤럴드경제, 2027-01-01]</p></div>
+<div class="card" id="news-32"><h3><a href="https://www.ytn.co.kr/_ln/0115_202701011206133586" target="_blank" rel="noopener">새해 첫날부터 하늘길·바닷길 차질</a></h3><p>전국적으로 불어닥친 강풍 등 궂은 날씨로 인해 제주공항을 비롯한 주요 공항의 항공편 운항에 차질이 빚어졌습니다. 하늘길과 바닷길이 막히면서 새해 첫날 이동하려는 승객들이 큰 불편을 겪었습니다. [출처: YTN, 2027-01-01]</p></div>
+<div class="card" id="news-33"><h3><a href="http://www.enewstoday.co.kr/news/articleView.html?idxno=2510950" target="_blank" rel="noopener">화성특례시, 사상 첫 &#x27;예산 6조원 시대&#x27; 개막…전국 기초지자체 1위</a></h3><p>화성시는 AI 기반 드론 실증사업과 도심항공교통(UAM) 활성화 연구용역 등 첨단 미래 교통·기술 분야에 예산을 투입합니다. 이를 통해 첨단 산업의 기술 교류와 실증 기반을 다지는 초석을 마련할 계획입니다. [출처: enewstoday.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-34"><h3><a href="https://www.gukjenews.com/news/articleView.html?idxno=3798441" target="_blank" rel="noopener">김대권 수성구청장 정미년 신년사, 본예산 1조원 돌파...일자리·문화·...</a></h3><p>대구 수성구는 군부대 이전 부지에 UAM 복합환승센터를 유치하여 미래 항공교통과 첨단산업이 결합한 거점을 조성할 계획입니다. 이를 통해 지역 경제 활성화와 함께 초연결 미래 도시로의 도약을 추진합니다. [출처: gukjenews.com, 2027-01-01]</p></div>
+<div class="card" id="news-35"><h3><a href="https://www.ytn.co.kr/_ln/0104_202701011210064737" target="_blank" rel="noopener">뉴욕 타임스스퀘어 새해맞이 행사에 구름 인파 몰려</a></h3><p>미국 뉴욕 경찰은 대규모 새해맞이 행사의 안전을 확보하기 위해 연방 정부로부터 불법 드론에 독자적으로 대응할 수 있는 권한을 부여받았습니다. 행사장 주변에는 대형 가방이나 무단 드론 등 안보 위협 요소의 반입이 엄격히 통제되었습니다. [출처: YTN, 2027-01-01]</p></div>
+<div class="card" id="news-36"><h3><a href="https://www.kmib.co.kr/article/20270101500159" target="_blank" rel="noopener">트럼프 “내 별장 쿠바드론 사정권”… ‘왜 G20 거기서?’ 묻자 횡설수...</a></h3><p>도널드 트럼프 미국 대통령이 자신의 플로리다 마러라고 별장이 쿠바 무인기(드론)의 타격 사정권 안에 있다고 언급했습니다. 이는 쿠바 관련 군사적 조치나 안보 위협을 강조하는 과정에서 나온 발언으로 주목받고 있습니다. [출처: 국민일보, 2027-01-01]</p></div>
+<div class="card" id="news-37"><h3><a href="https://www.jnilbo.com/news/articleView.html?idxno=90000102088" target="_blank" rel="noopener">김정은, 12년 만에 최다 공개활동…딸 주애는 39회 동행</a></h3><p>북한 김정은 국무위원장은 지난해 핵시설 시찰과 무인기 전시회 참관 등 군사 부문 행보를 포함해 12년 만에 가장 활발한 공개 활동을 펼쳤습니다. 특히 무인기 개발 및 전시 행보를 연이어 선보이며 국방력 과시에 집중한 것으로 나타났습니다. [출처: jnilbo.com, 2027-01-01]</p></div>
+<div class="card" id="news-38"><h3><a href="https://www.yna.co.kr/view/AKR20270101025800504?input=1195m" target="_blank" rel="noopener">김정은 지난해 12년만에 가장 바빴다…주애 동행 39회 역대 최다</a></h3><p>김정은 위원장은 지난해 핵 관련 시설 방문과 무인기 전시회 참관 등 군수 및 무기 체계 관련 행보를 대폭 늘렸습니다. 이는 군사력을 과시하고 체제 결속을 다지기 위한 의도로 분석됩니다. [출처: 연합뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-39"><h3><a href="https://www.yna.co.kr/view/AKR20270101032400083?input=1195m" target="_blank" rel="noopener">대만, 中반간첩법 강화에 &amp;quot;일반 자료수집도 안보문제될 수 있어&amp;quot;</a></h3><p>대만 당국은 중국이 강화된 반간첩법을 통해 인공지능(AI)과 무인기(드론) 등을 활용한 정보 활동을 엄격히 규제하고 있다고 경고했습니다. 일반적인 민간 자료 수집이나 기술 교류도 중국의 안보 잣대에 따라 중대한 처벌 대상이 될 수 있어 주의가 요구됩니다. [출처: 연합뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-40"><h3><a href="https://www.seoul.co.kr/news/society/2027/01/01/20270101500051?wlog_tag3=naver" target="_blank" rel="noopener">새해에도 내란 재판 속도…26일 尹 내란 우두머리 항소심 선고</a></h3><p>비상계엄 선포 명분을 마련하기 위해 북한에 무인기를 보낸 혐의(일반이적)에 대한 대법원 심리도 본격화한다. 대법원은 지난달 30일 윤 전 대통령 등의 사건을 2부(주심 박영재 대법관)에 배당했다. 앞서 2심은 윤 전... [출처: 서울신문, 2027-01-01]</p></div>
+<div class="card" id="news-41"><h3><a href="https://www.shinailbo.co.kr/news/articleView.html?idxno=5101506" target="_blank" rel="noopener">새해에도 내란 재판 계속…1월 말 尹 항소심 선고</a></h3><p>윤 전 대통령이 비상계엄 선포 명분을 만들기 위해 북한에 무인기를 보냈다는 이른바 &#x27;평양 무인기 침투 의혹&#x27; 사건도 대법원에서 본격 심리에 돌입한다. 이와 관련해 대법원은 지난달 30일 윤 전 대통령의 일반이적 혐의... [출처: shinailbo.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-42"><h3><a href="https://www.hankyung.com/article/202701014699i" target="_blank" rel="noopener">&amp;quot;320㎞ 비행&amp;quot; vs &amp;quot;100㎞가 한계&amp;quot;…&#x27;쿠바 드론&#x27; 갑론을박</a></h3><p>AI를 기반으로 자율비행 무인기와 적군의 드론을 탐지·추적·무력화하는 방어체계 등을 개발한다. 2025년에는 미 해병대와 10년간 최대 6억4200만달러 규모의 소형 드론 대응체계 공급 계약을 맺었다. ○같은 드론 놓고... [출처: 한국경제, 2027-01-01]</p></div>
+<div class="card" id="news-43"><h3><a href="https://www.yna.co.kr/view/AKR20270101023500051?input=1195m" target="_blank" rel="noopener">한파 뚫고 맞은 &#x27;붉은 양의 해&#x27;…해운대·광안리에 수만명 몰려</a></h3><p>광안리해수욕장에서는 무인기(드론) 3천대를 활용한 &#x27;광안리 M 드론 × 레이저쇼&#x27; 카운트다운 특별공연이 펼쳐졌다. 자정을 앞두고 관람객들이 한목소리로 카운트다운을 외치며 2027년 첫 순간을 드론·레이저쇼와 함께... [출처: 연합뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-44"><h3><a href="https://www.newsway.co.kr/news/view?ud=2026123016593977856" target="_blank" rel="noopener">KF-21 양산 원년…KAI, 2030년 매출 11조 승부수</a></h3><p>이를 위해 민항기 구조물과 미래 모빌리티, 무인기·우주 분야까지 사업 영역을 넓히고 있다. KAI는 2027년부터 2031년까지 5년간 1조5000억원 규모의 투자를 계획하고 있다. 차세대 민항기와 위성, 방산 역량 고도화... [출처: newsway.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-45"><h3><a href="https://www.segye.com/newsView/20261214519528?OutUrl=naver" target="_blank" rel="noopener">김여정, 2026년만 30건 담화 최다… 사활 건 ‘핵 문제’ 날선 반응 [202...</a></h3><p>대북정책이나 무인기 침투, 지뢰폭발 사건 등 주요 안보 현안뿐 아니라 대북 인도협력지원 계획이나 개별 인사의 발언 등 상대적으로 비중이 낮고 구체적인 사안으로 넓어졌음을 보여준다. ◆김정은 대리한 핵심... [출처: 세계일보, 2027-01-01]</p></div>
+<div class="card" id="news-46"><h3><a href="https://biz.chosun.com/international/international_general/2027/01/01/DQO55M7K5NH6FDC6JLCJW7N3FY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">[전쟁의 시대]① 성탄에도 미사일 쏟아졌다… ‘평화의 배당’ 끝난 세...</a></h3><p>러시아는 전날 밤부터 우크라이나 전역에 미사일 76발과 공격용 드론(무인기) 240여 대를 쏟아부었다. 남동부 자포리자에서는 열한 살과 열세 살 난 자매가 어머니와 함께 숨졌다. 러시아군은 48시간 휴전이 끝나고 한... [출처: 조선일보, 2027-01-01]</p></div>
+<h3 class="cat-heading">🛡 방산 (20건)</h3>
+<div class="card" id="news-8"><h3><a href="https://www.ytn.co.kr/_ln/0101_202701011141199802" target="_blank" rel="noopener">&amp;quot;김정은, 12년 만에 최다 공개활동...군사관련 많아&amp;quot;</a></h3><p>김정은 북한 국무위원장의 최근 공개 활동 중 미사일 시험발사 참관과 군수공장 시찰 등 군사 관련 행보가 전체의 36%를 차지하며 가장 높은 비중을 기록했다. 이는 무기 체계 개발과 국방력 과시에 집중하려는 북한의 기조가 반영된 결과로 풀이된다. [출처: YTN, 2027-01-01]</p></div>
+<div class="card" id="news-9"><h3><a href="https://www.seoul.co.kr/news/politics/2027/01/01/20270101500062?wlog_tag3=naver" target="_blank" rel="noopener">김정은 “탄도미사일 요격 성공…매우 높은 명중률”</a></h3><p>김정은 북한 국무위원장이 군수공장을 방문해 신형 방공미사일이 탄도미사일을 높은 명중률로 요격하는 데 성공했다고 밝혔다. 합동참모본부가 포착했던 과거 발사체 발사 정황이 방공망의 대탄도탄 요격 능력을 검증하기 위한 시험이었음이 확인되었다. [출처: 서울신문, 2027-01-01]</p></div>
+<div class="card" id="news-17"><h3><a href="https://www.yna.co.kr/view/AKR20270101032500003?input=1195m" target="_blank" rel="noopener">반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나</a></h3><p>한국의 수출 성과를 안정적으로 이어가기 위해 반도체 외에도 방위산업과 원자력발전 등의 차세대 유망 품목 육성 필요성이 커지고 있습니다. 방산은 대한민국의 새로운 수출 동력으로 주목받고 있습니다. [출처: 연합뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-18"><h3><a href="https://www.hani.co.kr/arti/politics/politics_general/1294644.html" target="_blank" rel="noopener">군수공장 찾은 김정은 “탄도미사일 요격 성공…첨단 기술력 도달”</a></h3><p>김정은 북한 국무위원장이 군수공장을 시찰하며 신형 지대공 미사일로 탄도미사일을 요격하는 데 성공했다고 밝혔습니다. 북한이 탄도미사일 요격 성공을 주장한 것은 이번이 최초입니다. [출처: 한겨레, 2027-01-01]</p></div>
+<div class="card" id="news-19"><h3><a href="http://www.econonews.co.kr/news/articleView.html?idxno=449629" target="_blank" rel="noopener">한화에어로스페이스, K9A2 전투용 적합 판정…2028년 본격 양산 추진</a></h3><p>한화에어로스페이스의 K9A2 자주포가 전투용 적합 판정을 받아 2028년부터 본격적인 양산에 돌입할 예정입니다. K9 자주포는 국산 기술로 개발되어 국내 실전 배치 및 해외 수출에서 큰 성과를 거두고 있는 대표적인 지상무기 체계입니다. [출처: econonews.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-28"><h3><a href="https://www.news1.kr/economy/trend/6405267" target="_blank" rel="noopener">수출 1조 달러 절반이 반도체…메모리값 꺾이는데 &#x27;다음 먹거리&#x27;는</a></h3><p>반도체 이후의 국가 수출 주력 산업으로 방위산업이 주목받고 있으나, 유럽 국가들의 동맹국 무기 우선 구매 기조 등 글로벌 환경 변화에 따른 새로운 수출 전략이 요구되고 있습니다. 전문가들은 반도체와 함께 방산 및 주력 산업의 글로벌 경쟁력을 동시에 강화해야 한다고 제언합니다. [출처: 뉴스1, 2027-01-01]</p></div>
+<div class="card" id="news-29"><h3><a href="https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190074.html" target="_blank" rel="noopener">김정은 &amp;quot;신형 대공미사일, 탄도미사일 요격 성공…매우 높은 명중률&amp;quot;</a></h3><p>북한 김정은 국무위원장이 군수공장을 현지 지도하며 새로 개발된 반항공미사일종합체(대공미사일 방어 체계)가 탄도미사일 요격 시험에서 높은 명중률을 기록했다고 밝혔습니다. 북한은 이번 미사일 체계의 성공을 강조하며 국방력 강화를 과시했습니다. [출처: TV조선, 2027-01-01]</p></div>
+<div class="card" id="news-47"><h3><a href="http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010026&amp;t=NN" target="_blank" rel="noopener">반도체 날개 달고 수출 &#x27;세계 4위&#x27;…올해도 고공행진할까</a></h3><p>물류비 변동 역시 수출기업의 부담을 키울 수 있다. 이에 따라 반도체 외에 방위산업, 원자력발전, 바이오헬스, 전력기자재, 소비재 등 차세대 유망 수출 품목을 적극적으로 육성해야 한다는 목소리가 커지고 있다. [출처: wowtv.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-48"><h3><a href="https://news.ifm.kr/news/articleView.html?idxno=488931" target="_blank" rel="noopener">작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈...</a></h3><p>방위산업과 원전, 바이오헬스, 전력기기 등 차세대 수출산업을 적극 육성하고 성장의 과실이 중소기업과 지역경제, 고용시장으로 이어지는 선순환 구조를 구축해야 한다는 것이다. [출처: news.ifm.kr, 2027-01-01]</p></div>
+<div class="card" id="news-49"><h3><a href="https://www.moneystorm.kr/news/articleView.html?idxno=10291" target="_blank" rel="noopener">[인사이트 뉴스] 반도체가 끌어올린 한국 수출 1조1931억달러…세계 4위...</a></h3><p>방위산업과 원자력발전, 바이오헬스, 전력기자재, K소비재 등은 새로운 수출 동력으로 꼽힌다. 특히 AI 데이터센터 확대에 따른 전력 인프라 수요와 글로벌 안보 지출 증가는 관련 산업의 해외 시장 진출 기회가 될... [출처: moneystorm.kr, 2027-01-01]</p></div>
+<div class="card" id="news-50"><h3><a href="https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437371" target="_blank" rel="noopener">2027년 수출도 반도체가 이끌까…새해 업종별 온도차·변수 주목</a></h3><p>중장기적인 수출 경쟁력 강화를 위해 반도체 의존도를 낮추고 방위산업과 원자력발전 등 차세대 유망 품목을 육성해야 한다는 지적이 제기되었습니다. 다양한 산업 기반을 넓혀 안정적인 수출 구조를 구축하는 것이 새해 주요 과제로 꼽힙니다. [출처: dailysportshankook.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-51"><h3><a href="https://www.fnnews.com/news/202701011105031286" target="_blank" rel="noopener">11년 끈 제2공항 갈등… &#x27;성산 의견 50%&#x27; vs &#x27;도민 1인 1표&#x27; [2027 제주를...</a></h3><p>제주 제2공항 건설을 둘러싼 지역 내 갈등이 장기화되는 가운데, 과거 사드(THAAD) 배치 보복과 같은 대외 외교 변수가 관광 및 지역 경제에 미치는 리스크가 여전히 큽니다. 중국발 크루즈 의존도 높은 구조 속에서 안정적인 경제 체질 개선이 요구됩니다. [출처: 파이낸셜뉴스, 2027-01-01]</p></div>
+<div class="card" id="news-52"><h3><a href="https://www.donga.com/news/Politics/article/all/20270101135301896/1" target="_blank" rel="noopener">김정은, 美 공습 받은 쿠바에 “적대세력 침략 맞서 자주권 수호”</a></h3><p>북한 김정은 국무위원장이 미국의 공습을 받은 쿠바에 연대 메시지를 보내며 반미 전선에서의 결속을 다졌습니다. 전통적인 혈맹 관계인 두 국가는 국제 무대에서 상호 지지를 통해 외교적 고립을 타파하려 하고 있습니다. [출처: 동아일보, 2027-01-01]</p></div>
+<div class="card" id="news-53"><h3><a href="https://nownews.seoul.co.kr/news/newsView.php?id=20270101601003&amp;wlog_tag3=naver" target="_blank" rel="noopener">쿠바 때린 트럼프, 다음은 이란?…美 항모 2척에 공중급유기까지 [핫이...</a></h3><p>미국의 쿠바 공습에 이어 이란을 향한 군사적 압박이 고조되면서 중동 지역의 지정학적 긴장이 최고조에 달했습니다. 미 해군의 항모 전력 전개와 예멘 후티 반군의 위협 등으로 국제 유가가 급등하는 등 글로벌 안보 불안이 커지고 있습니다. [출처: nownews.seoul.co.kr, 2027-01-01]</p></div>
+<div class="card" id="news-54"><h3><a href="https://www.ytn.co.kr/_ln/0104_202701011048484873" target="_blank" rel="noopener">쿠바 다음엔 또 이란?...트럼프, 공습으로 새해 여나?</a></h3><p>미국 트럼프 행정부가 군사력을 동원한 개입을 이어가는 가운데, 전쟁을 통한 문제 해결 방식이 오히려 지속적인 후유증만 남기고 있다는 우려가 제기됩니다. 패트리어트 방공 미사일 체계 등을 둘러싼 비용 대비 실효성 논란도 함께 대두되고 있습니다. [출처: YTN, 2027-01-01]</p></div>
+<div class="card" id="news-55"><h3><a href="https://www.newsis.com/view/NISX20270101_0003932161" target="_blank" rel="noopener">[신년사]방사청장 &amp;quot;핵추진잠수함 등 핵심 전력 빈틈없이 관리&amp;quot;</a></h3><p>방위사업청장이 신년사를 통해 핵추진잠수함과 KF-21(한국형 전투기) 등 핵심 국방 전력을 차질 없이 관리하겠다고 밝혔습니다. 아울러 100대 무기체계의 공급망 조기경보체계를 완비하고 국산화를 확대해 견고한 방산 공급망을 구축하겠다고 강조했습니다. [출처: 뉴시스, 2027-01-01]</p></div>
+<div class="card" id="news-56"><h3><a href="https://www.seoul.co.kr/news/politics/2027/01/01/20270101500030?wlog_tag3=naver" target="_blank" rel="noopener">김일동 방사청장 “핵추진잠수함·KF-21 빈틈없이 관리”</a></h3><p>방위사업청장이 핵추진잠수함과 KF-21(한국형 전투기) 같은 주요 무기체계 개발 및 전력화를 철저히 추진하겠다고 표명했습니다. 또한 유도탄 등 중요 군수품의 공급 역량을 강화하고, 무기체계 공급망 위기에 선제적으로 대응할 방침입니다. [출처: 서울신문, 2027-01-01]</p></div>
+<div class="card" id="news-57"><h3><a href="https://www.etnews.com/20270101000052" target="_blank" rel="noopener">[신년사]이병래 남동구청장, &#x27;남동 대전환&#x27;…재정 안정·산업 혁신 총력</a></h3><p>인천 남동구가 바이오 원부자재와 방위산업 등을 미래 전략산업으로 육성하여 지역 경제의 체질 개선에 나섭니다. 인공지능(AI) 기반의 산업 전환과 유지·보수·정비(MRO) 역량 강화를 통해 글로벌 경쟁력을 확보할 계획입니다. [출처: 전자신문, 2027-01-01]</p></div>
+<div class="card" id="news-58"><h3><a href="https://www.news1.kr/local/daegu-gyeongbuk/6405150" target="_blank" rel="noopener">[신년사] 황병직 영주시장 &amp;quot;방위산업 육성·청년 일자리 창출&amp;quot;</a></h3><p>황병직 경북 영주시장이 2027년 새해 시정 목표로 방위산업 육성과 청년 일자리 창출을 제시했습니다. 특히 관내에서 추진 중인 코리아디펜스인더스트리(KDI) 투자를 중심으로 지역 방산 생태계를 활성화할 계획입니다. [출처: 뉴스1, 2027-01-01]</p></div>
+<div class="card" id="news-59"><h3><a href="https://www.newsis.com/view/NISX20261231_0003931576" target="_blank" rel="noopener">&amp;quot;K자 양극화 넘자&amp;quot;…중기·벤처 신년화두는 &#x27;성장&#x27;</a></h3><p>중소벤처기업계가 양극화를 극복하기 위한 새해 화두로 &#x27;성장&#x27;을 제시하며 AI와 로봇 기술 도입을 통한 제조 현장 경쟁력 강화를 추진합니다. 대기업 협력뿐만 아니라 방위산업 등 신시장 개척과 해외 판로 확대를 적극 뒷받침할 예정입니다. [출처: 뉴시스, 2027-01-01]</p></div>
+  
+
+  <hr>
+  <div class="footer">생성 시각: 2027-01-01 03:22 KST</div>
+</main>
+
+</body>
+</html>
